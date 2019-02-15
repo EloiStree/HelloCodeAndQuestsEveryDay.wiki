@@ -1,5 +1,8 @@
 # Hello Oculus Quest
 ## Info on the Quest
+[![Default Alt](https://img.youtube.com/vi/QCuy47JbmGs/maxresdefault.jpg)](https://youtu.be/QCuy47JbmGs)  
+https://youtu.be/QCuy47JbmGs
+
 [![Default Alt](https://img.youtube.com/vi/EqQ_9FrHEL0/mqdefault.jpg)](https://www.youtube.com/watch?v=EqQ_9FrHEL0)  
 https://www.youtube.com/watch?v=EqQ_9FrHEL0
 
