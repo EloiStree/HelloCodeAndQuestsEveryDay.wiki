@@ -1,15 +1,14 @@
 # Techno Bel
 _19/04/2019 au 19/08/2019_
-![Logo TechnoBel](https://www.technobel.be/images/technobel_logo_ver.png)
 -[Formation official annonce](https://www.technobel.be/fr/filiere/voirPlus/15)
 
 ## Teacher
 - [Alexandre Wyns](https://www.linkedin.com/in/wynsalexandre/)  
-![](https://www.linkedin.com/in/wynsalexandre/)
+![](https://media.licdn.com/dms/image/C4E03AQH2URq82Wg-9Q/profile-displayphoto-shrink_800_800/0?e=1560384000&v=beta&t=TkeYER_Paww1MYiSZl3gKIKyFdp5nbFp8WNQH6EaQvM)
 - [Jeremy Leclef](https://www.linkedin.com/in/j%C3%A9r%C3%A9my-leclef-5941a8aa/)  
-![](https://www.linkedin.com/in/j%C3%A9r%C3%A9my-leclef-5941a8aa/)
+![](https://media.licdn.com/dms/image/C4E03AQGOha-0wM-38Q/profile-displayphoto-shrink_800_800/0?e=1560384000&v=beta&t=fKLlxrtKClJxaj_IKbW6TVSuT4l7ylLiwHUvYXVhGYA)
 - [Ambroise Gram](https://www.linkedin.com/in/ambroise-gram-812a90147/)  
-![](https://www.linkedin.com/in/ambroise-gram-812a90147/)
+![](https://media.licdn.com/dms/image/C5603AQGSPTw5dNSy1w/profile-displayphoto-shrink_800_800/0?e=1560384000&v=beta&t=QtG_oLmUoFQOUNQ4cmDE7gPVv3P8HewCdh-EDLvdKyg)
 - [Eloi Strée](https://www.linkedin.com/in/eloistree/)  
 ![](https://media.licdn.com/dms/image/C5603AQEl6I6HwJVxEw/profile-displayphoto-shrink_200_200/0?e=1560384000&v=beta&t=Z608eAvY_iO70iSLWzpYkpSuQPENbvnr_GQhzuYj6wc)
 ### Project coach
