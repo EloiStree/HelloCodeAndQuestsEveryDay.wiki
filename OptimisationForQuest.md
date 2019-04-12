@@ -13,3 +13,6 @@ https://www.roadtovr.com/vr-game-optimization-for-oculus-quest-mobile-hardware/?
 8. Use Static lighting & Baking
 9. Occlusion Culling
 10. Remove Detail When needed
+11. Use More Effective Coroutine
+12. Profile Often
+13. Start using Unity Job System
