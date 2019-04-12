@@ -1,6 +1,6 @@
 # Techno Bel
-_19/04/2019 au 19/08/2019_
--[Formation official annonce](https://www.technobel.be/fr/filiere/voirPlus/15)
+_19/04/2019 au 19/08/2019_   
+- [Formation official annonce](https://www.technobel.be/fr/filiere/voirPlus/15)
 
 ## Teachers / Coaches
 [Alexandre](https://www.linkedin.com/in/wynsalexandre/) | [Jeremy](https://www.linkedin.com/in/j%C3%A9r%C3%A9my-leclef-5941a8aa/) | [Ambroise](https://www.linkedin.com/in/ambroise-gram-812a90147/)| [Eloi](https://www.linkedin.com/in/eloistree/)| [Ludovic](https://www.linkedin.com/in/ludovic-mahieu-03631173/)| [Antoine](https://www.linkedin.com/in/antoine-petit-33267915b/)
