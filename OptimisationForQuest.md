@@ -16,3 +16,4 @@ https://www.roadtovr.com/vr-game-optimization-for-oculus-quest-mobile-hardware/?
 11. Use More Effective Coroutine
 12. Profile Often
 13. Start using Unity Job System
+14. Texture Atlas
