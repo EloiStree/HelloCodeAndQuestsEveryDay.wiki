@@ -22,4 +22,4 @@
 - [Stupid way to break](StupidWayToBreak)
 - [Use ADB](HelloADB)
 ## Search shortcut
-- "Oculus Quest": [Reddit Oculus Quest >](https://www.reddit.com/r/OculusQuest/search/?q=oculus%20quest&restrict_sr=1) -  [Youtube](https://www.youtube.com/results?search_query=oculus+quest&sp=CAI%253D)
+- "Oculus Quest": [uest](https://www.reddit.com/r/OculusQuest/search/?q=oculus%20quest&restrict_sr=1) -  [Youtube](https://www.youtube.com/results?search_query=oculus+quest&sp=CAI%253D)
