@@ -1,0 +1,1 @@
+Cool tuto on  15 commands to know: https://techwiser.com/list-adb-commands/
