@@ -5,6 +5,8 @@
   - [Free games](FreeGames)
   - [Cool games](CoolGames)
   - [Incoming](IncomingGames)
+- Video
+  - [Cool video on web](CoolVideo)
 - Side-load website
   - In Coming
 
