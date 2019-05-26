@@ -26,4 +26,4 @@
 - [Use ADB](HelloADB)
 ## Search shortcut
 - "Oculus Quest"  
-  - [Reddit](https://www.reddit.com/r/OculusQuest/search/?q=oculus%20quest&restrict_sr=1) -  [Youtube](https://www.youtube.com/results?search_query=oculus+quest&sp=CAI%253D)
+  - [Reddit](https://www.reddit.com/r/OculusQuest/search/?q=oculus%20quest&restrict_sr=1) -  [Youtube](https://www.youtube.com/results?search_query=oculus+quest&sp=CAI%253D) - [Oculus Forum](https://forums.oculusvr.com/developer/search?Search=oculus+quest)
