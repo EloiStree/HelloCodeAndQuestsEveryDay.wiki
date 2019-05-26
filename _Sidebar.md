@@ -16,6 +16,9 @@
 - [Day 1](https://github.com/EloiStree/CodeAndQuestsEveryday/issues/37)
 - [Day 2](https://github.com/EloiStree/CodeAndQuestsEveryday/issues/38)
 
+### Games
+- [Dodge Bullets](2016_07_28_Dodge)
+
 ## Work in progress
 - [Announcement](Announcement)
 - [Oculus Insight](OculusInsight)
