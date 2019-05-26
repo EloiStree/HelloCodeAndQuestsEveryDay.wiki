@@ -1,1 +1,1 @@
-[![Modo Footer](https://github.com/EloiStree/CodeAndQuestsEveryday/blob/master/Modo/EloiStreeModoFooter.png?raw=true)](https://patreon.com/eloistree)
+[![-](https://github.com/EloiStree/CodeAndQuestsEveryday/blob/master/Modo/ModoCodeAndQuestsEveryDay.png?raw=true)](https://patreon.com/eloistree)
