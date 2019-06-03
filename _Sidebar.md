@@ -11,8 +11,8 @@
   - In Coming
 
 ## Quests Every Day
-[Youtube](https://www.youtube.com/channel/UCIxEm6EuqvQJGFoV_UAnp2Q/featured?view_as=subscriber) - [Discord](https://discord.gg/U4PpdEj)
-What am I working on ?   
+_What am I working on ?_   
+- [Youtube](https://www.youtube.com/channel/UComxuwj8ulaREOdtNwwhI-w/search?view_as=subscriber&query=Quest) - [Discord](https://discord.gg/U4PpdEj)    
 - [Last Issue Update](https://github.com/EloiStree/CodeAndQuestsEveryday/issues?utf8=%E2%9C%93&q=is%3Aissue+sort%3Aupdated-desc+)
 - [All the daily log](https://github.com/EloiStree/CodeAndQuestsEveryday/issues?q=is%3Aissue+label%3ADailyLog+is%3Aopen)
 
