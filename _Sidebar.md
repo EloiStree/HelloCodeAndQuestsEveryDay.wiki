@@ -17,7 +17,12 @@ _What am I working on ?_
 - [All the daily log](https://github.com/EloiStree/CodeAndQuestsEveryday/issues?q=is%3Aissue+label%3ADailyLog+is%3Aopen)
 
 ### Games
-- [Dodge Bullets](2016_07_28_Dodge)
+- [Unkodwn Radio VR >](https://eloistree.itch.io/2019-05-27-unknowradiovr)
+- [Basket Ball VR >](#)
+- [Dodge Bullets >](#)
+- [Buy my games >](https://eloistree.itch.io/)
+#### For Patreon
+- [Download all in one >](http://eloiexperiments.page.link/download_games)
 
 ## Work in progress
 - [Announcement](Announcement)
