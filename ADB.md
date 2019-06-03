@@ -9,8 +9,10 @@ Enable the USB Debugging option.
 ## Commands
 
 Tutorial for ADB: 
--https://developer.android.com/studio/command-line/adb.html#Enabling
+- https://developer.android.com/studio/command-line/adb.html#Enabling
 - https://android.tutorials.how/adb-commands/
+Tutorial ADB Shell: 
+- http://adbshell.com/
 Tutorial for SCRCPY: 
 
 CMD | Details
@@ -35,6 +37,11 @@ adb reboot | Reset devices
 
 ## SCRCPY
 - The Android part requires at least API 21 (Android 5.0).
+
+
+## To Try
+- adb shell screencap /sdcard/screen.png
+  - adb pull /sdcard/screen.png
 
 ------------------------------------------------------
 ## Multi device
