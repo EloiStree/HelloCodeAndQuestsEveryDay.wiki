@@ -12,8 +12,9 @@
 
 ## Quests Every Day
 [Youtube](https://www.youtube.com/channel/UCIxEm6EuqvQJGFoV_UAnp2Q/featured?view_as=subscriber) - [Discord](https://discord.gg/U4PpdEj)
-What I am working on ?
--Last Issue Update
+What am I working on ?   
+- [Last Issue Update](https://github.com/EloiStree/CodeAndQuestsEveryday/issues?utf8=%E2%9C%93&q=is%3Aissue+sort%3Aupdated-desc+)
+- [All the daily log](https://github.com/EloiStree/CodeAndQuestsEveryday/issues?q=is%3Aissue+label%3ADailyLog+is%3Aopen)
 
 ### Games
 - [Dodge Bullets](2016_07_28_Dodge)
