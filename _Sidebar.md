@@ -36,3 +36,6 @@
 
 ## Cool Youtube for the Quest
 - [RaMarcus >](https://www.youtube.com/user/RaMarcus)
+
+## For Pirate
+- [The Pirate Bay](https://proxtpb.art/s/?q=oculus+quest&page=0&orderby=99)
