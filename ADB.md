@@ -37,7 +37,16 @@ adb reboot | Reset devices
 
 ## SCRCPY
 - The Android part requires at least API 21 (Android 5.0).
+original Git :https://github.com/Genymobile/scrcpy
 
+--max-size  or -m = maximum size allow for performance
+--bit-rate 2M or -b 2M = set the bitrate  ([Bitrate ?](https://youtu.be/QOn-9anLFxA))
+--crop 1224:1440:0:0 or -c 1224:1440:0:0 = crop to at 0,0 for 1224 width and 1440 height
+--no-display = no mirroring
+-- record path.mp4  = record while mirroring or not (ctrl+c in terminal to stop)
+--fullscreen or -f = use fullscreen option
+--always-on-top or T = ??? 
+--show-touches or  -t  = show touches on the devices ???
 
 ## To Try
 - adb shell screencap /sdcard/screen.png
