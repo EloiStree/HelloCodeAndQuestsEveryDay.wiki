@@ -52,7 +52,43 @@ original Git :https://github.com/Genymobile/scrcpy
 - adb shell screencap /sdcard/screen.png
   - adb pull /sdcard/screen.png
 
-------------------------------------------------------
+
+[![Default Alt](https://img.youtube.com/vi/GT3T2bEklkY/maxresdefault.jpg)](https://youtu.be/GT3T2bEklkY)  
+https://youtu.be/GT3T2bEklkY
+adb shell setprop debug.oculus.textureWidth 512 
+adb shell setprop debug.oculus.textureHeight 512 
+512 768 1280 1536 2048 2560 3072
+
+ Default video capture bitrate (5Mbps)
+ECHO 9.  Triple video capture bitrate (15Mbps)
+adb shell setprop debug.oculus.videoBitrate 5000000
+5000000  - 15000000  -  25000000
+
+Chromatic Aberration on off
+adb shell setprop debug.oculus.forceChroma 1
+adb shell setprop debug.oculus.forceChroma 0
+
+Chromatic Aberration level
+adb shell setprop debug.oculus.foveation.level 1
+adb shell setprop debug.oculus.foveation.level 2
+adb shell setprop debug.oculus.foveation.level 3
+adb shell setprop debug.oculus.foveation.level 0
+
+adb shell input keyevent KEYCODE_HOME
+
+kill all processus  
+adb shell am kill-all
+
+Reboot to default
+adb shell reboot -p
+
+Default setting
+adb shell setprop debug.oculus.videoResolution 1536
+adb shell setprop debug.oculus.videoResolution 1024
+
+adb shell screencap -p /sdcard/screen_%date:~-4,4%%date:~-7,2%%date:~-10,2%%time:~-10,10%.png
+
+------------------------------------------------------ 
 ## Multi device
 Good link: https://gist.github.com/teocci/67b0771fc0faa4282c45db8e2fd4c107
 adb -s emulator-5555 install helloWorld.apk
