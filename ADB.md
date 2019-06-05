@@ -99,3 +99,5 @@ adb -s emulator-5555 install helloWorld.apk
 
 
 For go scrcpy -c 1200:1000:10:240
+
+PS: adb connect iphost:port can only connect in one to one.
