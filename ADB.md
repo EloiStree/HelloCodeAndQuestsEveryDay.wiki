@@ -96,3 +96,6 @@ adb -s emulator-5555 install helloWorld.apk
 -d  | To all USB
 -e  | To all remote
 -L Specific
+
+
+For go scrcpy -c 1200:1000:10:240
