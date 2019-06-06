@@ -78,6 +78,9 @@ adb shell input keyevent KEYCODE_HOME
 
 kill all processus  
 adb shell am kill-all
+adb stop com.my.app.package
+adb shell am force-stop com.my.app.package
+
 
 Reboot to default
 adb shell reboot -p
@@ -101,3 +104,9 @@ adb -s emulator-5555 install helloWorld.apk
 For go scrcpy -c 1200:1000:10:240
 
 PS: adb connect iphost:port can only connect in one to one.
+
+
+------------
+Launch application: 
+- Stack post on it: https://stackoverflow.com/questions/6613889/how-to-start-an-android-application-from-the-command-line
+adb shell monkey -p com.package.name -c android.intent.category.LAUNCHER 1
