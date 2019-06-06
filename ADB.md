@@ -111,4 +111,6 @@ Launch application:
 - Stack post on it: https://stackoverflow.com/questions/6613889/how-to-start-an-android-application-from-the-command-line
 adb shell monkey -p com.package.name -c android.intent.category.LAUNCHER 1
 
-- adb shell reboot -p
+- Shutdown adb shell reboot -p
+
+- Sleep mode ? https://stackoverflow.com/questions/16014387/send-android-device-to-sleep-mode
