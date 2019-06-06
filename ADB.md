@@ -115,3 +115,8 @@ adb shell monkey -p com.package.name -c android.intent.category.LAUNCHER 1
 
 - Sleep mode ? https://stackoverflow.com/questions/16014387/send-android-device-to-sleep-mode
   - adb shell input keyevent 26
+
+
+- [adb shell am start -a android.intent.action.VIEW -d file:///storage/sdcard0/test.wav -t audio/wav](https://stackoverflow.com/questions/30437599/how-to-play-one-audio-file-in-android-using-adb-command)
+  - adb shell stagefright -a -o file.mp3
+  - adb shell tinyplay file.wav
