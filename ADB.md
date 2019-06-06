@@ -105,7 +105,9 @@ For go scrcpy -c 1200:1000:10:240
 
 PS: adb connect iphost:port can only connect in one to one.
 
-
+---------
+List of ADB tool:
+- Very good list: https://android.izzysoft.de/applists/category/named/network_admin_adb#group_947
 ------------
 Launch application: 
 - Stack post on it: https://stackoverflow.com/questions/6613889/how-to-start-an-android-application-from-the-command-line
