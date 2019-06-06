@@ -114,3 +114,4 @@ adb shell monkey -p com.package.name -c android.intent.category.LAUNCHER 1
 - Shutdown adb shell reboot -p
 
 - Sleep mode ? https://stackoverflow.com/questions/16014387/send-android-device-to-sleep-mode
+  - adb shell input keyevent 26
