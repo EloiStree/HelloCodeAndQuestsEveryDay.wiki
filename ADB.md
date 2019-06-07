@@ -91,6 +91,18 @@ adb shell setprop debug.oculus.videoResolution 1024
 
 adb shell screencap -p /sdcard/screen_%date:~-4,4%%date:~-7,2%%date:~-10,2%%time:~-10,10%.png
 
+
+---------------------------
+## Oculus
+https://developer.oculus.com/documentation/mobilesdk/latest/concepts/mobile-localprefs/  
+https://developer.oculus.com/documentation/mobilesdk/latest/concepts/mobile-ovrmetricstool/  
+  
+adb shell setprop debug.oculus.omms.enableGraph (true|false) // show or hide the graph   
+adb shell setprop debug.oculus.omms.enableStats (true|false) // show or hide the stats  
+
+https://developer.oculus.com/documentation/mobilesdk/latest/concepts/mobile-localprefs/   
+adb install -r = override the current apk if found
+
 ------------------------------------------------------ 
 ## Multi device
 Good link: https://gist.github.com/teocci/67b0771fc0faa4282c45db8e2fd4c107
