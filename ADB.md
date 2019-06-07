@@ -269,3 +269,8 @@ adb devices -l
 - adb -s 123abc12 shell getprop ro.product.model
   - ro.product.device
   - ro.product.name
+
+
+-------------
+Can have ip address form ADB ?
+http://rapidprogrammer.com/how-to-get-android-ip-address-from-adb-commandline-shell
