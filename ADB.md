@@ -240,3 +240,20 @@ adb shell input tap 500 1450
 ## Swipe
 https://stackoverflow.com/questions/7789826/adb-shell-input-events
 adb shell input swipe 100 500 100 1450 100
+
+-------------------
+
+------------
+Launch application: 
+- Stack post on it: https://stackoverflow.com/questions/6613889/how-to-start-an-android-application-from-the-command-line
+adb shell monkey -p com.package.name -c android.intent.category.LAUNCHER 1
+
+- Shutdown adb shell reboot -p
+
+- Sleep mode ? https://stackoverflow.com/questions/16014387/send-android-device-to-sleep-mode
+  - adb shell input keyevent 26
+
+adb devices -l
+- adb -s 123abc12 shell getprop ro.product.model
+  - ro.product.device
+  - ro.product.name
