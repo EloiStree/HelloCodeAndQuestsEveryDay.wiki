@@ -274,3 +274,8 @@ adb devices -l
 -------------
 Can have ip address form ADB ?
 http://rapidprogrammer.com/how-to-get-android-ip-address-from-adb-commandline-shell
+
+
+-------------
+Access IP from adb ?
+https://stackoverflow.com/questions/1720346/how-to-get-the-android-emulators-ip-address
