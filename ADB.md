@@ -283,8 +283,8 @@ https://stackoverflow.com/questions/1720346/how-to-get-the-android-emulators-ip-
 
 -------------
 Access ip of the devices:
-adb tcpip 5555
-adb shell ip addr show wlan0
+adb tcpip 5555   
+adb shell ip addr show wlan0  
 ```7: wlan0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group default qlen 3000
     link/ether 2c:26:17:44:dd:34 brd ff:ff:ff:ff:ff:ff
     inet 192.168.1.114/24 brd 192.168.1.255 scope global wlan0
