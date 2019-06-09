@@ -298,7 +298,10 @@ adb shell ip addr show wlan0
     inet6 fe80::2e26:17ff:fe44:dd34/64 scope link
        valid_lft forever preferred_lft forever
 ```
+-----------
+Launch web browser
 
+adb shell am start -a android.intent.action.VIEW -d 'http://stackoverflow.com/?uid=isme\&debug=true'
 
 --------------
 
