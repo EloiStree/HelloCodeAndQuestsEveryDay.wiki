@@ -279,3 +279,20 @@ http://rapidprogrammer.com/how-to-get-android-ip-address-from-adb-commandline-sh
 -------------
 Access IP from adb ?
 https://stackoverflow.com/questions/1720346/how-to-get-the-android-emulators-ip-address
+
+
+-------------
+Access ip of the devices:
+adb tcpip 5555
+adb shell ip addr show wlan0
+```7: wlan0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group default qlen 3000
+    link/ether 2c:26:17:44:dd:34 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.1.114/24 brd 192.168.1.255 scope global wlan0
+       valid_lft forever preferred_lft forever
+    inet6 fd34:12f9:b1ce:9100:9041:a575:693c:83da/64 scope global temporary dynamic
+       valid_lft 6926sec preferred_lft 3326sec
+    inet6 fd34:12f9:b1ce:9100:2e26:17ff:fe44:dd34/64 scope global mngtmpaddr dynamic
+       valid_lft 6926sec preferred_lft 3326sec
+    inet6 fe80::2e26:17ff:fe44:dd34/64 scope link
+       valid_lft forever preferred_lft forever
+```
