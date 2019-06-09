@@ -19,8 +19,8 @@ _Learn to develop with the Quest_
 - [Virtual Reality (FR)](https://eloistree.page.link/vr)
 
 ## Code & Quest
-- [Raw Playlist]()
-- 
+- [Raw Playlist >](https://www.youtube.com/watch?v=KhFASODZru8&list=PLFAQMlaJo92J_s2CzBp-uk3mtspLXlLf8)
+
 
 ------------------------------
 ## General knowledge (WIP
