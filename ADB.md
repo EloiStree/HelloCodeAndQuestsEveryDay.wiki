@@ -296,3 +296,9 @@ adb shell ip addr show wlan0
     inet6 fe80::2e26:17ff:fe44:dd34/64 scope link
        valid_lft forever preferred_lft forever
 ```
+
+
+--------------
+
+Cool tool:adbLink
+https://www.jocala.com/
