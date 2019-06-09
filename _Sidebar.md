@@ -9,8 +9,8 @@ _Learn to develop with the Quest_
 ### ADB 
 - [What is ADB ?](HelloADB)
   - Install: 
-    - [Java](HelloADB#InstallJava) 
-    - [ADB](HelloADB#InstallADB)
+  - [Java](HelloADB#InstallJava) 
+  - [ADB](HelloADB#InstallADB)
 - [Command line?](AdbCommands)
 - [ADB Tools](AdbTools)
   -[ADB Utility for Quest >](https://eloiexperiments.page.link/tools)
