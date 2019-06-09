@@ -11,8 +11,7 @@ _Learn to develop with the Quest_
   - Install: [Java](HelloADB#InstallJava) [ADB](HelloADB#InstallADB)
 - [Command line?](AdbCommands)
 - [ADB Tools](AdbTools)
- -Download:
-    -[ADB Utility for Quest >](https://eloiexperiments.page.link/tools)
+  -[ADB Utility for Quest >](https://eloiexperiments.page.link/tools)
 ### Other workshop
 - [Unity (FR)](https://eloistree.page.link/unity)
 - [Virtual Reality (FR)](https://eloistree.page.link/vr)
