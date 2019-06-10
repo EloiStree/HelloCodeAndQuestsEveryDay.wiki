@@ -7,7 +7,7 @@ _Welcome to this tutorial to learn the basic of Hello Oculus Quest to access mor
   - [Unity API](https://docs.unity3d.com/ScriptReference/)
 
 ## Check List
-- [ ] Is Java installed ?
+- [ ] Is Java Developer kit installed ?
 - [ ] Is Android installed ?
   - [ ] Did you define the ADB path in system setting ?
 - [ ] Is Unity Hub Installed ?
@@ -23,11 +23,12 @@ _Welcome to this tutorial to learn the basic of Hello Oculus Quest to access mor
   - [ ] Did you set your account as developer ?
 - [ ] Did you Download the Oculus app on your phone ?
   - [ ] Did you set your Quest as developer from the app ?
-  - Did you connect your phone the PC ?
-- Did you create a scene in Unity ?
-  - Did you add the Oculus Camera Prefab ?
-- Did you configurated the project with optimal setting for Quest ?
-  - (See tutorials)
+- [ ] Did you create a scene in Unity ?
+  - [ ] Did you add the Oculus Camera Prefab ?
+- [ ] Did you configurated the project with optimal setting for Quest ?
+  - [ ] (See tutorials)
+- [ ] did you connected your Quest to PC
+- [ ] Are you ready to enjoy :) ?
 
 ## Unity Check-list
 - [ ] Did you ...
