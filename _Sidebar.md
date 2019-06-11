@@ -75,3 +75,8 @@ _What am I working on ?_
 
 ## For Pirate
 - [The Pirate Bay](https://proxtpb.art/s/?q=oculus+quest&page=0&orderby=99)
+
+___________
+## Oculus Support
+- [Oculus Quest](https://support.oculus.com/quest/)
+- [Rift S](https://support.oculus.com/rift-s/)
