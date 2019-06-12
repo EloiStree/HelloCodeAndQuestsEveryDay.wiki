@@ -70,8 +70,11 @@ _What am I working on ?_
 ## Others
 - [Oculus Connect](OculusConnect)
 
-## Cool Youtube for the Quest
+## Guys to follow for the Quest
 - [RaMarcus >](https://www.youtube.com/user/RaMarcus)
+  - [Lot's of good video on Quest](https://www.youtube.com/user/RaMarcus/search?query=quest)
+- [Antony Vitillo](https://www.linkedin.com/in/antony-vitillo-vr/detail/recent-activity/)
+  - [Super good review](https://skarredghost.com/2019/06/12/oculus-quest-review-vr/)
 
 ## For Pirate
 - [The Pirate Bay](https://proxtpb.art/s/?q=oculus+quest&page=0&orderby=99)
