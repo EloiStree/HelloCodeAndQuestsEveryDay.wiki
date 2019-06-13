@@ -1,4 +1,8 @@
 # Learn
+## User 
+- [Bluetooth Connection](BluetoohConnection)
+
+
 ## Developer
 _Learn to develop with the Quest_
 - [Where to start ?](HelloOculusQuest)
@@ -20,41 +24,22 @@ _Learn to develop with the Quest_
 - [Unity (FR)](https://eloistree.page.link/unity)
 - [Virtual Reality (FR)](https://eloistree.page.link/vr)
 
-## Code & Quest
-- [Raw Playlist >](https://www.youtube.com/watch?v=KhFASODZru8&list=PLFAQMlaJo92J_s2CzBp-uk3mtspLXlLf8)
-
-
-------------------------------
-## General knowledge (WIP
-- [How to sideload ?](#)
-
 ---------------------------------------------
 # Menu
 - [Home](Home)
-- [Bluetooth Connection](BluetoohConnection)
-- Game
-  - [Free games](FreeGames)
-  - [Cool games](CoolGames)
-  - [Incoming](IncomingGames)
-- Video
-  - [Cool video on web](CoolVideo)
-- Side-load website
-  - In Coming
+- Game Showcase: [Free](#), [Cool](#), [Incoming](#)
+- Cool stuffs of the web:
+  - [Design][https://github.com/EloiStree/CodeAndQuestsEveryday/issues/132)
+  - [Craft][https://github.com/EloiStree/CodeAndQuestsEveryday/issues/128)
 
 ## Quests Every Day
 _What am I working on ?_   
-- [Youtube](https://www.youtube.com/channel/UComxuwj8ulaREOdtNwwhI-w/search?view_as=subscriber&query=Quest) - [Discord](https://discord.gg/U4PpdEj)    
-- [Last Issue Update](https://github.com/EloiStree/CodeAndQuestsEveryday/issues?utf8=%E2%9C%93&q=is%3Aissue+sort%3Aupdated-desc+)
-- [All the daily log](https://github.com/EloiStree/CodeAndQuestsEveryday/issues?q=is%3Aissue+label%3ADailyLog+is%3Aopen)
-
-### Games
-- [Unkodwn Radio VR >](https://eloistree.itch.io/2019-05-27-unknowradiovr)
-- [Basket Ball VR >](#)
-- [Dodge Bullets >](#)
-- [Buy my games >](https://eloistree.itch.io/)
-#### For Patreon
-- [Download all in one >](http://eloiexperiments.page.link/download_games)
-
+- [Youtube](https://codeandquests.page.link/youtube) - [Discord](https://codeandquests.page.link/talk)    
+- [Last Issue Update](https://codeandquests.page.link/lastupdate)
+- [All the daily log](https://codeandquests.page.link/dailylog)
+- [Download Games](https://codeandquests.page.link/games)
+## For Patreon
+[Games](https://eloiexperiments.page.link/games) - [Tools](https://eloiexperiments.page.link/tools) - [Unity Code](https://eloiexperiments.page.link/unitycode)
 ## Work in progress
 - [Announcement](Announcement)
 - [Oculus Insight](OculusInsight)
@@ -63,7 +48,7 @@ _What am I working on ?_
 - [Unboxing](Unboxing)
 - [Stupid way to break](StupidWayToBreak)
 - [Use ADB](HelloADB)
-## Search shortcut
+## Stay updated
 - "Oculus Quest"  
   - [Reddit](https://www.reddit.com/r/OculusQuest/search/?q=oculus%20quest&restrict_sr=1) -  [Youtube](https://www.youtube.com/results?search_query=oculus+quest&sp=CAI%253D) - [Oculus Forum](https://forums.oculusvr.com/developer/search?Search=oculus+quest)
 
@@ -83,3 +68,8 @@ ___________
 ## Oculus Support
 - [Oculus Quest](https://support.oculus.com/quest/)
 - [Rift S](https://support.oculus.com/rift-s/)
+
+## About the team:
+_Yes I am alone ;)_
+_Feel free to join_
+- [Éloi Strée](https://codeandquests.page.link/eloi)
