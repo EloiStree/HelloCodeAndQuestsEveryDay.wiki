@@ -55,6 +55,7 @@ adb shell am start -a android.settings.BLUETOOTH_SETTINGS
 [![Image](https://images-na.ssl-images-amazon.com/images/I/81x%2B6kvGzCL._SL1500_.jpg)](https://www.amazon.fr/Manette-sans-fil-pour-Xbox/dp/B077YLDC5N/ref=sr_1_6?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=xbox+controller+one&qid=1560391069&s=gateway&sr=8-6)
 
 ## HC-06 
+[![Image](https://images-na.ssl-images-amazon.com/images/I/610tv66gJCL._SL1001_.jpg)](https://www.amazon.fr/s?k=hc06+hc05&__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&ref=nb_sb_noss)
 
 ## Bluetooth receptor
 [![Image](https://images-na.ssl-images-amazon.com/images/I/51aRdks5XWL._SX522_.jpg)](
