@@ -37,7 +37,6 @@ _Learn to develop with the Quest_
 - [Virtual Reality (FR)](https://eloistree.page.link/vr)
 ## General knowledge
 - [Bluetooth Connection](BluetoohConnection)
-- [Web VR Games >](https://github.com/EloiStree/FreeWebVRForQuest)
 
 -----------------------------------------
 # Technifutur - AR/VR Game Developer
@@ -55,7 +54,7 @@ Section:
 # Stay tuned on web news
 ## Topics
 - Game Showcase: 
-  - [Free](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/179), [Incoming](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/168)
+  - [Free](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/179), [Incoming](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/168), [Web VR >](https://github.com/EloiStree/FreeWebVRForQuest)
 - Cool stuffs of the web:
   - [Design](https://github.com/EloiStree/CodeAndQuestsEveryday/issues/132), [Craft](https://github.com/EloiStree/CodeAndQuestsEveryday/issues/128)
 ## Channels
