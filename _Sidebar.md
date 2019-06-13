@@ -1,4 +1,4 @@
-## Quests Every Day
+## Code & Quests Every Day
 _What am I working on ?_   
 - [Youtube](https://codeandquests.page.link/youtube) - [Discord](https://codeandquests.page.link/talk)    
 - [Last Issue Update](https://codeandquests.page.link/lastupdate)
@@ -8,7 +8,7 @@ _What am I working on ?_
 #### For Patreon   
 [Games](https://eloiexperiments.page.link/games) - [Tools](https://eloiexperiments.page.link/tools) - [Unity Code](https://eloiexperiments.page.link/unitycode)
 --------------------------
-# Introduction
+# Just us
 ## General knowledge
 - [Bluetooth Connection](BluetoohConnection)
 ## Developers
@@ -31,6 +31,15 @@ _Learn to develop with the Quest_
 ### Other workshop
 - [Unity (FR)](https://eloistree.page.link/unity)
 - [Virtual Reality (FR)](https://eloistree.page.link/vr)
+
+-----------------------------------------
+# Technifutur - AR/VR Game Developer
+_August workshop_
+[ToDoToday](ToDoToday)
+- [Objective(s)](TechnifuturAugust2019_Objective)
+- [06-08 Aug: Artists meet Developers](TechnifuturAugust2019_ArtAndDev)
+- [09-30 Aug: Let's go for a quest](TechnifuturAugust2019_LetQuest)
+- [09-12 Sept: XR game jam](TechnifuturAugust2019_XRGameJam)
 
 ---------------------------------------------
 # Menu
