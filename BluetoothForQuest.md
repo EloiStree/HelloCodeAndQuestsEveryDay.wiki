@@ -5,7 +5,7 @@ Version: [English](https://youtu.be/XTZCgmUEkhQ)-[French](https://youtu.be/WCx6S
 ```
 adb devices -l 
 adb install pathOf.apk
-adb shell pm list packages - -i -3
+adb shell pm list packages -f -i -3
 adb shell am start -a android.settings.BLUETOOTH_SETTINGS
 ```
 
