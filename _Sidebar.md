@@ -37,8 +37,8 @@ _Learn to develop with the Quest_
 
 -----------------------------------------
 # Technifutur - AR/VR Game Developer
-_August workshop_
-[ToDoToday](ToDoToday)
+_August workshop_    
+[ToDoToday](ToDoToday)    
 - [Objective(s)](TechnifuturAugust2019_Objective)
 - [06-08 Aug: Artists meet Developers](TechnifuturAugust2019_ArtAndDev)
 - [09-30 Aug: Let's go for a quest](TechnifuturAugust2019_LetQuest)
@@ -50,20 +50,21 @@ Section:
 ---------------------------------------------
 # Stay tuned on web news
 ## Topics
-- Game Showcase: [Free](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/179), [Incoming](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/168)
+- Game Showcase: 
+  - [Free](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/179), [Incoming](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/168)
 - Cool stuffs of the web:
-  - [Design](https://github.com/EloiStree/CodeAndQuestsEveryday/issues/132)
-  - [Craft](https://github.com/EloiStree/CodeAndQuestsEveryday/issues/128)
+  - [Design](https://github.com/EloiStree/CodeAndQuestsEveryday/issues/132), [Craft](https://github.com/EloiStree/CodeAndQuestsEveryday/issues/128)
 ## Channels
 ### Oculus Quest  
   - [Reddit](https://www.reddit.com/r/OculusQuest/search/?q=oculus%20quest&restrict_sr=1) -  [Youtube](https://www.youtube.com/results?search_query=oculus+quest&sp=CAI%253D) - [Oculus Forum](https://forums.oculusvr.com/developer/search?Search=oculus+quest)
-## For Pirate
-- [The Pirate Bay](https://proxtpb.art/s/?q=oculus+quest&page=0&orderby=99)
 #### Guys to follow
 - [RaMarcus >](https://www.youtube.com/user/RaMarcus)
   - [Lot's of good video on Quest](https://www.youtube.com/user/RaMarcus/search?query=quest)
 - [Antony Vitillo](https://www.linkedin.com/in/antony-vitillo-vr/detail/recent-activity/)
   - [Super good review](https://skarredghost.com/2019/06/12/oculus-quest-review-vr/)
+#### For Pirate
+- [The Pirate Bay](https://proxtpb.art/s/?q=oculus+quest&page=0&orderby=99)
+
 -----------------------------
 ## Work in progress
 - [Announcement](Announcement)
@@ -72,12 +73,11 @@ Section:
 - [Publish](Publish)
 - [Unboxing](Unboxing)
 - [Stupid way to break](StupidWayToBreak)
-- [Use ADB](HelloADB)
-
-
-
 ___________
 ## Oculus 
+### API
+- Unity [Manual](https://docs.unity3d.com/Manual/VROverview.html), [Script](https://docs.unity3d.com/ScriptReference/index.html)
+- Oculus: [OVR](https://developer.oculus.com/documentation/unity/latest/concepts/unity-utilities-overview/#unity-utilities-ovrplugin)
 ### Support
 - [Oculus Quest](https://support.oculus.com/quest/)
 - [Rift S](https://support.oculus.com/rift-s/)
