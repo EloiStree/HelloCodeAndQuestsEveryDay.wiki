@@ -1,8 +1,15 @@
-# Learn
-## Users
+## Quests Every Day
+_What am I working on ?_   
+- [Youtube](https://codeandquests.page.link/youtube) - [Discord](https://codeandquests.page.link/talk)    
+- [Last Issue Update](https://codeandquests.page.link/lastupdate)
+- [All the daily log](https://codeandquests.page.link/dailylog)
+- [Download Games](https://codeandquests.page.link/games)
+#### For Patreon
+[Games](https://eloiexperiments.page.link/games) - [Tools](https://eloiexperiments.page.link/tools) - [Unity Code](https://eloiexperiments.page.link/unitycode)
+--------------------------
+# Introduction
+## General knowledge
 - [Bluetooth Connection](BluetoohConnection)
-
---------------------------------------------
 ## Developers
 _Learn to develop with the Quest_
 - [Where to start ?](HelloOculusQuest)
@@ -32,14 +39,7 @@ _Learn to develop with the Quest_
   - [Design](https://github.com/EloiStree/CodeAndQuestsEveryday/issues/132)
   - [Craft](https://github.com/EloiStree/CodeAndQuestsEveryday/issues/128)
 
-## Quests Every Day
-_What am I working on ?_   
-- [Youtube](https://codeandquests.page.link/youtube) - [Discord](https://codeandquests.page.link/talk)    
-- [Last Issue Update](https://codeandquests.page.link/lastupdate)
-- [All the daily log](https://codeandquests.page.link/dailylog)
-- [Download Games](https://codeandquests.page.link/games)
-## For Patreon
-[Games](https://eloiexperiments.page.link/games) - [Tools](https://eloiexperiments.page.link/tools) - [Unity Code](https://eloiexperiments.page.link/unitycode)
+
 ## Work in progress
 - [Announcement](Announcement)
 - [Oculus Insight](OculusInsight)
