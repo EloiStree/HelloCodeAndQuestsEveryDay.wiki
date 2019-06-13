@@ -10,7 +10,8 @@ _What am I working on ?_
 
 --------------------------
 
-# Just us
+# Let's do a quest !
+_Find here steps that I think could help you join us in this adventure_
 ## General knowledge
 - [Bluetooth Connection](BluetoohConnection)
 ## Developers
