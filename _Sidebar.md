@@ -29,6 +29,9 @@ _Learn to develop with the Quest_
 - [ADB Tools](AdbTools)
   - [ADBTool >](https://sourceforge.net/projects/adbtool/)
   -[ADB Utility for Quest >](https://eloiexperiments.page.link/tools)
+
+### Oculus API
+- [Where to learn OVR API](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/208)
 ### Quest specifics
 - [The pass through camera](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/206)
 - [Tear down](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/59)
@@ -37,6 +40,13 @@ _Learn to develop with the Quest_
 - [Virtual Reality (FR)](https://eloistree.page.link/vr)
 ## General knowledge
 - [Bluetooth Connection](BluetoohConnection)
+
+## Oculus "Fan boy"
+_Learn this subject make your hardly link to Oculus services. That can not be present on other headset_
+- ~[Avatar SDK >](https://developer.oculus.com/documentation/pcsdk/latest/)~
+- ~[Audio SDK >](https://developer.oculus.com/documentation/pcsdk/latest/)~
+- ~[Platfrom SDK >](https://developer.oculus.com/documentation/pcsdk/latest/)~
+- [Full list >](https://developer.oculus.com/documentation/platform/latest/concepts/book-plat-sdk-intro/)
 
 -----------------------------------------
 # Technifutur - AR/VR Game Developer
