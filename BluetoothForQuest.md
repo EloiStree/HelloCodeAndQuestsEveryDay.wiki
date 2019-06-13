@@ -11,9 +11,9 @@ adb shell am start -a android.settings.BLUETOOTH_SETTINGS
 
 # Bluetooth
 
-1. Enter Developer mode
-2. Install ADB on your PC
-3. Define the Window Path System for ADB
+1. Enter [Developer mode](issues/28)
+2. Install [ADB on your PC](issues/178)
+3. Define the [Window Path System for ADB](https://github.com/EloiStree/CodeAndQuestsEveryday/issues/200)
 3. Plug your Quest on the PC
 
 ## From adb
@@ -29,9 +29,9 @@ adb shell am start -a android.settings.BLUETOOTH_SETTINGS
 3. Download: [Android Setting APK](https://gitlab.com/eloistree/eloiexperimentsfreequestgamestosideload/blob/master/AndroidSetting.apk)
 4. Type ```adb install "pathofthetool/AndroidSetting.apk```
 5. Go in Library > TV > the "Setting" application > Bluetooth setting
-6. Pair/Connect your device (if not recognize turn off and on bluetooth)
+6. Pair/Connect your device (if not recognize turn off and on Bluetooth)
 
-### By Sideload
+### By SideQuest
 1. Install side Quest https://github.com/the-expanse/SideQuest/releases
 2. Add my repository link : https://gitlab.com/eloistree/eloiexperimentsfreequestgamestosideload/raw/master/
 3. Install "Android Setting"
