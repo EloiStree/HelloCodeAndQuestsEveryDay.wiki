@@ -12,8 +12,7 @@ _What am I working on ?_
 
 # Let's do a quest !
 _Find here steps that I think could help you join us in this adventure_
-## General knowledge
-- [Bluetooth Connection](BluetoohConnection)
+
 ## Developers
 _Learn to develop with the Quest_
 - [Where to start ?](HelloOculusQuest)
@@ -34,6 +33,8 @@ _Learn to develop with the Quest_
 ### Other workshop
 - [Unity (FR)](https://eloistree.page.link/unity)
 - [Virtual Reality (FR)](https://eloistree.page.link/vr)
+## General knowledge
+- [Bluetooth Connection](BluetoohConnection)
 
 -----------------------------------------
 # Technifutur - AR/VR Game Developer
@@ -47,7 +48,7 @@ _August workshop_
 ---------------------------------------------
 # Menu
 - [Home](Home)
-- Game Showcase: [Free](#), [Cool](#), [Incoming](#)
+- Game Showcase: [Free](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/179), [Incoming](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/168)
 - Cool stuffs of the web:
   - [Design](https://github.com/EloiStree/CodeAndQuestsEveryday/issues/132)
   - [Craft](https://github.com/EloiStree/CodeAndQuestsEveryday/issues/128)
