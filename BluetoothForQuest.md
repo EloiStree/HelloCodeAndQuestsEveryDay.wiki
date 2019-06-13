@@ -1,5 +1,5 @@
 # Video tutorial
-[![Default Alt](https://img.youtube.com/vi/XTZCgmUEkhQ/_mqdefault.jpg)](https://youtu.be/XTZCgmUEkhQ)  
+[![Default Alt](https://img.youtube.com/vi/XTZCgmUEkhQ/mqdefault.jpg)](https://youtu.be/XTZCgmUEkhQ)  
 Version: [English](https://youtu.be/XTZCgmUEkhQ)-[French](https://youtu.be/WCx6S_YbpBY)
 ## Command line used
 ```
