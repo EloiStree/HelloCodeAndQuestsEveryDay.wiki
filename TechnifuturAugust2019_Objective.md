@@ -12,5 +12,5 @@ Participants should be able to:
 - Developers: Have a general understanding of optimisation on Unity for Android & VR
 - Artists: Have an idea of the new tool possibilities that offer VR
 - Learn to co-create game between developers and artists requirement
-- Publish an alpha version of the game on unofficial store
+- Publish an alpha version of created game on unofficial store
  
