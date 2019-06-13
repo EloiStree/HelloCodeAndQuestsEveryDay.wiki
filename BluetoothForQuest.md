@@ -57,6 +57,6 @@ adb shell am start -a android.settings.BLUETOOTH_SETTINGS
 ## HC-06 
 [![Image](https://images-na.ssl-images-amazon.com/images/I/610tv66gJCL._SL1001_.jpg)](https://www.amazon.fr/s?k=hc06+hc05&__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&ref=nb_sb_noss)
 
-## Bluetooth receptor
+## Bluetooth receptor / Transmittor
 [![Image](https://images-na.ssl-images-amazon.com/images/I/51aRdks5XWL._SX522_.jpg)](
 https://www.amazon.com/INorton-Bluetooth-Wireless-Transmitter-Headphone/dp/B07CZYDGHW/ref=sr_1_18?keywords=audio+transmitting&qid=1558603560&s=gateway&sr=8-18)
