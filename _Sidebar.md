@@ -24,11 +24,10 @@ _Learn to develop with the Quest_
 - [Unity/Quest Advance Topic](UnityQuestAdvanceTopic)
 ### ADB 
 - [What is ADB ?](HelloADB)
-  - Install: 
-  - [Java](HelloADB#InstallJava) 
-  - [ADB](HelloADB#InstallADB)
+  - Install: [Java](HelloADB#InstallJava), [ADB](HelloADB#InstallADB)
 - [Command line?](AdbCommands)
 - [ADB Tools](AdbTools)
+  - [ADBTool >](https://sourceforge.net/projects/adbtool/)
   -[ADB Utility for Quest >](https://eloiexperiments.page.link/tools)
 ### Other workshop
 - [Unity (FR)](https://eloistree.page.link/unity)
@@ -45,15 +44,27 @@ _August workshop_
 - [09-30 Aug: Let's go for a quest](TechnifuturAugust2019_LetQuest)
 - [09-12 Sept: XR game jam](TechnifuturAugust2019_XRGameJam)
 
+Section:
+- [VR tools for Artists](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/80)
+- [Quest: Performance & optimisation](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/204)
 ---------------------------------------------
-# Menu
-- [Home](Home)
+# Stay tuned on web news
+## Topics
 - Game Showcase: [Free](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/179), [Incoming](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/168)
 - Cool stuffs of the web:
   - [Design](https://github.com/EloiStree/CodeAndQuestsEveryday/issues/132)
   - [Craft](https://github.com/EloiStree/CodeAndQuestsEveryday/issues/128)
-
-
+## Channels
+### Oculus Quest  
+  - [Reddit](https://www.reddit.com/r/OculusQuest/search/?q=oculus%20quest&restrict_sr=1) -  [Youtube](https://www.youtube.com/results?search_query=oculus+quest&sp=CAI%253D) - [Oculus Forum](https://forums.oculusvr.com/developer/search?Search=oculus+quest)
+## For Pirate
+- [The Pirate Bay](https://proxtpb.art/s/?q=oculus+quest&page=0&orderby=99)
+#### Guys to follow
+- [RaMarcus >](https://www.youtube.com/user/RaMarcus)
+  - [Lot's of good video on Quest](https://www.youtube.com/user/RaMarcus/search?query=quest)
+- [Antony Vitillo](https://www.linkedin.com/in/antony-vitillo-vr/detail/recent-activity/)
+  - [Super good review](https://skarredghost.com/2019/06/12/oculus-quest-review-vr/)
+-----------------------------
 ## Work in progress
 - [Announcement](Announcement)
 - [Oculus Insight](OculusInsight)
@@ -62,24 +73,12 @@ _August workshop_
 - [Unboxing](Unboxing)
 - [Stupid way to break](StupidWayToBreak)
 - [Use ADB](HelloADB)
-## Stay updated
-- "Oculus Quest"  
-  - [Reddit](https://www.reddit.com/r/OculusQuest/search/?q=oculus%20quest&restrict_sr=1) -  [Youtube](https://www.youtube.com/results?search_query=oculus+quest&sp=CAI%253D) - [Oculus Forum](https://forums.oculusvr.com/developer/search?Search=oculus+quest)
 
-## Others
-- [Oculus Connect](OculusConnect)
 
-## Guys to follow for the Quest
-- [RaMarcus >](https://www.youtube.com/user/RaMarcus)
-  - [Lot's of good video on Quest](https://www.youtube.com/user/RaMarcus/search?query=quest)
-- [Antony Vitillo](https://www.linkedin.com/in/antony-vitillo-vr/detail/recent-activity/)
-  - [Super good review](https://skarredghost.com/2019/06/12/oculus-quest-review-vr/)
-
-## For Pirate
-- [The Pirate Bay](https://proxtpb.art/s/?q=oculus+quest&page=0&orderby=99)
 
 ___________
-## Oculus Support
+## Oculus 
+### Support
 - [Oculus Quest](https://support.oculus.com/quest/)
 - [Rift S](https://support.oculus.com/rift-s/)
 
