@@ -1,5 +1,5 @@
 ## August workshop: Technifutur, Let's go for a quest.
-"Au terme de la formation, chaque apprenant aura la capacité de maîtriser un moteur de jeux vidéo pour créer son propre jeu ou de rejoindre une équipe de développement de jeux." [Formation information](http://www.technifutur.be/formations-informatique-formations-pour-demandeurs-d-emploi-formation-game-developer)
+"Au terme de la formation, chaque apprenant aura la capacité de maîtriser un moteur de jeux vidéo pour créer son propre jeu ou de rejoindre une équipe de développement de jeux." [See more about it](http://www.technifutur.be/formations-informatique-formations-pour-demandeurs-d-emploi-formation-game-developer)
 
 In the context of the Technifutur formation. Participants are introduced to Unity3D engine to later work in the video game industry. During this formation, the participant have a initiation to virtual and augmented reality.
 
