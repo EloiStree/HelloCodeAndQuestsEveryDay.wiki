@@ -69,7 +69,8 @@ ___________
 - [Oculus Quest](https://support.oculus.com/quest/)
 - [Rift S](https://support.oculus.com/rift-s/)
 
-## About the team:
+___________
+## About the team
 _Yes I am alone ;)_
 _Feel free to join_
 - [Éloi Strée](https://codeandquests.page.link/eloi)
