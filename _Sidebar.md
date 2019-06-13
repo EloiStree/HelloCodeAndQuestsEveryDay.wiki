@@ -95,6 +95,18 @@ ___________
 - [Oculus Quest](https://support.oculus.com/quest/)
 - [Rift S](https://support.oculus.com/rift-s/)
 
+
+-----------------
+## Real life
+_Code & Quest_   
+_Mini-Jam Workshop_   
+[Say what ?! When ?](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/211)   
+[Learn before coming](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/212)   
+- 10 August, Liège
+- 17 August, Liège 
+- 24 August, Liège
+
+
 ___________
 ## About the team
 _Yes I am alone ;)_   
