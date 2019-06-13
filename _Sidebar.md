@@ -31,6 +31,7 @@ _Learn to develop with the Quest_
   -[ADB Utility for Quest >](https://eloiexperiments.page.link/tools)
 ### Quest specifics
 - [The pass through camera](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/206)
+- [Tear down](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/59)
 ### Other workshop
 - [Unity (FR)](https://eloistree.page.link/unity)
 - [Virtual Reality (FR)](https://eloistree.page.link/vr)
