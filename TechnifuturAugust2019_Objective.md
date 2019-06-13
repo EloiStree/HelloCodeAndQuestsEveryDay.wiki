@@ -3,7 +3,7 @@
 
 In the context of the Technifutur formation. Participants are introduced to Unity3D engine to later work in the video game industry. During this formation, the participant have a initiation to virtual and augmented reality.
 
-This workshop is about learning virtual reality mainly on the Quest but with the perspective of learning on all the virtual reality ecosystem.
+This specialized workshop is about learning virtual reality mainly on the Quest but with the perspective of learning on all the virtual reality ecosystem.
 
 At the end of this section of the workshop.
 Participants should be able to:
