@@ -29,8 +29,8 @@ _Learn to develop with the Quest_
 - [Home](Home)
 - Game Showcase: [Free](#), [Cool](#), [Incoming](#)
 - Cool stuffs of the web:
-  - [Design][https://github.com/EloiStree/CodeAndQuestsEveryday/issues/132)
-  - [Craft][https://github.com/EloiStree/CodeAndQuestsEveryday/issues/128)
+  - [Design](https://github.com/EloiStree/CodeAndQuestsEveryday/issues/132)
+  - [Craft](https://github.com/EloiStree/CodeAndQuestsEveryday/issues/128)
 
 ## Quests Every Day
 _What am I working on ?_   
