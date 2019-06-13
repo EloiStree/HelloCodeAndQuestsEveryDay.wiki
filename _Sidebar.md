@@ -1,9 +1,9 @@
 # Learn
-## User 
+## Users
 - [Bluetooth Connection](BluetoohConnection)
 
-
-## Developer
+--------------------------------------------
+## Developers
 _Learn to develop with the Quest_
 - [Where to start ?](HelloOculusQuest)
 - [What is the Quest ?](InsideTheQuest)
