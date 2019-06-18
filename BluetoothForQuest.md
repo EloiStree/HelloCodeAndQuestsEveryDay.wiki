@@ -43,10 +43,11 @@ adb shell am start -a android.settings.BLUETOOTH_SETTINGS
 ## Connectable device
 ### Keyboard 
 [![Image](https://images-na.ssl-images-amazon.com/images/I/618tgvfu1lL._SL1187_.jpg)](https://www.amazon.fr/Bluestork-BS-KB-MICRO-BT-Bluetooth-compatible/dp/B004GGQXBY/ref=sr_1_12_sspa?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=bluetooth+keyboard&qid=1560390715&s=gateway&sr=8-12-spons&psc=1)   
-
+- Multidevice bluetoothkeyboard: https://www.logitech.com/fr-be/product/k780-multi-device-wireless-keyboard?crid=27
+- https://www.logitech.com/fr-be/product/multi-device-keyboard-k380?crid=27
 #### Tap With Us 
 [![](https://i0.wp.com/www.tapwithus.com/wp-content/uploads/2019/03/Tap-features.jpg?fit=1500%2C1500&ssl=1&_ga=2.245100357.1105344011.1560390799-593239425.1559603649)](https://www.tapwithus.com/)
-
+ 
 
 ## Bluetooht speaker
 [![Image](https://i.ebayimg.com/images/g/ADgAAOSwSVdbrQsS/s-l300.jpg)](https://www.amazon.fr/s?k=bluetooth+speaker&__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&ref=nb_sb_noss_2)
