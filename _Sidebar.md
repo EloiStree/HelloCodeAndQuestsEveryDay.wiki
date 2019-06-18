@@ -42,7 +42,7 @@ _Learn to develop with the Quest_
 ## General knowledge
 - [Bluetooth Connection](BluetoohConnection)
 - [Pain & Sickness](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/252)
-
+- [How to record Quest screen](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/25)
 ## Oculus "Fan boy"
 _Learn this subjects make your hardly link to Oculus services. That can not be present on other headset_
 - ~[Avatar SDK >](https://developer.oculus.com/documentation/pcsdk/latest/)~
