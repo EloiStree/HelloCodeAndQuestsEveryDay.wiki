@@ -41,6 +41,7 @@ _Learn to develop with the Quest_
 - [Virtual Reality (FR)](https://eloistree.page.link/vr)
 ## General knowledge
 - [Bluetooth Connection](BluetoohConnection)
+- [Pain & Sickness](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/252)
 
 ## Oculus "Fan boy"
 _Learn this subjects make your hardly link to Oculus services. That can not be present on other headset_
