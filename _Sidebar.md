@@ -30,6 +30,9 @@ _Learn to develop with the Quest_
   - [ADBTool >](https://sourceforge.net/projects/adbtool/)
   -[ADB Utility for Quest >](https://eloiexperiments.page.link/tools)
 
+### Java /Android
+- [How to make a plug-in](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/325)
+
 ### Oculus API
 - [Where to learn OVR API](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/208)
 ### Quest specifics
