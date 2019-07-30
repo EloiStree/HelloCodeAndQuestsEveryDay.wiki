@@ -24,16 +24,15 @@
 # Cours précédent
 [Réalité Virtuelle](http://eloistree.page.link/vr) | [Base de Unity](http://eloistree.page.link/unity)| [Painting Jam](http://eloistree.page.link/paintingjam)
 :- | :-: | -:
- 
-![VR](https://github.com/EloiStree/HelloVirtualReality/wiki/Image/9lt04vljbccucehlxkll2k2t9ucd0vhc.jpg) |  ![Unity](https://camo.githubusercontent.com/fb30ddec6c3d524133d8a7207b3c6ce9cec8b982/68747470733a2f2f626c6f67732e756e69747933642e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031352f31322f43696e656d61746963496d616765456666656374735f426c6f67706f73745f53637265656e73686f745f30322e6a7067) |  ![Painting](https://camo.githubusercontent.com/ed752ad3f3b8f114631941d642264a68e052b005/68747470733a2f2f766174656c6965722e6e65742f4d7944656d6f2f417061696e746572506879736963732f70726576696577732f7468756d62732f31363132323031345f31303135353536353136343735393233375f3637393837363339345f6f2e6a7067)
+![VR](https://github.com/EloiStree/HelloVirtualReality/wiki/Image/9lt04vljbccucehlxkll2k2t9ucd0vhc.jpg) | ![Unity](https://camo.githubusercontent.com/fb30ddec6c3d524133d8a7207b3c6ce9cec8b982/68747470733a2f2f626c6f67732e756e69747933642e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031352f31322f43696e656d61746963496d616765456666656374735f426c6f67706f73745f53637265656e73686f745f30322e6a7067) | ![Painting](https://camo.githubusercontent.com/ed752ad3f3b8f114631941d642264a68e052b005/68747470733a2f2f766174656c6965722e6e65742f4d7944656d6f2f417061696e746572506879736963732f70726576696577732f7468756d62732f31363132323031345f31303135353536353136343735393233375f3637393837363339345f6f2e6a7067)    
  
 
 ## To Do Today
-[TechnoBel 2018: Specialization VR](https://github.com/EloiStree/HelloVirtualReality/wiki/ToDoToday_SetDec2018_Technobel)
-[TechnoBel 2017: Quick Introduction to VR](https://github.com/EloiStree/2017_11_22_TechnoBel/wiki/ToDoToday)
-[Technifutur 2018: Unity Developer]https://github.com/EloiStree/2018_01_28_GameDeveloperTechnifutur/wiki/AllToDoTodayInOne
-[Technifuture 2018: Basic of Unity For Artists]https://github.com/EloiStree/2018_02_11_HelloUnityForArtists/wiki/ToDoToday
-  -  -  
+- [TechnoBel 2018: Specialization VR](https://github.com/EloiStree/HelloVirtualReality/wiki/ToDoToday_SetDec2018_Technobel)
+- [TechnoBel 2017: Quick Introduction to VR](https://github.com/EloiStree/2017_11_22_TechnoBel/wiki/ToDoToday)
+- [Technifutur 2018: Unity Developer](https://github.com/EloiStree/2018_01_28_GameDeveloperTechnifutur/wiki/AllToDoTodayInOne)
+- [Technifuture 2018: Basic of Unity For Artists](https://github.com/EloiStree/2018_02_11_HelloUnityForArtists/wiki/ToDoToday)
+ 
 
 -------------------------------------------------------------------------
 
