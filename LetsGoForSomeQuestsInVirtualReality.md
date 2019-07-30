@@ -5,16 +5,14 @@
 
 **Points clés:**  _"Le jeu vidéo : son histoire, ses métiers, ses opportunités" , Version Control , Git , C# , Développement d'un jeu vidéo sous Unity 3D , Game Design , Atelier Game Design , Création d'un jeu de société , Support , Programmation , Support - Art , Coaching , Game Design , Kick off (préparation et lancement des projets) , Business , AR/VR , Communication et accompagnement à la recherche d’emploi_
 
-## Objectifs des ateliers suivants 
+## Mes objectifs pour nos ateliers 
 - Pratiquer la création de contenu pour la réalité virtuelle sous Unity 3D;
-- Pratiquer le travail en groupe entre artiste et développeur;
+- Pratiquer le travail en *groupe entre artiste et développeur*;
 - Pratiquer la création de prototypes sous courte durée;
 - Permettre à ceux qui le désir de surfer sur la vague de Noël pour l'Oculus Quest.
+- Explorer les possibilités du package manager comme boit à outil dans un travail de groupe.
+- (╯°□°）╯︵ ┻━┻ Prendre mon pied en vous permettant de créer et d'innover :) !
 
-### Point clés de la formation en général
-- 
-
-### 
 
 ### Mon intension
 
