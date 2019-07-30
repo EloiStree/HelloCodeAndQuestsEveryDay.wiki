@@ -31,7 +31,7 @@ Durée: 6-7-8 août
 **Objectifs conseillés:**   
 - Le 6: Be ready !
   - Création du projet Git 
-  - Définition de 4 mots qui définissent votre jeu
+  - Définition de 4 mots piliers de votre jeu
   - Répartissions des tâches (4 maximum par personne) 
   - Un "Daily scrum" en fin de journée 
 - Le 7: First steps
@@ -51,24 +51,39 @@ Le but ici est multiple:
 - Apprendre à valider un concept théorique avant d'investir des ressources, de l'argent et du temps
 
 
-##  Rien de sert de parler! Jouer d'abord.
-"La règle numéro 1: il est futile d'expliquer ou de parler de la réalité virtuelle à une personne qui n'y a jamais ou peu touché. De ce fait il vous faut d'abord y jouer."   
+##  Rien ne sert de parler! Jouer d'abord.
+"La règle numéro 1: il est futile d'expliquer ou de parler de la réalité virtuelle à une personne qui n'y a jamais expérimenter une des casques. De ce fait, il vous faut d'abord y jouer avant de pratiquer."   
 Durée: 9-14 août   
 
 **Objectifs:**   
 - Le 9: Testez un maximum de casques et de concepts
-  - Création du projet Git 
-  - Définition de 4 mots qui définissent votre jeu
-  - Répartissions des tâches (4 maximum par personne) 
-  - Un "Daily scrum" en fin de journée 
-- Le 14: 
-  - Exécution des deux premiers tâches
-  - Deux "Daily scrum" sur la journée
-  - Jouer sur un brouillon fonctionnel en fin de journée
+  - Casques présents
+    - Window Mixed Reality
+    - Cardboard: Homido Mini
+    - HTC Vive**
+    - Playstation VR**
+    - Oculus Go & Oculus Quest
+    - Oculus Rift
+    - Oculus S
+    - Gear VR
+    - Oculus DK2*
+    - Oculus DK1*
+  - Application à tester (voir liste)
+  - Prévision: Installation d'Android et de Java    
+* "Legacy challenge"
+** Si présent
+   
+- Le 14: Créer votre premier application Oculus Quest (sous Android)
+  - Cours: Installer Java et Android
+  - Cours: Configure et compiler un projet en réalité virtuelle
+  - Cours: Introduction à OVRManager et OVRInput
+  - Atelier: Créez votre premier "hello world" pour le Quest et/ou votre téléphone
 
 ## Abat les Spaghettis ! Vive les boites à outils.
-"Le travail de groupe est un challenge extrême difficile. Mais étonnamment, importer et utiliser le code de dizaines de personnes depuis l'asset store est simple comme bonjour. Le but de la journée est d'apprendre à créer un unitypackage partagé à partir du package manager dans le but de créer des outils utilisables en groupe pour lutter contre le code spaghetti."       
+"Le travail de groupe est un challenge extrême difficile. Mais étonnamment, importer et utiliser le code de dizaines de personnes depuis l'asset store est simple comme bonjour. Le but de la journée est d'apprendre à créer un unitypackage partagé à partir du package manager dans le but de créer des outils utilisables en groupe. Cela pour lutter contre le code spaghetti et simplifier le travail de groupe"       
 Durée: 16 août   
+
+**Objectifs:**   
 - Le 16, matin: Créer ça boite à outils 
   - Cours: Introduction au Unitypackage
   - Cours: Introduction au Unity package manager
@@ -104,41 +119,44 @@ Chaque jour est composé d'un introduction de une à deux heures sur des compét
 
 ### Semaine 1: Principe de base
 **Objectifs conseillés:**   
-- Le 19: Titre
-  - Sujet 
-  - Sujet 
-- Le 20: Titre
-  - Sujet 
-  - Sujet 
-- Le 21: Titre
-  - Sujet 
-  - Sujet 
-- Le 22: Titre
-  - Sujet 
-  - Sujet 
-- Le 23: Titre
-  - Sujet 
-  - Sujet 
+- Le 19: Définir les groupes et brainstorming sur le jeu à mettre en place
+  - Cours proposé: Histoire rapide de la VR et limitations de l'Oculus Quest
+- Le 20: Définir le "Game Concept Document" et mettre en place les bases du projets
+  - Cours proposé: Apprendre à définir un projet et le pitcher
+- Le 21: Commencer à mettre en place les premiers briques du projet
+  - Cours proposé: CCC, l'essence d'un projet et la maladie virtuelle
+- Le 22: Commencer à lier les premiers briques du projet
+  - Cours proposé: Exploration de VRTK et de l'asset store
+- Le 23: Mise en commun du travail de l'équipe pour une premier version jouable
+  - Cours proposé: Utilisation du profiler unity via ADB
+
 ### Semaine 2: Optimisation
 **Objectifs conseillés:**   
-- Le 26: Titre
-  - Sujet 
-  - Sujet 
-- Le 27: Titre
-  - Sujet 
-  - Sujet 
-- Le 28: Titre
-  - Sujet 
-  - Sujet 
-- Le 29: Titre
-  - Sujet 
-  - Sujet 
-- Le 30: Titre
-  - Sujet 
-  - Sujet 
+- Le 26: Mise au points des taches de la semaine
+  - Cours proposé: Assemblage d'objets pour la diminution des drawcalls
+- Le 27: Amélioration graphique et sonore du brouillon de la première semaine
+  - Cours proposé: Créer des faux semblants
+- Le 28: Levée des crayons et finition de la scène
+  - Cours proposé: Exploration des techniques d'optimisations sous Unity
+- Le 29: S'assurer que le jeu est à l'épreuve des gens stupides
+  - Cours proposé: Créer un manifest pour SideQuest
+- Le 30: Publication et présentation des projets de groupe
+  - Cours proposé: Comment pitcher un projet
+
+
 
 ## 40H VR|AR Game Jam: Atelier libre aléatoire.
 "Pratiquer les compétences que vous avez appris les derniers mois sur une projet libre AR|VR.
 La thématique est donnée le lundi matin et les groupes seront composés de manière pseudo aléatoire"    
 
 Durée: 9-10-11-12-13 septembre  
+
+
+
+
+
+------------------------------
+#### Compétences de base
+-
+#### Spécialisation
+- Utilisation de commandes ADB
