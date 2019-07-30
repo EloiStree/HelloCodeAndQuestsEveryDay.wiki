@@ -24,9 +24,11 @@
 
 # Planning
 ## On ne connait une personne qu'après avoir combattu avec elle.
-"Création d'un jeu vidéo sous Unity 3D en groupe de 1-2 artistes avec 1-2 développeurs. Cela en 2.5 x 7 heures."
-Durée: 6-7-8 août
-*Objectif conseillé:* 
+"Création d'un jeu vidéo sous Unity 3D en groupe de 1-2 artistes avec 1-2 développeurs.
+Cela en 2.5 x 7 heures."   
+Durée: 6-7-8 août   
+
+**Objectif conseillé:**   
 - Le 6: Be ready !
   - Création du projet Git 
   - Définition de 4 mots qui définissent votre jeu
@@ -40,10 +42,11 @@ Durée: 6-7-8 août
   - Exécution des deux derniers tâches
   - Un "Daily scrum" sur la journée
   - Présentation d'un prototype fonctionnel en fin de journée
-*Raison de l'atelier:*
+   
+**Raison de l'atelier:**
 Le but ici est multiple:
 - Apprendre à resté simple "KISS"
 - Apprendre à "scoper" un projet
-- Apprendre à se connaitre (entre artistes, développeurs)
-- Apprendre à valider un concept théorique avant d'investir des ressources, l'argent et du temps.
+- Apprendre à se connaitre (entre artistes et développeurs)
+- Apprendre à valider un concept théorique avant d'investir des ressources, de l'argent et du temps
 
