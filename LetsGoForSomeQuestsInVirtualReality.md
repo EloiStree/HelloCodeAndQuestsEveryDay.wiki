@@ -14,7 +14,7 @@
 - Pratiquer la création de contenu pour la réalité virtuelle sous Unity 3D;
 - Pratiquer le travail en *groupe entre artistes et développeurs*;
 - Pratiquer la création de prototypes sous courte durée;
-- Pratiquer la création de boit à outils pour vos projets;
+- Pratiquer la création de boites à outils pour vos projets;
 - Permettre à ceux qui le désir de surfer sur la vague de Noël pour l'Oculus Quest;
 - Vous permettre de devenir des future confrères;
 - ...
