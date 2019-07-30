@@ -34,11 +34,11 @@ Durée: 6-7-8 août
   - Définition de 4 mots qui définissent votre jeu
   - Répartissions des tâches (4 maximum par personne) 
   - Un "Daily scrum" en fin de journée 
-- Le 7:
+- Le 7: First steps
   - Exécution des deux premiers tâches
   - Deux "Daily scrum" sur la journée
   - Jouer sur un brouillon fonctionnel en fin de journée
-- Le 9:
+- Le 9: "Deathline"
   - Exécution des deux derniers tâches
   - Un "Daily scrum" sur la journée
   - Présentation d'un prototype fonctionnel en fin de journée
