@@ -21,12 +21,27 @@
 - (╯°□°）╯︵ ┻━┻ Prendre mon pied en vous permettant de créer et d'innover :) !
 
 -------------------------------------------------------------------------
+# Cours précédent
+[Réalité Virtuelle](http://eloistree.page.link/vr) | [Base de Unity](http://eloistree.page.link/unity)| [Painting Jam](http://eloistree.page.link/paintingjam)
+:- | :-: | -:
+ 
+![VR](https://github.com/EloiStree/HelloVirtualReality/wiki/Image/9lt04vljbccucehlxkll2k2t9ucd0vhc.jpg) |  ![Unity](https://camo.githubusercontent.com/fb30ddec6c3d524133d8a7207b3c6ce9cec8b982/68747470733a2f2f626c6f67732e756e69747933642e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031352f31322f43696e656d61746963496d616765456666656374735f426c6f67706f73745f53637265656e73686f745f30322e6a7067) |  ![Painting](https://camo.githubusercontent.com/ed752ad3f3b8f114631941d642264a68e052b005/68747470733a2f2f766174656c6965722e6e65742f4d7944656d6f2f417061696e746572506879736963732f70726576696577732f7468756d62732f31363132323031345f31303135353536353136343735393233375f3637393837363339345f6f2e6a7067)
+ 
+
+## To Do Today
+[TechnoBel 2018: Specialization VR](https://github.com/EloiStree/HelloVirtualReality/wiki/ToDoToday_SetDec2018_Technobel)
+[TechnoBel 2017: Quick Introduction to VR](https://github.com/EloiStree/2017_11_22_TechnoBel/wiki/ToDoToday)
+[Technifutur 2018: Unity Developer]https://github.com/EloiStree/2018_01_28_GameDeveloperTechnifutur/wiki/AllToDoTodayInOne
+[Technifuture 2018: Basic of Unity For Artists]https://github.com/EloiStree/2018_02_11_HelloUnityForArtists/wiki/ToDoToday
+  -  -  
+
+-------------------------------------------------------------------------
 
 # Planning
 ## On ne connait une personne qu'après avoir combattu avec elle.
-"Création d'un jeu vidéo sous Unity 3D en groupe de 1-2 artistes avec 1-2 développeurs.
-Cela en 2.5 x 7 heures."   
-Durée: 6-7-8 août   
+"Création d'un jeu vidéo sous Unity 3D en groupe de 1-2 artistes avec 1-2 développeurs.   
+Cela en 2.5 x 7 heures."     
+_Durée: 6-7-8 août_   
 
 **Objectifs conseillés:**   
 - Le 6: Be ready !
@@ -53,7 +68,7 @@ Le but ici est multiple:
 
 ##  Rien ne sert de parler! Jouer d'abord.
 "La règle numéro 1: il est futile d'expliquer ou de parler de la réalité virtuelle à une personne qui n'y a jamais expérimenter une des casques. De ce fait, il vous faut d'abord y jouer avant de pratiquer."   
-Durée: 9-14 août   
+_Durée: 9-14 août_   
 
 **Objectifs:**   
 - Le 9: Testez un maximum de casques et de concepts
@@ -81,7 +96,7 @@ Durée: 9-14 août
 
 ## Abat les Spaghettis ! Vive les boites à outils.
 "Le travail de groupe est un challenge extrême difficile. Mais étonnamment, importer et utiliser le code de dizaines de personnes depuis l'asset store est simple comme bonjour. Le but de la journée est d'apprendre à créer un unitypackage partagé à partir du package manager dans le but de créer des outils utilisables en groupe. Cela pour lutter contre le code spaghetti et simplifier le travail de groupe"       
-Durée: 16 août   
+_Durée: 16 août_   
 
 **Objectifs:**   
 - Le 16, matin: Créer ça boite à outils 
@@ -96,7 +111,7 @@ Durée: 16 août
 
 ## Painting Game Jam: La pratique est le meilleur enseignement.
 "Création d'un jeu vidéo pour la réalité virtuel sous Unity 3D en groupe de quatre. La thématique est d'utiliser les outils de dessins propre à la réalité virtuelle pour créer le jeu. Vous deux semaines, 70 heures."    
-Durée: 19-20-21-22-23 août et le 26-27-28-29-30 août  
+_Durée: 19-20-21-22-23 août et le 26-27-28-29-30 août_ 
 
 
 Il faut tout une vie pour étudier les compétences nécessaires à l'industrie du jeu vidéo.    
@@ -146,17 +161,6 @@ Chaque jour est composé d'un introduction de une à deux heures sur des compét
 
 
 ## 40H VR|AR Game Jam: Atelier libre aléatoire.
-"Pratiquer les compétences que vous avez appris les derniers mois sur une projet libre AR|VR.
+"Pratiquer les compétences que vous avez appris les derniers mois sur une projet libre AR ou VR.
 La thématique est donnée le lundi matin et les groupes seront composés de manière pseudo aléatoire"    
-
-Durée: 9-10-11-12-13 septembre  
-
-
-
-
-
-------------------------------
-#### Compétences de base
--
-#### Spécialisation
-- Utilisation de commandes ADB
+_Durée: 9-10-11-12-13 septembre_  
