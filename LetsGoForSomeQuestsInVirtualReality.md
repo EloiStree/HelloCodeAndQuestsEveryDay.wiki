@@ -28,7 +28,7 @@
 Cela en 2.5 x 7 heures."   
 Durée: 6-7-8 août   
 
-**Objectif conseillé:**   
+**Objectifs conseillés:**   
 - Le 6: Be ready !
   - Création du projet Git 
   - Définition de 4 mots qui définissent votre jeu
