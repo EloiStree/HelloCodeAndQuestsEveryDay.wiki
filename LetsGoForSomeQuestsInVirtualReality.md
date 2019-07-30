@@ -3,7 +3,7 @@
 [Formation de concepteur d'applications de réalité virtuelle et augmentée.](http://www.technifutur.be/formations-informatique-formations-pour-demandeurs-d-emploi-formation-game-developer)
 - Au terme de la formation, chaque apprenant aura la capacité de maîtriser un moteur de jeux vidéo pour créer son propre jeu ou de rejoindre une équipe de développement de jeux.
 
-**Points clés:**  "Le jeu vidéo : son histoire, ses métiers, ses opportunités", Version Control, Git, C#, Développement d'un jeu vidéo sous Unity 3D, Game Design, Atelier Game Design, Création d'un jeu de société, Support, Programmation, Support - Art, Coaching, Game Design, Kick off (préparation et lancement des projets), Business, AR/VR, Communication et accompagnement à la recherche d’emploi_
+**Points clés:**  _"Le jeu vidéo : son histoire, ses métiers, ses opportunités" , Version Control , Git , C# , Développement d'un jeu vidéo sous Unity 3D , Game Design , Atelier Game Design , Création d'un jeu de société , Support , Programmation , Support - Art , Coaching , Game Design , Kick off (préparation et lancement des projets) , Business , AR/VR , Communication et accompagnement à la recherche d’emploi_
 
 ## Objectifs des ateliers suivants 
 - Pratiquer la création de contenu pour la réalité virtuelle sous Unity 3D;
