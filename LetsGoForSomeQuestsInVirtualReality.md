@@ -38,7 +38,7 @@ Durée: 6-7-8 août
   - Exécution des deux premiers tâches
   - Deux "Daily scrum" sur la journée
   - Jouer sur un brouillon fonctionnel en fin de journée
-- Le 9: "Deathline"
+- Le 8: "Deathline"
   - Exécution des deux derniers tâches
   - Un "Daily scrum" sur la journée
   - Présentation d'un prototype fonctionnel en fin de journée
