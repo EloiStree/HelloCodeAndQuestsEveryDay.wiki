@@ -17,7 +17,7 @@ C.  Pratiquer la création de prototypes sous courte durée;
 D. Pratiquer la création de boites à outils pour vos projets;  
 E. Permettre à ceux qui le désir de surfer sur la vague de Noël pour l'Oculus Quest;  
 F. Vous permettre de devenir des future confrères;  
-- ...  
+...  
 G. (╯°□°）╯︵ ┻━┻ Prendre mon pied en vous permettant de créer et d'innover :) !  
 
 -------------------------------------------------------------------------
