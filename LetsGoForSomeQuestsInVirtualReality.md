@@ -11,14 +11,14 @@
 - Savoir se rendre autonome et **indispensable** à l'équipe.
 
 ## Mes objectifs pour nos ateliers 
-- Pratiquer la création de contenu pour la réalité virtuelle sous Unity 3D;
-- Pratiquer le travail en *groupe entre artistes et développeurs*;
-- Pratiquer la création de prototypes sous courte durée;
-- Pratiquer la création de boites à outils pour vos projets;
-- Permettre à ceux qui le désir de surfer sur la vague de Noël pour l'Oculus Quest;
-- Vous permettre de devenir des future confrères;
-- ...
-- (╯°□°）╯︵ ┻━┻ Prendre mon pied en vous permettant de créer et d'innover :) !
+A. Pratiquer la création de contenu pour la réalité virtuelle sous Unity 3D;  
+B. Pratiquer le travail en *groupe entre artistes et développeurs*;  
+C.  Pratiquer la création de prototypes sous courte durée;  
+D. Pratiquer la création de boites à outils pour vos projets;  
+E. Permettre à ceux qui le désir de surfer sur la vague de Noël pour l'Oculus Quest;  
+F. Vous permettre de devenir des future confrères;  
+- ...  
+G. (╯°□°）╯︵ ┻━┻ Prendre mon pied en vous permettant de créer et d'innover :) !  
 
 -------------------------------------------------------------------------
 # Cours précédent
