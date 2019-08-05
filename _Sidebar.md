@@ -5,7 +5,7 @@ _Step in VR by praticing_
 - [Skills cool to learn](LetsGoForSomeQuestsInVirtualReality_Skills)
 - To Do Today
   - [2019_08_06: Let's jam](2019_08_06_ToDoToday)
-
+- [Students](StudentsTechnifuturAugust2019) 
 
 ## Previous workshop (FR)
 [Réalité Virtuelle](http://eloistree.page.link/vr)  [![VR](https://github.com/EloiStree/HelloVirtualReality/wiki/Image/9lt04vljbccucehlxkll2k2t9ucd0vhc.jpg)](http://eloistree.page.link/vr)
