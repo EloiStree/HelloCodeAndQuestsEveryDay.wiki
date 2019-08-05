@@ -12,4 +12,8 @@ _Scope scope scope 😊 !_
 ## Links
 - Unity3D basic: https://github.com/EloiStree/HelloUnity/wiki
 - Git reminder: https://github.com/EloiStree/HelloUnity/wiki/TF%23004
--
+
+## Reminder 
+[![](http://img.youtube.com/vi/o8NPllzkFhE/maxresdefault.jpg)](https://youtu.be/o8NPllzkFhE?t=433)         
+[Linus Torvalds: Linux, Opensource & Git](https://youtu.be/o8NPllzkFhE?t=433)   
+Git was not created to collaborate with others... But to not have too.
