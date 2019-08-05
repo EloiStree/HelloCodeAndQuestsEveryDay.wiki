@@ -36,7 +36,7 @@ _What am I working on ?_
 # Stay tuned on web news
 ## Topics
 - Game Showcase: 
-  - [Free](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/179), [Incoming](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/168), [WebVR>](https://github.com/EloiStree/FreeWebVRForQuest)
+  - [Free](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/179), [Incoming](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/168), [WebVR>](https://github.com/EloiStree/2019_06_10_FreeWebVRForQuest/blob/master/justlinkscatalog.txt)
 - Cool stuffs of the web:
   - [Design](https://github.com/EloiStree/CodeAndQuestsEveryday/issues/132), [Craft](https://github.com/EloiStree/CodeAndQuestsEveryday/issues/128)
 ## Channels
