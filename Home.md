@@ -1,18 +1,6 @@
--------------------------
 
-## Let's go for some Quests in Virtal Reality
-- [Plan de cours](LetsGoForSomeQuestsInVirtualReality)
-- [Compétences et spécialisations VR](LetsGoForSomeQuestsInVirtualReality_Skills)
-
-
---------------------------
 # Let's go for a quest !
 _Find here steps that I think could help you join us in this adventure_
-
-## Technifutur
-- [To Do Today](ToDoToday)
-  - 2019_08_06: Let's jam 
-
 
 ## Developers
 _Learn to develop with the Quest_
