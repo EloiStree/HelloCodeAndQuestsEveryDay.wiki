@@ -52,34 +52,6 @@ _What am I working on ?_
 #### For Pirate
 - [The Pirate Bay](https://proxtpb.art/s/?q=oculus+quest&page=0&orderby=99)
 
------------------------------
-## Work in progress
-- [Announcement](Announcement)
-- [Oculus Insight](OculusInsight)
-- [OptimisationForQuest](OptimisationForQuest)
-- [Publish](Publish)
-- [Unboxing](Unboxing)
-- [Stupid way to break](StupidWayToBreak)
-___________
-## Oculus 
-### API
-- Unity [Manual](https://docs.unity3d.com/Manual/VROverview.html), [Script](https://docs.unity3d.com/ScriptReference/index.html)
-- Oculus: [OVR](https://developer.oculus.com/documentation/unity/latest/concepts/unity-utilities-overview/#unity-utilities-ovrplugin)
-### Support
-- [Oculus Quest](https://support.oculus.com/quest/)
-- [Rift S](https://support.oculus.com/rift-s/)
-
-
------------------
-## Real life
-_Code & Quest_   
-_Mini-Jam Workshop_   
-[Say what ?! When ?](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/211)   
-[Learn before coming](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/212)   
-- 10 August, Liège
-- 17 August, Liège 
-- 24 August, Liège
-
 
 ___________
 ## About the team
