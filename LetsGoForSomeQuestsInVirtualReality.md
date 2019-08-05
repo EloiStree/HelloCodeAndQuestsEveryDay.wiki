@@ -84,15 +84,15 @@ _Durée: 9-14 août_
     - Oculus DK1*
   - Application à tester (voir liste)
   - Prévision: Installation d'Android et de Java    
-* "Legacy challenge"
-** Si présent
+ * "Legacy challenge"  ** Si présent
    
 - Le 14: Créer votre premier application Oculus Quest (sous Android)
-  - Cours: Installer Java et Android
+  - (Cours: Installer Java et Android)
   - Cours: Configure et compiler un projet en réalité virtuelle
   - Cours: Introduction à OVRManager et OVRInput
   - Atelier: Créez votre premier "hello world" pour le Quest et/ou votre téléphone
-
+  - Demo: Création de cotenu en temps réel: ALVR et SteamVR
+  
 ## Abat les Spaghettis ! Vive les boites à outils.
 "Le travail de groupe est un challenge extrême difficile. Mais étonnamment, importer et utiliser le code de dizaines de personnes depuis l'asset store est simple comme bonjour. Le but de la journée est d'apprendre à créer un unitypackage partagé à partir du package manager dans le but de créer des outils utilisables en groupe. Cela pour lutter contre le code spaghetti et simplifier le travail de groupe"       
 _Durée: 16 août_   
