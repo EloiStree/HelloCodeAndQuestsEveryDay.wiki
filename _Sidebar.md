@@ -1,6 +1,6 @@
 
 # Technifutur - AR/VR Game Developer
-_First time in VR by praticing_
+_Step in VR by praticing_
 
 - [Plan de cours](LetsGoForSomeQuestsInVirtualReality)
 - [Compétences et spécialisations VR](LetsGoForSomeQuestsInVirtualReality_Skills)
