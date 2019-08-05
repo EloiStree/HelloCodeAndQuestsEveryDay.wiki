@@ -2,7 +2,7 @@
 # Technifutur - AR/VR Game Developer
 _Step in VR by praticing_
 - [Workshop structure](LetsGoForSomeQuestsInVirtualReality)
-- [To learn](LetsGoForSomeQuestsInVirtualReality_Skills)
+- [Skills cool to learn](LetsGoForSomeQuestsInVirtualReality_Skills)
 - To Do Today
   - [2019_08_06: Let's jam](2019_08_06_ToDoToday)
 
