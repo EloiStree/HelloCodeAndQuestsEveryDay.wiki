@@ -1,15 +1,68 @@
-# Hello Oculus Quest
-This wiki is a big work in progress.
-Expect it to be clean and usable for end of July 2019 when I give a workshop on the subject.
-![Work in progress](https://github.com/EloiStree/HelloHololens/wiki/Image/400dcc7ryhz0r2tpgrc75lk1kbufmo63.png)
-
-## Remember
-[![Jabrils Modo](https://github.com/EloiStree/CodeAndQuestsEveryDay/blob/master/Modo/Jabrils.png?raw=true)](https://www.youtube.com/channel/UCQALLeQPoZdZC4JNUboVEUg)
-
-
-
+-------------------------
 
 ## Let's go for some Quests in Virtal Reality
 - [Plan de cours](LetsGoForSomeQuestsInVirtualReality)
 - [Compétences et spécialisations VR](LetsGoForSomeQuestsInVirtualReality_Skills)
+
+
+--------------------------
+# Let's go for a quest !
+_Find here steps that I think could help you join us in this adventure_
+
+## Technifutur
+- [To Do Today](ToDoToday)
+  - 2019_08_06: Let's jam 
+
+
+## Developers
+_Learn to develop with the Quest_
+- [Where to start ?](HelloOculusQuest)
+- [What is the Quest ?](InsideTheQuest)
+- [Quest API ?](OculusAPI)
+  - [What is VRTK ?](VRTK)
+- [Game performance ?](GameOptimisation)
+  - [Unity Profiler for Android](UnityProfilerForAndroid)
+- [Unity/Quest Advance Topic](UnityQuestAdvanceTopic)
+### ADB 
+- [What is ADB ?](HelloADB)
+  - Install: [Java](HelloADB#InstallJava), [ADB](HelloADB#InstallADB)
+- [Command line?](AdbCommands)
+- [ADB Tools](AdbTools)
+  - [ADBTool >](https://sourceforge.net/projects/adbtool/)
+  -[ADB Utility for Quest >](https://eloiexperiments.page.link/tools)
+
+### Java /Android
+- [How to make a plug-in](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/325)
+
+### Oculus API
+- [Where to learn OVR API](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/208)
+### Quest specifics
+- [The pass through camera](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/206)
+- [Tear down](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/59)
+- [Wireless local multiplayer](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/244)
+### Other workshop
+- [Unity (FR)](https://eloistree.page.link/unity)
+- [Virtual Reality (FR)](https://eloistree.page.link/vr)
+## General knowledge
+- [Bluetooth Connection](BluetoohConnection)
+- [Pain & Sickness](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/252)
+- [How to record Quest screen](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/25)
+## Oculus "Fan boy"
+_Learn this subjects make your hardly link to Oculus services. That can not be present on other headset_
+- ~[Avatar SDK >](https://developer.oculus.com/documentation/pcsdk/latest/)~
+- ~[Audio SDK >](https://developer.oculus.com/documentation/pcsdk/latest/)~
+- ~[Platfrom SDK >](https://developer.oculus.com/documentation/pcsdk/latest/)~
+- [Full list >](https://developer.oculus.com/documentation/platform/latest/concepts/book-plat-sdk-intro/)
+
+
+
+## Remember
+[![Jabrils Modo](https://github.com/EloiStree/CodeAndQuestsEveryDay/blob/master/Modo/Jabrils.png?raw=true)](https://www.youtube.com/channel/UCQALLeQPoZdZC4JNUboVEUg)
+
+# Work in progress
+This wiki is a big work in progress.
+![Work in progress](https://github.com/EloiStree/HelloHololens/wiki/Image/400dcc7ryhz0r2tpgrc75lk1kbufmo63.png)
+
+
+
 
