@@ -15,7 +15,7 @@ _Find here steps that I think could help you join us in this adventure_
 
 ## Technifutur
 - [To Do Today](ToDoToday)
- - 2019_08_06: Let's jam 
+  - 2019_08_06: Let's jam 
 
 
 ## Developers
