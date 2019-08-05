@@ -14,8 +14,7 @@ _First time in VR by praticing_
 [Réalité Virtuelle](http://eloistree.page.link/vr)  ![VR](https://github.com/EloiStree/HelloVirtualReality/wiki/Image/9lt04vljbccucehlxkll2k2t9ucd0vhc.jpg) 
 [Base de Unity](http://eloistree.page.link/unity)  ![Unity](https://camo.githubusercontent.com/fb30ddec6c3d524133d8a7207b3c6ce9cec8b982/68747470733a2f2f626c6f67732e756e69747933642e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031352f31322f43696e656d61746963496d616765456666656374735f426c6f67706f73745f53637265656e73686f745f30322e6a7067)   
 [Painting Jam](http://eloistree.page.link/paintingjam)  ![Painting](https://camo.githubusercontent.com/e7593872c5b7de901522693f80db2f13d1c8ac9c/68747470733a2f2f766174656c6965722e6e65742f4d7944656d6f2f417061696e746572506879736963732f7061696e74696e676a616d2f494d475f323237352e4a5047)  
-
-# Day by day archives
+### Day by day archives
 - [TechnoBel 2018: Specialization VR](https://github.com/EloiStree/HelloVirtualReality/wiki/ToDoToday_SetDec2018_Technobel)
 - [TechnoBel 2017: Quick Introduction to VR](https://github.com/EloiStree/2017_11_22_TechnoBel/wiki/ToDoToday)
 - [Technifutur 2018: Unity Developer](https://github.com/EloiStree/2018_01_28_GameDeveloperTechnifutur/wiki/AllToDoTodayInOne)
