@@ -21,8 +21,9 @@ _Step in VR by praticing_
 - [Technifuture 2018: Basic of Unity For Artists](https://github.com/EloiStree/2018_02_11_HelloUnityForArtists/wiki/ToDoToday)
  
 ---------------------------------------------
+---------------------------------------------
 
-## Code & Quests Every Day
+# Code & Quests Every Day
 _What am I working on ?_   
 - [Youtube](https://codeandquests.page.link/youtube) - [Discord](https://codeandquests.page.link/talk)    
 - [Last Issue Update](https://codeandquests.page.link/lastupdate)
