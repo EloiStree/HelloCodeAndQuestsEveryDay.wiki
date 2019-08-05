@@ -109,15 +109,23 @@ _Durée: 16 août_
 
 
 ## Painting Game Jam: La pratique est le meilleur enseignement.
-"Création d'un jeu vidéo pour la réalité virtuel sous Unity 3D en groupe de quatre. La thématique est d'utiliser les outils de dessins propre à la réalité virtuelle pour créer le jeu. Vous deux semaines, 70 heures."    
+"Création d'un jeu vidéo pour la réalité virtuel sous Unity 3D en groupe de quatre. La thématique est d'utiliser les outils de dessins propre à la réalité virtuelle pour créer le jeu (quand cela est possible, matériel limité)"    
 _Durée: 19-20-21-22-23 août et le 26-27-28-29-30 août_ 
 
 
+### Rappel
 Il faut tout une vie pour étudier les compétences nécessaires à l'industrie du jeu vidéo.    
-C'est une tache de tout les jours que personne ne pourra vous enseignez.   
-Surtout dans les domaines innovants !      
+C'est une tache de tout les jours que personne ne pourra vous enseignez.
+Vous ne pourrez qu'être introduit au sujet pendant une période plus ou moins longue.  
+Surtout dans les domaines innovants !     
+   
+Il vous faudra donc constamment vous auto-former durant votre carrière.
 
+### L'atelier
 Chaque jour est composé d'un introduction de une à deux heures sur des compétences à maîtrisés et des spécialités à explorées pour travailler dans l'industrie de la réalité virtuel. Le reste du temps est défini pour explorer ces points à travers un projet de groupe.   
+
+_Si vous n'est pas en accord avec les cours proposés où si vous nécessitez d'apprendre un sujet spécifique.   
+Venez m'en parler, je suis ouvert à la question._
 
 **Consignes:**   
 - Deux artistes - Deux programmeurs
@@ -125,7 +133,7 @@ Chaque jour est composé d'un introduction de une à deux heures sur des compét
   - 23 août: Un version alpha et fonctionnel 
   - 30 août: Une version démonstrative **finie**
 - Développeurs: 
-  - Minimum à explorer: 10 compétences, 10 spécialités et 4 innovations  (voir list)
+  - Minimum à explorer: 10 compétences, 10 spécialités et 4 innovations  (voir [list](https://github.com/EloiStree/CodeAndQuestsEveryDay/wiki/LetsGoForSomeQuestsInVirtualReality_Skills))
 - Artistes:
   - 60 FPS et moins de 100 drawcall 
   - Définir un style graphique adapté à l'Oculus Quest
