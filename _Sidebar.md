@@ -1,3 +1,17 @@
+
+# Technifutur - AR/VR Game Developer
+_August workshop_    
+[ToDoToday](ToDoToday)    
+- [Objective(s)](TechnifuturAugust2019_Objective)
+- [06-08 Aug: Artists meet Developers](TechnifuturAugust2019_ArtAndDev)
+- [09-30 Aug: Let's go for a quest](TechnifuturAugust2019_LetQuest)
+- [09-12 Sept: XR game jam](TechnifuturAugust2019_XRGameJam)
+
+Section:
+- [VR tools for Artists](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/80)
+- [Quest: Performance & optimisation](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/204)
+---------------------------------------------
+
 ## Code & Quests Every Day
 _What am I working on ?_   
 - [Youtube](https://codeandquests.page.link/youtube) - [Discord](https://codeandquests.page.link/talk)    
@@ -11,19 +25,6 @@ _What am I working on ?_
 --------------------------
 
 
------------------------------------------
-# Technifutur - AR/VR Game Developer
-_August workshop_    
-[ToDoToday](ToDoToday)    
-- [Objective(s)](TechnifuturAugust2019_Objective)
-- [06-08 Aug: Artists meet Developers](TechnifuturAugust2019_ArtAndDev)
-- [09-30 Aug: Let's go for a quest](TechnifuturAugust2019_LetQuest)
-- [09-12 Sept: XR game jam](TechnifuturAugust2019_XRGameJam)
-
-Section:
-- [VR tools for Artists](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/80)
-- [Quest: Performance & optimisation](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/204)
----------------------------------------------
 # Stay tuned on web news
 ## Topics
 - Game Showcase: 
