@@ -2,6 +2,12 @@
 # Let's go for a quest !
 _Find here steps that I think could help you join us in this adventure_
 
+## Commun 
+_Topic to learn for developers and artists_
+- [Git Intro>](https://github.com/EloiStree/HelloUnity/wiki/TF%23004)
+
+
+
 ## Developers
 _Learn to develop with the Quest_
 - [Where to start ?](HelloOculusQuest)
