@@ -1,6 +1,7 @@
 
 # Technifutur - AR/VR Game Developer
 _Step in VR by praticing_
+- [The Only Rule](https://github.com/EloiStree/CodeAndQuestsEveryDay/wiki/TheOnlyRule)
 - [Workshop structure](LetsGoForSomeQuestsInVirtualReality)
 - [Skills cool to learn](LetsGoForSomeQuestsInVirtualReality_Skills)
 - To Do Today
