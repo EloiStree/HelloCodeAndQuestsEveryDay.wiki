@@ -31,3 +31,13 @@ Video: https://youtu.be/F3eeq8l5OuI
 [![](http://img.youtube.com/vi/o8NPllzkFhE/maxresdefault.jpg)](https://youtu.be/o8NPllzkFhE?t=433)         
 [Linus Torvalds: Linux, Opensource & Git](https://youtu.be/o8NPllzkFhE?t=433)   
 [Git was not created to collaborate with others... But to not have too](https://youtu.be/o8NPllzkFhE?t=555)
+
+- GitIgnore.io
+  - git clone http...yourrepo.git
+- Classic commands
+  - git add .
+  - git commit -m "Description"
+  - git pull
+  - git add .
+  - git commit -m "Conflit or merge description"
+  - git push
