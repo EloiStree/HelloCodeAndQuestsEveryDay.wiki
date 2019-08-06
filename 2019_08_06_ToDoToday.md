@@ -32,7 +32,7 @@ Video: https://youtu.be/F3eeq8l5OuI
 [Linus Torvalds: Linux, Opensource & Git](https://youtu.be/o8NPllzkFhE?t=433)   
 [Git was not created to collaborate with others... But to not have too](https://youtu.be/o8NPllzkFhE?t=555)
 
-- GitIgnore.io
+- [GitIgnore.io for Unity](http://gitignore.io/api/unity)
   - git clone http...yourrepo.git
 - Classic commands
   - git add .
