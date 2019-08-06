@@ -17,9 +17,11 @@ _Scope scope scope 😊 !_
 - http://0hgame.eu/
  - [2018](http://0hgame.eu/games.php?year=2018)
  - [2017](http://0hgame.eu/games.php?year=2017)
+ - [Some of my projects](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/370)
 - https://www.bbq.extra-coin.org/ 
   - [Games 2018](https://itch.io/jam/bbq-game-jam-2018/entries) [Typing God](https://eloistree.itch.io/2018-09-22-typinggod)
   - [Games 2017](https://itch.io/jam/bbq-game-jam-2017/entries) [Tin Yang](https://itch.io/jam/bbq-game-jam-2017/rate/171294)
+
 
 ## Reminder 
 [![](http://img.youtube.com/vi/o8NPllzkFhE/maxresdefault.jpg)](https://youtu.be/o8NPllzkFhE?t=433)         
