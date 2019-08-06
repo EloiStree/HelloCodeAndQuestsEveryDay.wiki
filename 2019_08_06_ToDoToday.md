@@ -21,6 +21,9 @@ _Scope scope scope 😊 !_
 - https://www.bbq.extra-coin.org/ 
   - [Games 2018](https://itch.io/jam/bbq-game-jam-2018/entries) [Typing God](https://eloistree.itch.io/2018-09-22-typinggod)
   - [Games 2017](https://itch.io/jam/bbq-game-jam-2017/entries) [Tin Yang](https://itch.io/jam/bbq-game-jam-2017/rate/171294)
+[![JCVD](https://img.itch.zone/aW1hZ2UvMjAyNzMvNzkzODAucG5n/347x500/9fOTtt.png)](https://primd.itch.io/jcvd-)
+Video: https://youtu.be/F3eeq8l5OuI
+
 
 
 ## Reminder 
