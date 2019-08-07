@@ -9,7 +9,7 @@ _Le 7: First steps_
 - [ ] Some function 
   - [ ] InverseTransfrom
 - [ ] Recentre your axis 
-
+- [ ] Quaternion != Commutatif
 ## Rotatoin the basic
 - Rotation
    - [Matrix](https://www.youtube.com/watch?v=RqZH-7hlI48)
@@ -34,6 +34,6 @@ _Le 7: First steps_
   - [TransfomrPoint](https://docs.unity3d.com/ScriptReference/Transform.TransformPoint.html)
   - [Transform.InverseTransformDirection](https://docs.unity3d.com/ScriptReference/Transform.InverseTransformDirection.html)
   - [Transform.InverseTransformPoint](https://docs.unity3d.com/ScriptReference/Transform.InverseTransformPoint.html) 
-- Quaternion != Commutatif
+
 - Cross product [Wiki](https://fr.wikipedia.org/wiki/Produit_vectoriel) [Unity](https://docs.unity3d.com/ScriptReference/Vector3.Cross.html)
 - Dot product [Wiki](https://en.wikipedia.org/wiki/Dot_product) [Unity](https://docs.unity3d.com/ScriptReference/Vector3.Dot.html)
