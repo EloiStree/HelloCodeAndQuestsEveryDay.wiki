@@ -41,3 +41,11 @@ _Le 7: First steps_
 
 - Cross product [Wiki](https://fr.wikipedia.org/wiki/Produit_vectoriel) [Unity](https://docs.unity3d.com/ScriptReference/Vector3.Cross.html)
 - Dot product [Wiki](https://en.wikipedia.org/wiki/Dot_product) [Unity](https://docs.unity3d.com/ScriptReference/Vector3.Dot.html)
+
+
+___________________
+# Learned
+Blender to Unity
+- Rotate -90 x
+- Space -> Apply Transfrom
+- Rotate 90 x
