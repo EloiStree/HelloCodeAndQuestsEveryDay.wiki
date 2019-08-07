@@ -11,6 +11,9 @@ _Le 7: First steps_
 - [ ] Recentre your axis 
 - [ ] Quaternion != Commutatif
 ## Rotatoin the basic
+- Cool link
+  - [Learn what is the Quaternion](https://eater.net/quaternions/)
+
 - Rotation
    - [Matrix](https://www.youtube.com/watch?v=RqZH-7hlI48)
    - [Euler & Gimbal Lock](https://www.youtube.com/watch?v=zc8b2Jo7mno)
