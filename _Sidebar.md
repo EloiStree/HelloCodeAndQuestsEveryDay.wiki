@@ -6,6 +6,8 @@ _Step in VR by praticing_
 - [Skills cool to learn](LetsGoForSomeQuestsInVirtualReality_Skills)
 - To Do Today
   - [2019_08_06: Let's jam](2019_08_06_ToDoToday)
+  - [2019_08_07: Draft Game](2019_08_07_ToDoToday)
+
 - [Students](StudentsTechnifuturAugust2019) 
   - [Help me: Info](https://forms.gle/C3dqdjWu44pQYXbW7)
 
