@@ -15,6 +15,7 @@ _Le 7: First steps_
    - [Matrix](https://www.youtube.com/watch?v=RqZH-7hlI48)
    - [Euler & Gimbal Lock](https://www.youtube.com/watch?v=zc8b2Jo7mno)
    - [Quaternion](https://www.youtube.com/watch?v=3BR8tK-LuB0)
+   - [Playlist](https://youtu.be/RqZH-7hlI48?list=PLFAQMlaJo92LC1kmQL8qYWyeS4lxiWZY0)
 - Quaternion Utility
    - [Quaternion.identify](https://docs.unity3d.com/ScriptReference/Quaternion-identity.html)
    - [Euler()](https://docs.unity3d.com/ScriptReference/Quaternion.Euler.html)
