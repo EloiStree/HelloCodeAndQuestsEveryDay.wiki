@@ -6,15 +6,27 @@
 - [Oculus Rift/S](https://www.oculus.com/setup/)
 - [Steam VR: Vive, WMR](https://store.steampowered.com/steamvr)
 
+## Quest out
+- [SideQuest](https://github.com/the-expanse/SideQuest)
+- [AlVR](https://github.com/polygraphene/ALVR/releases)
+- [Virtual Desktop](https://www.vrdesktop.net/) / [Rift Cat](https://riftcat.com/vridge)
+- Bug: [ADB Utility](https://mega.nz/#F!TLYU2ACZ!tnHWwkUZchU04DstunNUUA) 
+- Bug: [Web VR Catalog](https://mega.nz/#F!WDIRnAha!zTqJYlrsTM5BVao2_mhqSg)
 ## Devices
 - Cardboard
   - Check if your phone have a Gyroscope  ([Tutorial](https://github.com/EloiStree/2018_11_16_2AM/wiki/M%230005))
+    - Store Search: [Cardboard](https://play.google.com/store/search?q=cardboard&c=apps) , [VR](https://play.google.com/store/search?q=vr&c=apps)
     - [Elixir](https://play.google.com/store/apps/details?id=com.bartat.android.elixir&gl=BE)
+    - [Cardboard Camera](https://play.google.com/store/apps/details?id=com.google.vr.cyclops)
   - Game
-    - The Sister
-- Gear VR 
+    - [The Sister](https://play.google.com/store/apps/details?id=com.otherworld.Sisters)
+    - [Design Lab](https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab)
+- [Gear VR](https://www.oculus.com/experiences/gear-vr/) 
   - Do you have a Galaxy: Not4, S6, S7, S8 ? -> Gear VR is above 100€
-- Oculus Go
+  - Game 
+    - Drift
+    - ...
+- [Oculus Go](https://www.oculus.com/experiences/go)
   - Game
     - Drift
     - Jurassic World: Blue
@@ -25,19 +37,20 @@
   - Tool
     - Pigasus
     - Youtube / Browser
-- Oculus Quest
+- [Oculus Quest](https://www.oculus.com/experiences/quest)
   - Game
-     - Beat Saber
-     - Dark Vader Immortal
-     - Bogo
-     - Moss $ - Fujii$
-     - [Tennis Table Eleven]()
-     - [Oculus Intro]()
-     - [Quest Intro]()
+     - [Beat Saber](https://www.oculus.com/experiences/quest/2448060205267927)
+     - [Dark Vader Immortal](https://www.oculus.com/experiences/quest/2108775495884888)
+     - [Bogo](https://www.oculus.com/experiences/quest/1893756264000446)
+     - [Moss](https://www.oculus.com/experiences/quest/1654565391314903) $ - [Fujii](https://www.oculus.com/experiences/quest/2033429253367669)$
+     - [Tennis Table Eleven](https://www.oculus.com/experiences/rift/989106554552337)
+     - [Oculus First contact](https://www.oculus.com/experiences/quest/2188021891257542)
+     - [Please, Don't Touch anything](https://www.oculus.com/experiences/quest/2706567592751319/) 
+     - Quest Intro
   - Tool Must
      - [Gravity Sketch](https://github.com/EloiStree/HelloPaintingJam/wiki/JAM%230006) Q
      - [Tilt Brush](https://github.com/EloiStree/HelloPaintingJam/wiki/JAM%230002) Q
-- Oculus Rift
+- [Oculus Rift](https://www.oculus.com/experiences/rift)
   - Game
      - Keep talking nobody explode
      - [The Lab](https://store.steampowered.com/app/450390/The_Lab/)
@@ -57,9 +70,6 @@
      - [Masterpiece VR](https://github.com/EloiStree/HelloPaintingJam/wiki/MasterpieceVR)
      - [Vox VR](https://github.com/EloiStree/HelloPaintingJam/wiki/VoxVR)   
      - [Anim VR](https://github.com/EloiStree/HelloPaintingJam/wiki/AnimVR)
-
-    
-- Oculus S
 
 ## 360 video 
 - Video Stereo: [Watch](https://www.youtube.com/playlist?list=PLfOULzCct2SIRcGmXQMwJfzeK9W00sqIB)     
