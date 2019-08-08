@@ -19,9 +19,8 @@
   - Game
     - Store Search: [Cardboard](https://play.google.com/store/search?q=cardboard&c=apps) , [VR](https://play.google.com/store/search?q=vr&c=apps)
     - [The Sister](https://play.google.com/store/apps/details?id=com.otherworld.Sisters)
-    - [Design Lab]
+    - [Design Lab](https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab)
     - [Cardboard Camera](https://play.google.com/store/apps/details?id=com.google.vr.cyclops)
-(https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab)
 - [Gear VR](https://www.oculus.com/experiences/gear-vr/) 
   - Do you have a Galaxy: Not4, S6, S7, S8 ? -> Gear VR is above 100€
   - Game 
