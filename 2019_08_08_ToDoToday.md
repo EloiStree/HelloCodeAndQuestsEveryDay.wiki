@@ -4,6 +4,10 @@ _Le 8: "Deathline: Finish & Publish"_
 - [ ] Un "Daily scrum" sur la journée
 - [ ] Présentation d'un prototype fonctionnel en fin de journée
 
+## Installation 
+- Android pour le Quest
+- Oculus, Vive et autre.
+
 ### Publish
 - [Itch.io](https://itch.io/)
 - [Sideload](https://github.com/the-expanse/SideQuest/releases)
