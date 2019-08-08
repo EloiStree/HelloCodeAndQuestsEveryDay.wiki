@@ -1,4 +1,22 @@
 # To Do Today
+"La règle numéro 1: il est futile d'expliquer ou de parler de la réalité virtuelle à une personne qui n'y a jamais expérimenter une des casques. De ce fait, il vous faut d'abord y jouer avant de pratiquer." 
+- [ ] Court introduction à la VR, ses modèles, son histoire.
+- [ ] Tester Homidio Mini ou un Cardboard
+- [ ] Tester l'Oculus Go ou le Gear VR
+- [ ] Tester l'Oculus Quest
+- [ ] Tester Oculus Rift ou le Vive ou le Window Mixed Reality
+- [ ] Have a understanding of ALVR
+- [ ] Installer l'Android SDK pour Unity et le module Unity
+
+## VR
+### Video
+- What is VR [part 1](https://www.youtube.com/watch?v=wRCS2-AAyNM) [part 2](https://www.youtube.com/watch?v=8rVnkWbLnk8)
+- [Web VR catalog](https://www.youtube.com/watch?v=lfu0QF8CRbo&t=3754s)
+### Slide
+- Introduction: [V1](https://docs.google.com/presentation/d/1X9EGTp2brfUrhXHbxRmtjNG-ZmBA3ZfKqmobidP_fgU/edit?usp=sharing) , [V2](https://docs.google.com/presentation/d/1bnoubk_OTe0xsOX5Hry9eEKFBwzrsI4VAcCn3jV5gN4/edit?usp=sharing)
+- [Headsets](https://docs.google.com/presentation/d/12jUnK69IXJHHdJyTyVmaayfdgkEIuzoSXc8ULkvxNHY/edit?usp=sharing)
+- [Arcade](https://docs.google.com/presentation/d/1WxhoNamEvsillu7XM8YJRB6__8FUPMsS5FZybJjJ6PU/edit?usp=sharing)
+ - [360 Camera](https://docs.google.com/presentation/d/1V_saEViG0dRuhtudEEceqNzmUrNS3AGmu-JnLRHwVA0/edit?usp=sharing)
 ## Store  
 - [Cardboard](https://play.google.com/store/apps/details?id=com.google.samples.apps.cardboarddemo)
 - [Gear VR](https://www.apkmirror.com/apk/samsung-electronics-co-ltd/gear-vr-service/gear-vr-service-2-7-33-release/)
