@@ -15,12 +15,13 @@
 ## Devices
 - Cardboard
   - Check if your phone have a Gyroscope  ([Tutorial](https://github.com/EloiStree/2018_11_16_2AM/wiki/M%230005))
-    - Store Search: [Cardboard](https://play.google.com/store/search?q=cardboard&c=apps) , [VR](https://play.google.com/store/search?q=vr&c=apps)
     - [Elixir](https://play.google.com/store/apps/details?id=com.bartat.android.elixir&gl=BE)
-    - [Cardboard Camera](https://play.google.com/store/apps/details?id=com.google.vr.cyclops)
   - Game
+    - Store Search: [Cardboard](https://play.google.com/store/search?q=cardboard&c=apps) , [VR](https://play.google.com/store/search?q=vr&c=apps)
     - [The Sister](https://play.google.com/store/apps/details?id=com.otherworld.Sisters)
-    - [Design Lab](https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab)
+    - [Design Lab]
+    - [Cardboard Camera](https://play.google.com/store/apps/details?id=com.google.vr.cyclops)
+(https://play.google.com/store/apps/details?id=com.google.vr.cardboard.apps.designlab)
 - [Gear VR](https://www.oculus.com/experiences/gear-vr/) 
   - Do you have a Galaxy: Not4, S6, S7, S8 ? -> Gear VR is above 100€
   - Game 
