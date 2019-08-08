@@ -7,7 +7,7 @@ _Step in VR by praticing_
 - To Do Today
   - [2019_08_06: Let's jam](2019_08_06_ToDoToday)
   - [2019_08_07: Draft Game](2019_08_07_ToDoToday)
-  - [2019_08_08: Finish & Publish](2019_08_08_ToDoToday)
+  - [2019_08_08: Finish line](2019_08_08_ToDoToday)
   - [2019_08_09: Play VR](2019_08_09_ToDoToday)
 - [Students](StudentsTechnifuturAugust2019) 
   - [Help me: Info](https://forms.gle/C3dqdjWu44pQYXbW7)
