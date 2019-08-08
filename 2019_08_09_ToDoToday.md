@@ -1,13 +1,14 @@
 # To Do Today
 "La règle numéro 1: il est futile d'expliquer ou de parler de la réalité virtuelle à une personne qui n'y a jamais expérimenter une des casques. De ce fait, il vous faut d'abord y jouer avant de pratiquer." 
 - [ ] Court introduction à la VR, ses modèles, son histoire.
-- [ ] Tester Homidio Mini ou un Cardboard
-- [ ] Tester l'Oculus Go ou le Gear VR
-- [ ] Tester l'Oculus Quest
-- [ ] Tester Oculus Rift ou le Vive ou le Window Mixed Reality
-- [ ] Tester un video 360 et une video 360 stereo
-- [ ] Have a understanding of ALVR
+- [ ] Une première compréhension d'ALVR
 - [ ] Installer l'Android SDK pour Unity et le module Unity
+- Tester la réalité virtuelle
+  - [ ] Tester Homidio Mini ou un Cardboard
+  - [ ] Tester l'Oculus Go ou le Gear VR
+  - [ ] Tester l'Oculus Quest
+  - [ ] Tester Oculus Rift ou le Vive ou le Window Mixed Reality
+  - [ ] Tester un video 360 et une video 360 stereo
 
 ## VR
 ### Video
