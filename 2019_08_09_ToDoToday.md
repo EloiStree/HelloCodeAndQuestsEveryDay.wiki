@@ -5,6 +5,7 @@
 - [ ] Tester l'Oculus Go ou le Gear VR
 - [ ] Tester l'Oculus Quest
 - [ ] Tester Oculus Rift ou le Vive ou le Window Mixed Reality
+- [ ] Tester un video 360 et une video 360 stereo
 - [ ] Have a understanding of ALVR
 - [ ] Installer l'Android SDK pour Unity et le module Unity
 
