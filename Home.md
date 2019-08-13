@@ -61,12 +61,16 @@ This wiki is a big work in progress.
 
 -----------------------------
 ## Work in progress
+### Pages
 - [Announcement](Announcement)
 - [Oculus Insight](OculusInsight)
 - [OptimisationForQuest](OptimisationForQuest)
 - [Publish](Publish)
 - [Unboxing](Unboxing)
 - [Stupid way to break](StupidWayToBreak)
+### Issues
+- [How to debug](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/375)
+
 ___________
 ## RTFM & Support 
 ### API
