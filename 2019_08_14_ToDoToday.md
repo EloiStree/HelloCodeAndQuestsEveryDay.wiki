@@ -13,7 +13,8 @@ _Le 14: Create your first hello world in Oculus Quest (under Android)_
 - [ ] Challenge: Make the Oculus Rift work on the formation center PC
 
 ## Links
-- [Lot's of tutorial on the basics](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/93)
+- [ALVR](https://github.com/polygraphene/ALVR/releases)
+- [Virtual Desktop](https://www.vrdesktop.net/)
 
 ## Install reminder
 - [ ] Install Java the classic way
