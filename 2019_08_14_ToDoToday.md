@@ -9,7 +9,7 @@ _Le 14: Create your first hello world in Oculus Quest (under Android)_
 - [ ] Explore OVRPrefab, OVRMAnager, OVRInput
 - [ ] Workshop: Create a first scene for yourself
 - [ ] Demo: Use of ALVR with Steam VR
-
+- ([ ] Challenge: Make the Oculus Rift work on the formation center PC)
 
 ## Links
 - [Lot's of tutorial on the basics](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/93)
