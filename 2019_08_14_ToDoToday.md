@@ -1,7 +1,7 @@
 # To do today
 _Le 14: Create your first hello world in Oculus Quest (under Android)_
 
-
+[Where to start ->](Lot's of tutorial on the basics)
 - [ ] Installer Java et Android
 - [ ] Set [phone as developer](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/377) and [Quest as developer mode](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/28)
 - [ ] Configure and compile classic Android Application
