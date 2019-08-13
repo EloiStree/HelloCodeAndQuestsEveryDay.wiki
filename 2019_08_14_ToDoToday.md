@@ -19,4 +19,3 @@ _Le 14: Create your first hello world in Oculus Quest (under Android)_
 - [ ] Install Android the classic way
 - [ ] [Link Goolge Java to Unity](https://youtu.be/ojt7ITyklGk)
 - [ ] Use [ADB Driver]()
-- [ ] Use [ADB Driver]()
