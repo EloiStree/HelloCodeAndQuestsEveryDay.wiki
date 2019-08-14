@@ -22,3 +22,26 @@ _Le 14: Create your first hello world in Oculus Quest (under Android)_
 - [Rift Cat](https://riftcat.com/vridge)
   - On Google: https://play.google.com/store/apps/details?id=com.riftcat.vridge2&gl=BE
 - [Video: AlVR and Rift cat](https://www.youtube.com/watch?v=PD_MobYv7-o)
+
+## Workshop reminder
+
+
+
+``` cs
+//VR
+        float isTriggerDownValue = OVRInput.Get(OVRInput.Axis1D.PrimaryIndexTrigger, OVRInput.Controller.RTouch);
+        Vector2 joystick = OVRInput.Get(OVRInput.Axis2D.PrimaryThumbstick, OVRInput.Controller.RTouch);
+        if(joystick==Vector2.zero)
+            joystick = OVRInput.Get(OVRInput.Axis2D.PrimaryTouchpad, OVRInput.Controller.RTouch);
+        bool isTriggerDown = OVRInput.Get(OVRInput.Button.PrimaryIndexTrigger, OVRInput.Controller.RTouch);
+//ANDROID
+        Vector3 accelerometer = Input.acceleration;
+        int numberOfFingerOnScreen = Input.touchCount;
+        // If you want to say the user he don't have luck.
+        bool hasGyro = SystemInfo.supportsGyroscope; 
+        Quaternion gyroDirection = Input.gyro.attitude;
+        Vector3 gravityApplied= Input.gyro.gravity;
+
+        Touch touching = Input.GetTouch(0);
+        Vector3 screenPosition = touching.position;
+```
