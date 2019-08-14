@@ -8,10 +8,9 @@ _Abat les Spaghettis ! Vive les boites à outils._
   - [ ] What is a Unitypackage & how it works
   - [ ] What is the Unity package manager
   - [ ] How to create Unity Package by hand
-  - [ ] How to script the creation of Unity Package
   - [ ] Workshop: everybody create a unity package (no exception ̿' ̿'\̵͇̿̿\з=(◕_◕)=ε/̵͇̿̿/'̿'̿ ̿ )
 - Afternoon: The 24 doors project
-  - [ ] Demo of how to auto-build a unity package
+  - [ ] Demo of how to auto-build a unity package ( /!\ code in development)
   - [ ] Create Unity Package for the manager that reference to [required one](#)
     - [ ] You will found a main room and a room pattern. Create your world/portfolio around it
     - [ ] Give your "namespace":"publicgitlink" to this google sheet
