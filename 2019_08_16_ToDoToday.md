@@ -1,0 +1,18 @@
+# To do today
+_Abat les Spaghettis ! Vive les boites à outils._  
+"Le travail de groupe est un challenge extrême difficile. Mais étonnamment, importer et utiliser le code de dizaines de personnes depuis l'asset store est simple comme bonjour. Le but de la journée est d'apprendre à créer un unitypackage partagé à partir du package manager dans le but de créer des outils utilisables en groupe. Cela pour lutter contre le code spaghetti et simplifier le travail de groupe"
+
+# Objectifs:
+
+- Morning: Create your first toolbox
+  - [ ] What is a Unitypackage & how it works
+  - [ ] What is the Unity package manager
+  - [ ] How to create Unity Package by hand
+  - [ ] How to script the creation of Unity Package
+  - [ ] Workshop: everybody create a unity package (no exception ̿' ̿'\̵͇̿̿\з=(◕_◕)=ε/̵͇̿̿/'̿'̿ ̿ )
+- Afternoon: The 24 doors project
+  - [ ] Demo of how to auto-build a unity package
+  - [ ] Create Unity Package for the manager that reference to [required one](#)
+    - [ ] You will found a main room and a room pattern. Create your world/portfolio around it
+    - [ ] Give your "namespace":"publicgitlink" to this google sheet
+  - [ ] Build the 24 doors project with all participants in it
