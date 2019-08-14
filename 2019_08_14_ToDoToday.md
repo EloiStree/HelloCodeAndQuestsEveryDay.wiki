@@ -3,13 +3,13 @@ _Le 14: Create your first hello world in Oculus Quest (under Android)_
 
 [Where to start ->](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/93)   
 [Oculus Light](https://gitlab.com/eloistree/2019_07_23_OculusQuestLight/blob/master/OculusIntegrationLight.unitypackage)  
-- [ ] Installer Java et Android
-- [ ] Set [phone as developer](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/377) and [Quest as developer mode](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/28)
-- [ ] Configure and compile classic Android Application
+- [x] Installer Java et Android
+- [x] Set [phone as developer](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/377) and [Quest as developer mode](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/28)
+- [x] Configure and compile classic Android Application
 - [ ] Workshop: Create android application
-- [ ] Configure and compile Oculus Quest application
+- [x] Configure and compile Oculus Quest application
   - [ ] Create the [AndroidManifest.xml](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/376)
-- [ ] Explore OVRPrefab, OVRMAnager, OVRInput
+- [x] Explore OVRPrefab, OVRMAnager, OVRInput
 - [ ] Workshop: What do you want to see become real by using VR?
 - [ ] Demo: Use of ALVR with Steam VR
 - [ ] Demo: Use of VRidge with Steam VR
