@@ -15,9 +15,4 @@ _Le 14: Create your first hello world in Oculus Quest (under Android)_
 ## Links
 - [ALVR](https://github.com/polygraphene/ALVR/releases)
 - [Virtual Desktop](https://www.vrdesktop.net/)
-
-## Install reminder
-- [ ] Install Java the classic way
-- [ ] Install Android the classic way
-- [ ] [Link Goolge Java to Unity](https://youtu.be/ojt7ITyklGk)
-- [ ] Use [ADB Driver]()
+- [Rift Cat](https://riftcat.com/vridge)
