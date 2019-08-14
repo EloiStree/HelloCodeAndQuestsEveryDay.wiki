@@ -10,6 +10,7 @@ _Le 14: Create your first hello world in Oculus Quest (under Android)_
 - [x] Configure and compile Oculus Quest application
   - [ ] Create the [AndroidManifest.xml](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/376)
 - [x] Explore OVRPrefab, OVRMAnager, OVRInput
+  - [x] [Oculus Input](https://docs.unity3d.com/Manual/OculusControllers.html)
 - [ ] Workshop: What do you want to see become real by using VR?
 - [ ] Demo: Use of ALVR with Steam VR
 - [ ] Demo: Use of VRidge with Steam VR
