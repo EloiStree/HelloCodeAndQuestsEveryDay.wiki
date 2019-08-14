@@ -18,9 +18,10 @@ _Le 14: Create your first hello world in Oculus Quest (under Android)_
 
 ## Links
 - [ALVR](https://github.com/polygraphene/ALVR/releases)
-- [Virtual Desktop](https://www.vrdesktop.net/)
+- [SideQuest](https://github.com/the-expanse/SideQuest/releases)
 - [Rift Cat](https://riftcat.com/vridge)
-  - On Google: https://play.google.com/store/apps/details?id=com.riftcat.vridge2&gl=BE
+  - [On Google](https://play.google.com/store/apps/details?id=com.riftcat.vridge2&gl=BE)
+- [Virtual Desktop](https://www.vrdesktop.net/)
 - [Video: AlVR and Rift cat](https://www.youtube.com/watch?v=PD_MobYv7-o)
 
 ## Workshop reminder
