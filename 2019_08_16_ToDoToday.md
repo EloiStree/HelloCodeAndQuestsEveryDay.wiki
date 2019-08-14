@@ -2,8 +2,9 @@
 _Abat les Spaghettis ! Vive les boites à outils._  
 "Le travail de groupe est un challenge extrême difficile. Mais étonnamment, importer et utiliser le code de dizaines de personnes depuis l'asset store est simple comme bonjour. Le but de la journée est d'apprendre à créer un unitypackage partagé à partir du package manager dans le but de créer des outils utilisables en groupe. Cela pour lutter contre le code spaghetti et simplifier le travail de groupe"
 
-# Objectifs:
+[Package manager introduction](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/326)
 
+# Objective:
 - Morning: Create your first toolbox
   - [ ] What is a Unitypackage & how it works
   - [ ] What is the Unity package manager
