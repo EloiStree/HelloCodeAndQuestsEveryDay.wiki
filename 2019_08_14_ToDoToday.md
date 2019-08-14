@@ -5,12 +5,15 @@ _Le 14: Create your first hello world in Oculus Quest (under Android)_
 - [ ] Installer Java et Android
 - [ ] Set [phone as developer](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/377) and [Quest as developer mode](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/28)
 - [ ] Configure and compile classic Android Application
+- [ ] Workshop: Create android application
 - [ ] Configure and compile Oculus Quest application
   - [ ] Create the [AndroidManifest.xml](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/376)
 - [ ] Explore OVRPrefab, OVRMAnager, OVRInput
-- [ ] Workshop: Create a first scene for yourself
+- [ ] Workshop: What do you want to see become real by using VR?
 - [ ] Demo: Use of ALVR with Steam VR
+- [ ] Demo: Use of VRidge with Steam VR
 - [ ] Challenge: Make the Oculus Rift work on the formation center PC
+- [ ] Workshop: Use AlVR or VRidge on your Quest or on your phone.
 
 ## Links
 - [ALVR](https://github.com/polygraphene/ALVR/releases)
