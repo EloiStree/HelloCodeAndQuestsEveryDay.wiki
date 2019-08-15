@@ -8,8 +8,8 @@ _Abat les Spaghettis ! Vive les boites à outils._
 # Objective:
 - Morning: Create your first toolbox
   - [ ] What is a Unitypackage & how it works
-  - [ ] What is the Unity package manager
-  - [ ] How to create Unity Package by hand
+  - [ ] [What is the Unity package manager](https://docs.unity3d.com/Packages/com.unity.package-manager-ui@1.8/manual/index.html)
+  - [ ] [How to create Unity Package by hand](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/326)
   - [ ] Workshop: everybody create a unity package (no exception ̿' ̿'\̵͇̿̿\з=(◕_◕)=ε/̵͇̿̿/'̿'̿ ̿ )
 - Afternoon: The 24 doors project
   - [ ] Demo of how to auto-build a unity package ( /!\ code in development)
