@@ -17,6 +17,7 @@ _Abat les Spaghettis ! Vive les boites à outils._
     - [ ] You will found a main room and a room pattern. Create your world/portfolio around it
     - [ ] Give your "namespace":"publicgitlink" to this google sheet
   - [ ] Build the 24 doors project with all participants in it
+- Brainstorm a bit on the next weeks projects
 
 
 ## Example
