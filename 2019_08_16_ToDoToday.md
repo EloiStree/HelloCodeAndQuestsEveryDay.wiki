@@ -27,9 +27,9 @@ _Abat les Spaghettis ! Vive les boites à outils._
 
 ## Tutorial
 ### Explanation of the structure of Unitypackage for manager
-[![Default Alt](https://img.youtube.com/vi/vtNuQn6kS28/maxresdefault.jpg)](https://youtu.be/vtNuQn6kS28)  
+[![Default Alt](https://img.youtube.com/vi/vtNuQn6kS28/mqdefault.jpg)](https://youtu.be/vtNuQn6kS28)  
 https://youtu.be/vtNuQn6kS28
 
 ### Full demonstration of the today exercise with Unity Package manager
-[![Default Alt](https://img.youtube.com/vi/nA7rfKUSrQE/maxresdefault.jpg)](https://youtu.be/nA7rfKUSrQE)  
+[![Default Alt](https://img.youtube.com/vi/nA7rfKUSrQE/mqdefault.jpg)](https://youtu.be/nA7rfKUSrQE)  
 https://youtu.be/nA7rfKUSrQE
