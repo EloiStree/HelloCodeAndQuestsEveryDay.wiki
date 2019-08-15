@@ -11,7 +11,8 @@ _Step in VR by praticing_
   - [2019_08_08: Finish line](2019_08_08_ToDoToday)
   - [2019_08_09: Play VR](2019_08_09_ToDoToday)
   - Week 2
-  - [2019_08_14: Hello Oculus Quest](2019_08_14_ToDoToday)
+  - [2019_08_14: Hello Android](2019_08_14_ToDoToday)
+  - [2019_08_16: Hello Pack Manager](2019_08_16_ToDoToday)
 - [Students](StudentsTechnifuturAugust2019) 
   - [Help me: Info](https://forms.gle/C3dqdjWu44pQYXbW7)
 ## Previous workshop (FR)
