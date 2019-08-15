@@ -15,6 +15,12 @@ _Step in VR by praticing_
   - [2019_08_16: Hello Pack Manager](2019_08_16_ToDoToday)
 - [Students](StudentsTechnifuturAugust2019) 
   - [Help me: Info](https://forms.gle/C3dqdjWu44pQYXbW7)
+
+### Next Jam
+- [Luxembourg BBQ](https://www.bbq.extra-coin.org/) (Sep)
+- [KISS Mons](https://www.digitalwallonia.be/fr/publications/kissyourteacher2018) (Oct)
+- [Ludum Dare](https://ldjam.com/) (Oct) 
+- [Global Game Jam](https://globalgamejam.org/) (janv)
 ## Previous workshop (FR)
 [Réalité Virtuelle](http://eloistree.page.link/vr)  [![VR](https://github.com/EloiStree/HelloVirtualReality/wiki/Image/9lt04vljbccucehlxkll2k2t9ucd0vhc.jpg)](http://eloistree.page.link/vr)
 [Base de Unity](http://eloistree.page.link/unity)  [![Unity](https://camo.githubusercontent.com/fb30ddec6c3d524133d8a7207b3c6ce9cec8b982/68747470733a2f2f626c6f67732e756e69747933642e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031352f31322f43696e656d61746963496d616765456666656374735f426c6f67706f73745f53637265656e73686f745f30322e6a7067)](http://eloistree.page.link/unity)     
