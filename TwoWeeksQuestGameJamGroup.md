@@ -14,7 +14,7 @@
 - A Mulalic Davor
 - A Ceotta Pascal
 
-## Labyrinth
+## Asymmetrical Labyrinth
 - A Paquay Jean-Guillaume
 - A Helin Maxime
 - A Lambrichts Cédric
