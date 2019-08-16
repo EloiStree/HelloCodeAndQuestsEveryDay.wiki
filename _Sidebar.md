@@ -13,6 +13,7 @@ _Step in VR by praticing_
   - Week 2
   - [2019_08_14: Hello Android](2019_08_14_ToDoToday)
   - [2019_08_16: Hello Pack Manager](2019_08_16_ToDoToday)
+  - [Group for next weeks](TwoWeeksQuestGameJamGroup)
 - [Students](StudentsTechnifuturAugust2019) 
   - [Help me: Info](https://forms.gle/C3dqdjWu44pQYXbW7)
 
