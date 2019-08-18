@@ -15,7 +15,7 @@ _Step in VR by praticing_
   - [2019_08_16: Hello Pack Manager](2019_08_16_ToDoToday)
   - Week 3
   - [Group for next weeks](TwoWeeksQuestGameJamGroup)
-  - [2019_08_19: Pitch & Plan](2019_08_19_ToDoToday)
+  - [2019_08_19: Try, Pitch & Plan](2019_08_19_ToDoToday)
 - [Students](StudentsTechnifuturAugust2019) 
   - [Help me: Info](https://forms.gle/C3dqdjWu44pQYXbW7)
 
