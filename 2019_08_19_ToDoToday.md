@@ -2,6 +2,9 @@
 1. _Start to code as soon as the project start is the best way to fail by miscommunication_  
 2. _"The biggest mistake is you think you have time"_
 - Be able to pitch your idea in 4 words & 30 seconds
+  - If you plan to sell it: 
+    - Small idea of the BMC
+    - Small look at ["Ready to be invested"](https://docs.google.com/spreadsheets/d/1fbLTgk2ejgTJqreBfxvGk5eF-UVjvmew7lMtAyiX2D4/edit?usp=sharing)
 - Provide a at least one page GCD
   - Game Name
   - 4 pillars
