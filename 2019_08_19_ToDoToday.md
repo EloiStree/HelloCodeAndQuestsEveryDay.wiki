@@ -32,7 +32,7 @@
 # Reminder
 ### Semaine 1: Principe de base
 **Objectifs conseillés:**   
-- Le 19: Définir les groupes et brainstorming sur le jeu à mettre en place
+- Le 19: ~~Définir les groupes et brainstorming sur le jeu à mettre en place~~
   - Cours proposé: Histoire rapide de la VR et limitations de l'Oculus Quest
 - Le 20: Définir le "Game Concept Document" et mettre en place les bases du projets
   - Cours proposé: Apprendre à définir un projet et le pitcher
