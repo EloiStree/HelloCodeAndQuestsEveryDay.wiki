@@ -36,7 +36,7 @@
 - Le 20: Définir le "Game Concept Document" et mettre en place les bases du projets
 - Le 21: Commencer à mettre en place les premiers briques du projet
 - Le 22: Commencer à lier les premiers briques du projet
-- Le 23: Mise en commun du travail de l'équipe pour une premier version jouable
+- Le 23: Mise en commun du travail de l'équipe pour un prototype jouable
 
 ### Semaine 2: Optimisation
 **Objectifs conseillés:**   
