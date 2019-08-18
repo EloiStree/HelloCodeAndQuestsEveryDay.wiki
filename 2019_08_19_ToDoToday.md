@@ -33,25 +33,16 @@
 ### Semaine 1: Principe de base
 **Objectifs conseillés:**   
 - Le 19: ~~Définir les groupes et brainstorming sur le jeu à mettre en place~~
-  - Cours proposé: Histoire rapide de la VR et limitations de l'Oculus Quest
 - Le 20: Définir le "Game Concept Document" et mettre en place les bases du projets
-  - Cours proposé: Apprendre à définir un projet et le pitcher
 - Le 21: Commencer à mettre en place les premiers briques du projet
-  - Cours proposé: CCC, l'essence d'un projet et la maladie virtuelle
 - Le 22: Commencer à lier les premiers briques du projet
-  - Cours proposé: Exploration de VRTK et de l'asset store
 - Le 23: Mise en commun du travail de l'équipe pour une premier version jouable
-  - Cours proposé: Utilisation du profiler unity via ADB
 
 ### Semaine 2: Optimisation
 **Objectifs conseillés:**   
 - Le 26: Mise au points des taches de la semaine
-  - Cours proposé: Assemblage d'objets pour la diminution des drawcalls
 - Le 27: Amélioration graphique et sonore du brouillon de la première semaine
-  - Cours proposé: Créer des faux semblants
 - Le 28: Levée des crayons et finition de la scène
-  - Cours proposé: Exploration des techniques d'optimisations sous Unity
 - Le 29: S'assurer que le jeu est à l'épreuve des gens stupides
-  - Cours proposé: Créer un manifest pour SideQuest
 - Le 30: Publication et présentation des projets de groupe
   - Cours proposé: Comment pitcher un projet
