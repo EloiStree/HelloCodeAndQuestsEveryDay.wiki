@@ -45,4 +45,3 @@
 - Le 28: Levée des crayons et finition de la scène
 - Le 29: S'assurer que le jeu est à l'épreuve des gens stupides
 - Le 30: Publication et présentation des projets de groupe
-  - Cours proposé: Comment pitcher un projet
