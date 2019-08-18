@@ -1,7 +1,6 @@
 # To Do today
 1. _Start to code as soon as the project start is the best way to fail by miscommunication_  
-2. _Biggest mistake human do all the time is to thing they have time_
-
+2. _"The biggest mistake is you think you have time"_
 - Be able to pitch your idea in 4 words & 30 seconds
 - Provide a at least one page GCD
   - Game Name
@@ -9,10 +8,12 @@
   - Small description
   - Some graphics reference of your game
 - Priority & Scheduling
-  - Two goals per member to work on this week.
+  - Two "A" goals per member to work on this week.
   - Identify the risk of failure / explain how you will deal with them
   - Write down a description of what would look like your "CCC"
-
+- Prototype 
+  - your fear of the weak points.
+  - Play your game even if it is with paper or fictive role play.
 
 # Knowledge to help you
 - Safeguard & communication
