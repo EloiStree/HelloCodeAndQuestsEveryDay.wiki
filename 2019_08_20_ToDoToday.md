@@ -9,4 +9,4 @@
     - [Code Example](https://github.com/EloiStree/HelloHololens/wiki/CustomRewired), [Video](https://youtu.be/asjYwOx-Ybc)
 - [Curved UI](https://assetstore.unity.com/packages/tools/gui/curved-ui-vr-ready-solution-to-bend-warp-your-canvas-53258)
 
-- [APK MRTK Try it](https://github.com/EloiStree/2019_08_19_HelloVRTK/blob/TryToLight/BuildTestLightAllScene.apk)
+Git= Hello [VRTK](https://github.com/EloiStree/2019_08_19_HelloVRTK/tree/TryToLight) - [APK VRTK Try it](https://github.com/EloiStree/2019_08_19_HelloVRTK/blob/TryToLight/BuildTestLightAllScene.apk)
