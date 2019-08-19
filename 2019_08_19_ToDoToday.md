@@ -52,3 +52,7 @@
 - Le 28: Levée des crayons et finition de la scène
 - Le 29: S'assurer que le jeu est à l'épreuve des gens stupides
 - Le 30: Publication et présentation des projets de groupe
+
+
+-------------------------------------
+![Scrum, Agile ...](https://assets.toggl.com/images/software-development-methods-explained-with-cars-toggl-infographic-02-f2f4bdec9eeed1a4d20b6b4f0ce9b3b7.jpg)
