@@ -13,6 +13,8 @@
 - A Lebon Xavier
 - A Mulalic Davor
 - A Ceotta Pascal
+- D Chaara Naoufal
+
 
 ## Asymmetrical Labyrinth
 - A Paquay Jean-Guillaume
@@ -20,6 +22,7 @@
 - A Lambrichts Cédric
 - D Bouche Fabio
 - D Capitaine Thomas
+- A/D Bouckenooghe Nathan
 
 ## Black And White VR
 
@@ -29,10 +32,6 @@
 - D De Marneffe Sylvan
 - A Feller Dylan
 - A Kinet Stéphane
-
-## Not in a group yet
-- A Bouckenooghe Nathan
-- D Chaara Naoufal
 
 ----------------------------------
 ## Full list
