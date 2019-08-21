@@ -45,9 +45,9 @@ Acces code: https://github.com/EloiStree/2019_08_06_HelloTechnifutur
 ## Additional
 - [Layer belong to layer mask](https://answers.unity.com/questions/50279/check-if-layer-is-in-layermask.html)
   - layermask == (layermask | (1 << layer))
-```
+``` cs
 //https://answers.unity.com/questions/50279/check-if-layer-is-in-layermask.html
-public static bool IsInLayerMask(int layer, LayerMask layermask)
+    public static bool IsInLayerMask(int layer, LayerMask layermask)
     {
         return layermask == (layermask | (1 << layer));
     }
