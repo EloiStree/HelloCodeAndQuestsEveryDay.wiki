@@ -17,7 +17,6 @@ _Step in VR by praticing_
   - [Group for next weeks](TwoWeeksQuestGameJamGroup)
   - [2019_08_19: Try, Pitch & Plan](2019_08_19_ToDoToday)
   - [2019_08_20: VRTK & Other](2019_08_20_ToDoToday)
-- [Students](StudentsTechnifuturAugust2019) 
   - [2019_08_21: Rotation](2019_08_21_ToDoToday)
 - [Students](StudentsTechnifuturAugust2019) 
   - [Help me: Info](https://forms.gle/C3dqdjWu44pQYXbW7)
