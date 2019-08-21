@@ -42,9 +42,14 @@ Acces code: https://github.com/EloiStree/2019_08_06_HelloTechnifutur
 - Dot product [Wiki](https://en.wikipedia.org/wiki/Dot_product) [Unity](https://docs.unity3d.com/ScriptReference/Vector3.Dot.html)
 
 
-___________________
-# Learned
-Blender to Unity
-- Rotate -90 x
-- Space -> Apply Transfrom
-- Rotate 90 x
+## Additional
+- [Layer belong to layer mask](https://answers.unity.com/questions/50279/check-if-layer-is-in-layermask.html)
+  - layermask == (layermask | (1 << layer))
+```
+//https://answers.unity.com/questions/50279/check-if-layer-is-in-layermask.html
+public static bool IsInLayerMask(int layer, LayerMask layermask)
+    {
+        return layermask == (layermask | (1 << layer));
+    }
+
+```
