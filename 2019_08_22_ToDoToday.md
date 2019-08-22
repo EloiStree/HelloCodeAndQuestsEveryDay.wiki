@@ -10,6 +10,9 @@ Download: [ADB Utility](https://eloiexperiments.page.link/2019_06_03_adbutility)
   - Change the resolution
 ----------------------
 ## Other subject
+- Optimisation in VR must watch video
+[![Default Alt](https://img.youtube.com/vi/w0n4fuC4fNU/maxresdefault.jpg)](https://youtu.be/w0n4fuC4fNU)  
+https://youtu.be/w0n4fuC4fNU
 - Debugging in VR
 [![Default Alt](https://img.youtube.com/vi/AtOX6bXcQJE/maxresdefault.jpg)](https://youtu.be/AtOX6bXcQJE)  
 https://youtu.be/AtOX6bXcQJE
