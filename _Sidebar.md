@@ -19,6 +19,7 @@ _Step in VR by praticing_
   - [2019_08_20: VRTK & Other](2019_08_20_ToDoToday)
   - [2019_08_21: Rotation](2019_08_21_ToDoToday)
   - [2019_08_22: ADB](2019_08_22_ToDoToday)
+  - [2019_08_23: Publish](2019_08_23_ToDoToday)
 - [Students](StudentsTechnifuturAugust2019) 
   - [Help me: Info](https://forms.gle/C3dqdjWu44pQYXbW7)
 
