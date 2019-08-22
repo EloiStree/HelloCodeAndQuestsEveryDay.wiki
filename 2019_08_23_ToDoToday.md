@@ -14,7 +14,8 @@
 - [Sideload with ADB](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/10)
 - [How to record video](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/25)
 ## How to publish on Side Quest
-
+ [Info](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/381)  
+ 
 
 # Next
 - Interface vs Inheritance vs Modular Inheritance
