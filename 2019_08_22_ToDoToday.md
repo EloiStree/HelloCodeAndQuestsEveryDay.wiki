@@ -10,6 +10,12 @@ Download: [ADB Utility](https://eloiexperiments.page.link/2019_06_03_adbutility)
   - Install APK
   - Change the resolution
 - [Trouver l'IP local du Quest](http://www.mon-ip.com/adresse-ip-locale.php)
+
+## Reminder ADB
+- adb devices -l
+- adb tcpip 5555
+- Get Local Ip:  ```adb  -s e4aeda5e shell ip addr show wlan0```
+- adb connect 192.168.137.39:5555
 ----------------------
 ## Other subject
 - Extract APK of Go and phone for the Quest
