@@ -8,6 +8,7 @@ Download: [ADB Utility](https://eloiexperiments.page.link/2019_06_03_adbutility)
 - Sideload
   - Install APK
   - Change the resolution
+- [Trouver l'IP local du Quest](http://www.mon-ip.com/adresse-ip-locale.php)
 ----------------------
 ## Other subject
 - Optimisation in VR must watch video
