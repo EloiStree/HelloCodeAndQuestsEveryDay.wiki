@@ -1,9 +1,15 @@
 - Store
-  - Itch.io]()
-  - Google Play
-  - Side Quest
-    - [How to publish]()
-  - Oculus Store
+  - [Itch.io](https://itch.io/)
+    - [Dashboard](https://itch.io/game/new)
+  - [Google Play](https://play.google.com/)
+    - [Dashboard](https://play.google.com/apps/publish/)
+    - Tutorials
+      - https://youtu.be/I1K6q3SItiA
+  - [Side Quest](https://github.com/the-expanse/SideQuest/releases)
+    - [How to publish](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/381)
+  - [Oculus Store](https://www.oculus.com/)
+    - [Dashboard](https://dashboard.oculus.com/my-apps/)
+    - [How to publish](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/49)
 - Set the quest as Developer mode
 - [Sideload with ADB](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/10)
 - [How to record video](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/25)
