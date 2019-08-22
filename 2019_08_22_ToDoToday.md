@@ -9,4 +9,8 @@ Download: [ADB Utility](https://eloiexperiments.page.link/2019_06_03_adbutility)
   - Install APK
   - Change the resolution
 ----------------------
+## Other subject
+- Debugging in VR
+[![Default Alt](https://img.youtube.com/vi/AtOX6bXcQJE/_maxresdefault.jpg)](https://youtu.be/AtOX6bXcQJE)  
+https://youtu.be/AtOX6bXcQJE
 - [Other ADB subject](https://github.com/EloiStree/CodeAndQuestsEveryDay/wiki/UnityQuestAdvanceTopic)
