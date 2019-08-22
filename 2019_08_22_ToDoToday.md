@@ -1,4 +1,5 @@
 # To do Today
+[![Default Alt](https://img.youtube.com/vi/TJqpjwhUBKI/mqdefault.jpg)](https://youtu.be/TJqpjwhUBKI)  
 Download: [ADB Utility](https://eloiexperiments.page.link/2019_06_03_adbutility)
 - How to build with Wifi ?
 - How to use profiler ?
@@ -11,6 +12,9 @@ Download: [ADB Utility](https://eloiexperiments.page.link/2019_06_03_adbutility)
 - [Trouver l'IP local du Quest](http://www.mon-ip.com/adresse-ip-locale.php)
 ----------------------
 ## Other subject
+- Extract APK of Go and phone for the Quest
+[![Default Alt](https://img.youtube.com/vi/8mK8rpMA_nA/maxresdefault.jpg)](https://youtu.be/8mK8rpMA_nA)  
+https://youtu.be/8mK8rpMA_nA
 - Optimisation in VR must watch video
 [![Default Alt](https://img.youtube.com/vi/w0n4fuC4fNU/maxresdefault.jpg)](https://youtu.be/w0n4fuC4fNU)  
 https://youtu.be/w0n4fuC4fNU
