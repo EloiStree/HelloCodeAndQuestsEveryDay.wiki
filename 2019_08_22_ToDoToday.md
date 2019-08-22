@@ -28,3 +28,12 @@ https://youtu.be/w0n4fuC4fNU
 [![Default Alt](https://img.youtube.com/vi/AtOX6bXcQJE/maxresdefault.jpg)](https://youtu.be/AtOX6bXcQJE)  
 https://youtu.be/AtOX6bXcQJE
 - [Other ADB subject](https://github.com/EloiStree/CodeAndQuestsEveryDay/wiki/UnityQuestAdvanceTopic)
+
+## Seen
+- Canvas
+  - Canvas Classic
+    - PX vs Pourcent
+  - Canvas World
+    - Scale
+  - Collider
+  - Curved UI
