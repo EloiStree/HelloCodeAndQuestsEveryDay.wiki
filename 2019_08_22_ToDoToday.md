@@ -11,6 +11,6 @@ Download: [ADB Utility](https://eloiexperiments.page.link/2019_06_03_adbutility)
 ----------------------
 ## Other subject
 - Debugging in VR
-[![Default Alt](https://img.youtube.com/vi/AtOX6bXcQJE/_maxresdefault.jpg)](https://youtu.be/AtOX6bXcQJE)  
+[![Default Alt](https://img.youtube.com/vi/AtOX6bXcQJE/maxresdefault.jpg)](https://youtu.be/AtOX6bXcQJE)  
 https://youtu.be/AtOX6bXcQJE
 - [Other ADB subject](https://github.com/EloiStree/CodeAndQuestsEveryDay/wiki/UnityQuestAdvanceTopic)
