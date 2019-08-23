@@ -53,7 +53,6 @@ _What am I working on ?_
 
 --------------------------
 
-
 # Stay tuned on web news
 ## Topics
 - Game Showcase: 
@@ -63,15 +62,6 @@ _What am I working on ?_
 ## Channels
 ### Oculus Quest  
   - [Reddit](https://www.reddit.com/r/OculusQuest/search/?q=oculus%20quest&restrict_sr=1) -  [Youtube](https://www.youtube.com/results?search_query=oculus+quest&sp=CAI%253D) - [Oculus Forum](https://forums.oculusvr.com/developer/search?Search=oculus+quest)
-#### Guys to follow
-- [RaMarcus >](https://www.youtube.com/user/RaMarcus)
-  - [Lot's of good video on Quest](https://www.youtube.com/user/RaMarcus/search?query=quest)
-- [Antony Vitillo](https://www.linkedin.com/in/antony-vitillo-vr/detail/recent-activity/)
-  - [Super good review](https://skarredghost.com/2019/06/12/oculus-quest-review-vr/)
-#### For Pirate
-- [The Pirate Bay](https://proxtpb.art/s/?q=oculus+quest&page=0&orderby=99)
-
-
 ___________
 ## About the team
 _Yes I am alone ;)_   
