@@ -8,6 +8,7 @@
 - Example [2019_05_23_EloiExperimentsSideQuest](https://gitlab.com/eloistree/2019_05_23_EloiExperimentsSideQuest.git)
 - Where to share your APK: [Technifutur Demo For Sidequest](https://gitlab.com/eloistree/technifuturdemoforsidequest.git)
   - Find information [here](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/381)
+- Repo of EloiExperiments: https://gitlab.com/eloistree/2019_05_23_EloiExperimentsSideQuest/raw/master/
 ## Publish
 - Store
   - [Itch.io](https://itch.io/)
