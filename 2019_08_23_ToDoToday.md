@@ -1,3 +1,9 @@
+## To Do Today
+- [ ] Finish a playable prototype
+- [ ] Publish it on Side Quest for 15h30
+- [ ] At 16h play the game of other
+- [ ] At 17h Prototype post-mortem in team
+
 ## Git
 - Example [2019_05_23_EloiExperimentsSideQuest](https://gitlab.com/eloistree/2019_05_23_EloiExperimentsSideQuest.git)
 - Where to share your APK: [Technifutur Demo For Sidequest](https://gitlab.com/eloistree/technifuturdemoforsidequest.git)
