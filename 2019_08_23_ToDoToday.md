@@ -1,3 +1,7 @@
+## Git
+- Example [2019_05_23_EloiExperimentsSideQuest](https://gitlab.com/eloistree/2019_05_23_EloiExperimentsSideQuest.git)
+- Where to share your APK: [Technifutur Demo For Sidequest](https://gitlab.com/eloistree/technifuturdemoforsidequest.git)
+## Publish
 - Store
   - [Itch.io](https://itch.io/)
     - [Dashboard](https://itch.io/game/new)
