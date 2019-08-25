@@ -1,0 +1,1 @@
+- [ ] [Check what optimisation we can use for our game](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/204)
