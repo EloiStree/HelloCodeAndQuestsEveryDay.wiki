@@ -22,7 +22,7 @@ _To Do Today_
 - [2019_08_22: ADB](2019_08_22_ToDoToday)
 - [2019_08_23: Publish](2019_08_23_ToDoToday)
 - Week 4
-- 2019_08_24: Optimisations
+- [2019_08_24: Optimisations](2019_08_23_ToDoToday)
 
 _Help & Support_  
 - [Students](StudentsTechnifuturAugust2019) 
