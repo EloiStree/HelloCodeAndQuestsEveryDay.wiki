@@ -6,4 +6,5 @@
 - Le 29: S'assurer que le jeu est à l'épreuve des gens stupides
 - Le 30: Publication et présentation des projets de groupe
 
+## To Do Today
 - [ ] [Check what optimisation we can use for our game](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/204)
