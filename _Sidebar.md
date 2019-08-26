@@ -30,7 +30,7 @@ _Help & Support_
   - [Help me: Info](https://forms.gle/C3dqdjWu44pQYXbW7)
 
 ### Next Jam
-- [Luxembourg BBQ](https://www.bbq.extra-coin.org/) (Sep)
+- [Creative Jam](https://www.eventbrite.fr/e/billets-creative-jam-2019-68774846417?aff=ebdssbdestsearch)(Sept)
 - [KISS Mons](https://www.digitalwallonia.be/fr/publications/kissyourteacher2018) (Oct)
 - [Ludum Dare](https://ldjam.com/) (Oct) 
 - [Global Game Jam](https://globalgamejam.org/) (janv)
