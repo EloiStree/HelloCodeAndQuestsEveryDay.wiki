@@ -1,7 +1,7 @@
 # Rewired
 - [Tutorial and info](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/383)
-  - https://github.com/EloiStree/2019_04_04_XR2RewiredSpaceshipExercise_OculusGo
-  - git clone https://github.com/EloiStree/2019_04_04_XR2RewiredSpaceshipExercise_OculusGo.git 
+  - https://github.com/EloiStree/2019_04_04_XR2RewiredSpaceshipExercise_OculusGoAndQuest
+  - git clone https://github.com/EloiStree/2019_04_04_XR2RewiredSpaceshipExercise_OculusGoAndQuest.git
 
 
 ## Smartbe.be
