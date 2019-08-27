@@ -24,7 +24,7 @@ _To Do Today_
 - Week 4
 - [2019_08_26: Optimization](2019_08_26_ToDoToday)
 - [2019_08_27: Rewired](2019_08_27_ToDoToday)
-- [2019_08_28: Clean Code | ?360?](2019_08_28_ToDoToday)
+- [2019_08_28: Clean Code](2019_08_28_ToDoToday)
 
 _Help & Support_  
 - [Students](StudentsTechnifuturAugust2019) 
