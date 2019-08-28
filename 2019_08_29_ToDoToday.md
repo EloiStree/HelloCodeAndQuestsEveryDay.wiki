@@ -2,7 +2,7 @@
 _You can produce game for the store but most of the industry is based on the r&d, advertising and industry service._
 _To be able to make VR application for those fields, you need to overcome the hardware and API on your way._
 
-## Mission AR VR: the 9-13th septembre
+## Mission AR VR: the 9-13th September
 - The goal of the week is to train yourself to work on a technology you don't know about. 
 - Choose a subject that you don't master at all but you want to experiment for the week.
 - No need to finish the game. But it is required to prove that you tried to master the technology you are working on.
