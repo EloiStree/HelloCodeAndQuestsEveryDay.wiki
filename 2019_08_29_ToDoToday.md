@@ -24,9 +24,12 @@ _To be able to make VR application for those fields, you need to overcome the ha
 ------------------------------------------------------------
 ## Hors Sujet
 ### Create small company: Curious Craft
-[![Default Alt](https://img.youtube.com/vi/t3nykp2RunQ/_maxresdefault.jpg)](https://youtu.be/t3nykp2RunQ)  
+[![Default Alt](https://img.youtube.com/vi/t3nykp2RunQ/maxresdefault.jpg)](https://youtu.be/t3nykp2RunQ)  
 https://youtu.be/t3nykp2RunQ
 
 ### Post mortem: Painting Jam
-[![Default Alt](https://img.youtube.com/vi/FXjOdNDqr_U/_maxresdefault.jpg)](https://youtu.be/FXjOdNDqr_U)  
+[![Default Alt](https://img.youtube.com/vi/FXjOdNDqr_U/maxresdefault.jpg)](https://youtu.be/FXjOdNDqr_U)  
 https://youtu.be/FXjOdNDqr_U
+
+### Hard drive are doom to break
+[Show case](https://github.com/EloiStree/Portfolio/wiki)
