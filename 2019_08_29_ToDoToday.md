@@ -19,3 +19,14 @@ _To be able to make VR application for those fields, you need to overcome the ha
 
 [![Default Alt](https://img.youtube.com/vi/6IIBTTXEt7M/maxresdefault.jpg)](https://youtu.be/6IIBTTXEt7M)  
 [Learn about it ;)](https://github.com/EloiStree/Portfolio/issues/2)
+
+
+------------------------------------------------------------
+## Hors Sujet
+### Create small company: Curious Craft
+[![Default Alt](https://img.youtube.com/vi/t3nykp2RunQ/_maxresdefault.jpg)](https://youtu.be/t3nykp2RunQ)  
+https://youtu.be/t3nykp2RunQ
+
+### Post mortem: Painting Jam
+[![Default Alt](https://img.youtube.com/vi/FXjOdNDqr_U/_maxresdefault.jpg)](https://youtu.be/FXjOdNDqr_U)  
+https://youtu.be/FXjOdNDqr_U
