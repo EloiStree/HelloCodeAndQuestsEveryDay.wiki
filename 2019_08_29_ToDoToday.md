@@ -16,5 +16,6 @@ _To be able to make VR application for those fields, you need to overcome the ha
 - [ ] [Learn about what hardware are often linked to virtual reality](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/386)
 
 ### Why the wheel chair ?
+
 [![Default Alt](https://img.youtube.com/vi/6IIBTTXEt7M/maxresdefault.jpg)](https://youtu.be/6IIBTTXEt7M)  
-[https://github.com/EloiStree/Portfolio/issues/2](Cool project I have done in the past)  
+[Learn about it ;)](https://github.com/EloiStree/Portfolio/issues/2)
