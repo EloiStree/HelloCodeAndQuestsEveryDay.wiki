@@ -19,6 +19,14 @@
 - Unity Test
 - Refactoring and Design pattern
 - Workflow of Git
+_________________________
+PS: [Unity Editor Tricks](https://github.com/EloiStree/HelloUnity/wiki/TF%23014)
+## Unity Best practices and tips
+
+- Manual: [M: Guides](https://docs.unity3d.com/560/Documentation/Manual/BestPracticeGuides.html), [M: Tutorials](https://unity3d.com/fr/learn/tutorials/s/best-practices)
+- [Google Search](https://www.google.be/search?q=unity+best+practices&oq=unity+best+practices&aqs=chrome.0.0j69i60l3j0l2.4080j0j7&sourceid=chrome&ie=UTF-8): [DevMag](http://devmag.org.za/2012/07/12/50-tips-for-working-with-unity-best-practices/), [Gamasutra](https://www.gamasutra.com/blogs/HermanTulleken/20160812/279100/50_Tips_and_Best_Practices_for_Unity_2016_Edition.php), [Glen](http://www.glenstevens.ca/unity3d-best-practices/), [Toptal](https://www.toptal.com/unity-unity3d/tips-and-practices)
+- Unity: [Y: 2D Best Pract.](https://www.youtube.com/watch?v=HM17mAmLd7k)
+__________________
 
 ## Reminder
 - [Brotaru ? Lundi 2 septembre](https://www.facebook.com/events/716089242152598/)
