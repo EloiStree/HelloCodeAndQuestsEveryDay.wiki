@@ -17,4 +17,4 @@ _To be able to make VR application for those fields, you need to overcome the ha
 
 ### Why the wheel chair ?
 [![Default Alt](https://img.youtube.com/vi/6IIBTTXEt7M/maxresdefault.jpg)](https://youtu.be/6IIBTTXEt7M)  
-[https://github.com/EloiStree/Portfolio/issues/2](Cool project I have done in the past)
+[https://github.com/EloiStree/Portfolio/issues/2](Cool project I have done in the past)  
