@@ -13,20 +13,11 @@ _To be able to make VR application for those fields, you need to overcome the ha
 - [ ] Main: Work on the end of your project.
 - [ ] Secondary: Think / Brainstorm about which hardware or API you want to use during the AR/VR Jam. To check what equipment will be reserved and bring to the formation.
 - [ ] Learn that you can be a wizard with Unity and basically do almost anything.
-
-## Lecture of today
-- [What hardware could be fun to link to the Quest ?](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/386
-)
-- [Small history of some of my crazy projects](https://github.com/EloiStree/Portfolio/wiki)
+- [ ] [Learn about what hardware are often linked to virtual reality](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/386)
 
 ### Why the wheel chair ?
 [![Default Alt](https://img.youtube.com/vi/6IIBTTXEt7M/maxresdefault.jpg)](https://youtu.be/6IIBTTXEt7M)  
-https://youtu.be/6IIBTTXEt7M
-
-
-### Quest talk
-[![Default Alt](https://img.youtube.com/vi/zEatUbc1fQ0/_mqdefault.jpg)](https://www.youtube.com/watch?v=zEatUbc1fQ0)  
-https://www.youtube.com/watch?v=zEatUbc1fQ0
-
-## Kinect
-- https://www.facebook.com/liegehackerspace/videos/747326885605235/
+[https://github.com/EloiStree/Portfolio/issues/2](Cool project I have done in the past)
+### Eloi History
+[![Default Alt](https://img.youtube.com/vi/SElpOHKeGSg/_mqdefault.jpg)](https://youtu.be/SElpOHKeGSg)  
+https://youtu.be/SElpOHKeGSg
