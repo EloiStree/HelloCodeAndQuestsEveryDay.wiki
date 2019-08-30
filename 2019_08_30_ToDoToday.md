@@ -39,3 +39,4 @@ Post-mortem:
   - If you don't like Linked-In don't use it. But at least put a photo, your first name and last name.
   - Feel free to add me if you want to stay in contact out of the formation.
 
+- [Publish on SideQuest](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/381)
