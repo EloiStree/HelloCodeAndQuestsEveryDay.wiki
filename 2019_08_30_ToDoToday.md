@@ -1,0 +1,26 @@
+## Death Line
+
+Check:
+- [ ] Do you have a build ready to be test for 15h ?
+- [ ] Did you take some screenshot of the game ?
+- [ ] Did you record some game play ?
+- [ ] Did you publish a version on Itch.io or a private SideQuest ?
+- [ ] What is your next steps for the game ?
+
+Tool Box:
+- Do you have assets or code that can be reuse ?
+- Is it hard to extract it ?
+  - Unity Package Manager ?
+  - Unity asset store ?
+
+Post-mortem:
+- [ ] What went smooth in your project ?
+- [ ] How did you deal the workflow of your team ?
+- [ ] What went bad in your project ?
+- [ ] What did you learn from it that you want to share to the group ?
+
+--------------------------------------
+## Reminder
+- Don't forget to put a date on your project
+- Don't forget to Zip your project to keep an archived
+- [Keep contact](https://forms.gle/C3dqdjWu44pQYXbW7)
