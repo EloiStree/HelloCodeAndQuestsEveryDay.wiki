@@ -32,8 +32,9 @@ Post-mortem:
 
 ## Additional
 - Check your LinkedIn and Facebook public state... Because your future boss will.
-    - If you add someone on Linked-In, you must write a message. Else you will be consider as spam.
+  - If you add someone on Linked-In, you must write a message. Else you will be consider as spam.
   - If your name is not on Linked-In and you are in computer technology. That weird for your contractor.
   - Linked-In is most of the time better that a visit card.
   - If you don't like Linked-In don't use it. But at least put a photo, your first name and last name.
+  - Feel free to add me if you want to stay in contact out of the formation.
 
