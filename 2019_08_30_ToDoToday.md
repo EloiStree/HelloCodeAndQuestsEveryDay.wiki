@@ -4,6 +4,8 @@ Check:
 - [ ] Do you have a build ready to be test for 15h ?
 - [ ] Did you take some screenshot of the game ?
 - [ ] Did you record some game play ?
+  - [Open Broad Cast ?](https://obsproject.com/fr)
+  - [How to record your Quest Game ?](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/25)
 - [ ] Did you publish a version on Itch.io or a private SideQuest ?
 - [ ] What is your next steps for the game ?
 
@@ -24,3 +26,4 @@ Post-mortem:
 - Don't forget to put a date on your project
 - Don't forget to Zip your project to keep an archived
 - [Keep contact](https://forms.gle/C3dqdjWu44pQYXbW7)
+- Archived and mirror your work
