@@ -29,3 +29,10 @@ Post-mortem:
 - [Keep contact](https://forms.gle/C3dqdjWu44pQYXbW7)
 - [Archived and mirror your work](https://github.com/EloiStree/Portfolio/wiki)
   - [Unity Package](https://gitlab.com/eloistree/2019_07_21_UnityPackageFacilitator)
+
+## Additional
+- Check your LinkedIn and Facebook public state... Because your future boss will.
+    - If you add someone on Linked-In, you must write a message. Else you will be consider as spam.
+  - If your name is not on Linked-In and you are in computer technology. That weird for your contractor.
+  - Linked-In is most of the time better that a visit card.
+
