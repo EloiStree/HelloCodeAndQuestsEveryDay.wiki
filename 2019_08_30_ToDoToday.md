@@ -35,4 +35,5 @@ Post-mortem:
     - If you add someone on Linked-In, you must write a message. Else you will be consider as spam.
   - If your name is not on Linked-In and you are in computer technology. That weird for your contractor.
   - Linked-In is most of the time better that a visit card.
+  - If you don't like Linked-In don't use it. But at least put a photo, your first name and last name.
 
