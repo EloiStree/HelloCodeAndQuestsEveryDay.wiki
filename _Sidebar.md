@@ -33,7 +33,7 @@ _To Do Today_
 
 # Workshop(s)
 - [You know nothing... J.S.](QuestFromNoWhere)
-[![Newbie Quest](#)](QuestFromNoWhere)
+[![Oculus Quest Newbie](https://user-images.githubusercontent.com/20149493/64280085-adb27d80-cf50-11e9-9b70-37ee75621426.png)](QuestFromNoWhere)
 ## Liège Hacker Space
 - [2019_09_11: First steps on Quest (2h)](2019_09_11_ToDoTonight)
 ## MolenGeek
