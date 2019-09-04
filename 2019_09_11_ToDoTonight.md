@@ -21,6 +21,7 @@ _If you have any code questions, I will be delight to answer them._
 Before the workshop  
 - Download Unity 2019.1.14 ([Information](https://unity3d.com/fr/unity/whats-new/2019.1.14))
   - Be sure to install the Android option
+- [Unity what ? Install what ?](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/93)
 
 During the workshop  
 
