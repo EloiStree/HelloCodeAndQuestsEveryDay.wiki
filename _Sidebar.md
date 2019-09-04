@@ -6,6 +6,7 @@ _Step in VR by praticing_
 - [Skills cool to learn](LetsGoForSomeQuestsInVirtualReality_Skills)
 
 _To Do Today_  
+[All ToDoToday](https://github.com/EloiStree/CodeAndQuestsEveryDay/wiki/TechnifuturAugust2019)
 - [Students](StudentsTechnifuturAugust2019) 
 - Week 1
 - [2019_08_06: Let's jam](2019_08_06_ToDoToday)
@@ -30,7 +31,6 @@ _To Do Today_
 - [2019_08_30: Deathline](2019_08_30_ToDoToday)
 - Week 5
 - [2019_09_09: AR/VR Jam](2019_09_09_ToDoToday)
-- [all ToDoToday](https://github.com/EloiStree/CodeAndQuestsEveryDay/wiki/TechnifuturAugust2019)
 # Workshop(s)
 [![Oculus Quest Newbie](https://user-images.githubusercontent.com/20149493/64279373-35978800-cf4f-11e9-8749-c409ad6be508.png)](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387)  
 [Newbie! Let's rock.](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387)
