@@ -2,14 +2,13 @@
 ⚠️ Le site web est en anglais mais cet atelier sera en français ⚠️  
 
 # Hello Oculus Quest (2 hours)
-_Welcome to this workshop. The goal here is to answer your questions about the Oculus Quest. And to build your first Unity game/application on the device_
-- Feel free to bring your own Quest. Mine are going to be availaible for three pair of participants  
-You can also create an application for your android phone with some Homido-Mini
+_Welcome to this workshop. The goal here is to answer your questions about the Oculus Quest (working under Android). And so to build your first Unity game/application_
+- Feel free to bring your own Quest. Mine, three of them, are going to be available for group of participants.  
 
 ## Pre-Required
-- Speak French
+- Speak French (be able to read in English)
 - Install Unity 2019.1 3D for Android ( Step By step tutorials ->)
-- Use a Window 10 PC ( you can use your Mac but I won't be able to unlock some situations)
+- Use a Window 10 PC ( you can use your Mac if you don't have one)
 _No coding skills is required to this session._
 _If you have any code questions, I will be delight to answer them._
 
