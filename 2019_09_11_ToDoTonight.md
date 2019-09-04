@@ -23,16 +23,17 @@ Before the workshop
   - Be sure to install the Android option
 
 During the workshop  
-0. Install Unity 2019.1.14 / Android
-1. Configure Unity setting
-2. Add an asset to a scene
-3. Build a version without Oculus Integration
-4. Add Oculus Integration
-5. Build a version with Oculus Integration
-6. Add the [Android Manifest](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/376)
-7. Add a script to rotate the asset in the scene
-8. Answer the general question about Unity & the Quest
-9. Practice ;)
+
+1. Install Unity 2019.1.14 / Android
+2. Configure Unity setting
+3. Add an asset to a scene
+4. Build a version without Oculus Integration
+5. Add Oculus Integration
+6. Build a version with Oculus Integration
+7. Add the [Android Manifest](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/376)
+8. Add a script to rotate the asset in the scene
+9. Answer the general question about Unity & the Quest
+10. Practice ;)
 
 
 # Note
