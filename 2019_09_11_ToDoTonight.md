@@ -12,13 +12,18 @@ _Welcome to this workshop. The goal here is to answer your questions about the O
 _No coding skills is required to this session._
 _If you have any code questions, I will be delight to answer them._
 
+## Previous workshop on the subject
+- [General, Where to start with Android and the Quest](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/93)
+- [Technifutur, Hello Oculus Quest](https://github.com/EloiStree/CodeAndQuestsEveryDay/wiki/2019_08_14_ToDoToday)
 
-## Install Unity 3D for Android
-- Download Unity 2019.1.14 ([Information](https://unity3d.com/fr/unity/whats-new/2019.1.14))
-  - Be sure to install the Android option
- 
 
 # Workshop Step by step
+## Install Unity 3D for Android
+Before the workshop  
+- Download Unity 2019.1.14 ([Information](https://unity3d.com/fr/unity/whats-new/2019.1.14))
+  - Be sure to install the Android option
+
+During the workshop  
 0. Install Unity 2019.1.14 / Android
 1. Configure Unity setting
 2. Add an asset to a scene
@@ -29,6 +34,7 @@ _If you have any code questions, I will be delight to answer them._
 7. Add a script to rotate the asset in the scene
 8. Answer the general question about Unity & the Quest
 9. Practice ;)
+
 
 # Note
 More information and tutorials are going to be add 1-2 days before the workshop.
