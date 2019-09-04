@@ -6,7 +6,7 @@ _Step in VR by praticing_
 - [Skills cool to learn](LetsGoForSomeQuestsInVirtualReality_Skills)
 
 _To Do Today_  
-[All ToDoToday](https://github.com/EloiStree/CodeAndQuestsEveryDay/wiki/TechnifuturAugust2019)
+[All in one](https://github.com/EloiStree/CodeAndQuestsEveryDay/wiki/TechnifuturAugust2019)
 - [Students](StudentsTechnifuturAugust2019) 
 - Week 1
 - [2019_08_06: Let's jam](2019_08_06_ToDoToday)
