@@ -3,7 +3,7 @@ See: [Oculus Quest in 2H](https://github.com/EloiStree/CodeAndQuestsEveryDay/wik
 ---------------
 ---------------
 # If you are totally new
- |  
+
 :- | :-
 [![https://github.com/EloiStree/CodeAndQuestsEveryDay/blob/master/WebRef/OculusQuestNewbie_64x64.png](https://github.com/EloiStree/CodeAndQuestsEveryDay/blob/master/WebRef/OculusQuestNewbie_64x64.png)](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387) |  [If you are totally new in virtual reality or/and in Unity. Please, feel free to learn about the both of them here first.](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387)  
 
