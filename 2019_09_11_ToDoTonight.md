@@ -20,7 +20,8 @@ _If you have any code questions, I will be delight to answer them._
 # Workshop Step by step
 Before the workshop  
 - [Download Unity 2019.1.14](https://unity3d.com/fr/get-unity/download) ([Information](https://unity3d.com/fr/unity/whats-new/2019.1.14))
-  - Be sure to install the Android option
+  - [Be sure to install the Android option](https://youtu.be/t8T75Aebl0U)
+[![Android Option](https://user-images.githubusercontent.com/20149493/64278349-ce78d400-cf4c-11e9-998d-8856fd6acb90.png)](https://youtu.be/t8T75Aebl0U)
 - [Unity what ? Install what ?](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/93)
 
 During the workshop  
