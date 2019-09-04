@@ -1,4 +1,5 @@
-This page is a resume of a workshop that took place in the context of a formation about Unity and virtual reality for the gaming industry in Belgium focus on the Oculus Quest.
+⚠️ This page is a resume of a workshop that took place in the context of a formation about Unity and virtual reality for the gaming industry in Belgium focus on the Oculus Quest. ⚠️
+--------------------------------
 
 
 # Technifutur - AR/VR Game Developer
