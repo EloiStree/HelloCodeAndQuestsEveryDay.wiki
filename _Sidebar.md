@@ -39,6 +39,8 @@ _To Do Today_
 ## MolenGeek
 - [2019_10_07: First steps on Quest (6h)](2019_10_07_ToDoTonight)
 
+## Shortcut
+-[Oculus Integration Lean ](https://gitlab.com/eloistree/2019_07_23_OculusQuestLight/raw/master/OculusIntegrationLight.unitypackage)
 
 ### Next Jam
 - [Creative Jam](https://www.eventbrite.fr/e/billets-creative-jam-2019-68774846417?aff=ebdssbdestsearch)(Sept)
