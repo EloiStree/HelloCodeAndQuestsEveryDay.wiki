@@ -32,7 +32,7 @@ _To Do Today_
 - [2019_09_09: AR/VR Jam](2019_09_09_ToDoToday)
 
 # Workshop(s)
-- [For total zero. You are at the bottom of the bottom and want to create game on Quest. Don't be afraid to check here.](QuestFromNoWhere)
+- [I am start from total zero](QuestFromNoWhere)
 ## Liège Hacker Space
 - [2019_09_11: First steps on Quest (2h)](2019_09_11_ToDoTonight)
 ## MolenGeek
