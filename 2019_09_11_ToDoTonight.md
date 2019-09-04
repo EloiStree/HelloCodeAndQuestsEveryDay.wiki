@@ -12,8 +12,8 @@ _If you have any code questions, I will be delight to answer them._
 
 
 ## Install Unity 3D for Android
-1. Download Unity 2019.1.14 ([Information](https://unity3d.com/fr/unity/whats-new/2019.1.14))
-  1. Be sure to install the Android option
+- Download Unity 2019.1.14 ([Information](https://unity3d.com/fr/unity/whats-new/2019.1.14))
+  - Be sure to install the Android option
  
 
 # Workshop Step by step
