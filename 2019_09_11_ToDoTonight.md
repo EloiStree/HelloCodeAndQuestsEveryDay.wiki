@@ -30,3 +30,7 @@ _If you have any code questions, I will be delight to answer them._
 8. Answer the general question about Unity & the Quest
 9. Practice ;)
 
+# Note
+More information and tutorials are going to be add 1-2 days before the workshop.
+Feel free to look around on this wiki to find plenty of additional information.
+
