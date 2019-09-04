@@ -1,5 +1,5 @@
-⚠️ The website is in English but this workshop will be in French ⚠️
-⚠️ Le site web est en anglais mais cet atelier sera en français ⚠️
+⚠️ The website is in English but this workshop will be in French ⚠️   
+⚠️ Le site web est en anglais mais cet atelier sera en français ⚠️  
 
 # Hello Oculus Quest (2 hours)
 _Welcome to this workshop. The goal here is to answer your questions about the Oculus Quest. And to build your first Unity game/application on the device_
