@@ -6,6 +6,7 @@ _Step in VR by praticing_
 - [Skills cool to learn](LetsGoForSomeQuestsInVirtualReality_Skills)
 
 _To Do Today_  
+- [Students](StudentsTechnifuturAugust2019) 
 - Week 1
 - [2019_08_06: Let's jam](2019_08_06_ToDoToday)
 - [2019_08_07: Draft Game](2019_08_07_ToDoToday)
@@ -30,9 +31,6 @@ _To Do Today_
 - Week 5
 - [2019_09_09: AR/VR Jam](2019_09_09_ToDoToday)
 
-_Help & Support_  
-- [Students](StudentsTechnifuturAugust2019) 
-  - [Help me: Info](https://forms.gle/C3dqdjWu44pQYXbW7)
 
 ### Next Jam
 - [Creative Jam](https://www.eventbrite.fr/e/billets-creative-jam-2019-68774846417?aff=ebdssbdestsearch)(Sept)
