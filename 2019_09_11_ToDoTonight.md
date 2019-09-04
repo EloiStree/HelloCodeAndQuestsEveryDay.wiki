@@ -42,3 +42,10 @@ During the workshop
 More information and tutorials are going to be add 1-2 days before the workshop.
 Feel free to look around on this wiki to find plenty of additional information.
 
+---------------
+### If you are totally new
+
+Link | Where to start
+:- | :-
+[![https://github.com/EloiStree/CodeAndQuestsEveryDay/blob/master/WebRef/OculusQuestNewbie_64x64.png](https://github.com/EloiStree/CodeAndQuestsEveryDay/blob/master/WebRef/OculusQuestNewbie_64x64.png)](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387) |  [If you are totally new in virtual reality or/and in Unity. Please, feel free to learn about the both of them here first.](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387)  
+
