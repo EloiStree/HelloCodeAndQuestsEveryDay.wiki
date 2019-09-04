@@ -32,8 +32,8 @@ _To Do Today_
 - [2019_09_09: AR/VR Jam](2019_09_09_ToDoToday)
 
 # Workshop(s)
-- [You know nothing... J.S.](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387)
-[![Oculus Quest Newbie](https://user-images.githubusercontent.com/20149493/64280085-adb27d80-cf50-11e9-9b70-37ee75621426.png)](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387)
+[![Oculus Quest Newbie](https://user-images.githubusercontent.com/20149493/64279373-35978800-cf4f-11e9-8749-c409ad6be508.png)](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387)
+- [Newbie! Let's rock.](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387)
 ## Liège Hacker Space
 - [2019_09_11: First steps on Quest (2h)](2019_09_11_ToDoTonight)
 ## MolenGeek
