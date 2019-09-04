@@ -32,7 +32,8 @@ _To Do Today_
 - [2019_09_09: AR/VR Jam](2019_09_09_ToDoToday)
 
 # Workshop(s)
-- [I am start from total zero](QuestFromNoWhere)
+- [You know nothing... J.S.](QuestFromNoWhere)
+[![Newbie Quest](#)](QuestFromNoWhere)
 ## Liège Hacker Space
 - [2019_09_11: First steps on Quest (2h)](2019_09_11_ToDoTonight)
 ## MolenGeek
