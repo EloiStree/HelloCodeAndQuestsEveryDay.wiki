@@ -1,3 +1,27 @@
+- A Delarbre Corentin
+- A Thise Jean-Michel
+- D Petrus Ward
+- D Lebeau Nicolas
+- D Hamra Abdelfetah
+- D Petit Thibaut
+- D Siquet Arnaud
+- A Lebon Xavier
+- A Mulalic Davor
+- A Ceotta Pascal
+- D Chaara Naoufal
+- A Paquay Jean-Guillaume
+- A Helin Maxime
+- A Lambrichts Cédric
+- D Bouche Fabio
+- D Capitaine Thomas
+- A/D Bouckenooghe Nathan
+- D Duquesne Stevens
+- D Delvaux Kévin
+- D Hodnicak Ludovic
+- D De Marneffe Sylvan
+- A Feller Dylan
+- A Kinet Stéphane
+
 ## Classic Games (Week 1)
 - https://hozone.itch.io/flatdood 
 - https://petrus.itch.io/trumphunt  
