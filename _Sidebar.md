@@ -31,6 +31,12 @@ _To Do Today_
 - Week 5
 - [2019_09_09: AR/VR Jam](2019_09_09_ToDoToday)
 
+# Workshop(s)
+## Liège Hacker Space
+- [2019_09_11: First steps on Quest (2h)](2019_09_11_ToDoTonight)
+## MolenGeek
+- [2019_10_07: First steps on Quest (6h)](2019_10_07_ToDoTonight)
+
 
 ### Next Jam
 - [Creative Jam](https://www.eventbrite.fr/e/billets-creative-jam-2019-68774846417?aff=ebdssbdestsearch)(Sept)
