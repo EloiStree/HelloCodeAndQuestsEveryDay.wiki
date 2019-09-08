@@ -44,7 +44,8 @@
   - [ ] Bluetooth to keyboard input ?
 
 # Good example of company requiring those skills
-![Vigo Universal VR Hackathon](https://youtu.be/6yAbSh1G4aE?t=4)
+[![Default Alt](https://img.youtube.com/vi/6yAbSh1G4aE/maxresdefault.jpg)](https://youtu.be/6yAbSh1G4aE?t=4) 
+- https://pxlbbq.com/vr-hackathon-bruxelles/
 
 ## Jam reminder
 - [Creative](http://www.mons.be/culture/creative-jam)
