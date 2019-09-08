@@ -52,7 +52,8 @@
 
 ## Rewired for specific controller 
 [![Default Alt](https://img.youtube.com/vi/VkYVkRnjgjk/maxresdefault.jpg)](https://www.youtube.com/watch?v=VkYVkRnjgjk)  
-https://www.youtube.com/watch?v=VkYVkRnjgjk
+- Custom control https://www.youtube.com/watch?v=VkYVkRnjgjk
+- How to C# https://guavaman.com/projects/rewired/docs/HowTos.html
 
 ## Idea
 ### Remote control
