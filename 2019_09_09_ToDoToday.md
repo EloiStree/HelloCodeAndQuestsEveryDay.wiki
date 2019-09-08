@@ -43,6 +43,7 @@
 
 ## Jam reminder
 - [Creative](http://www.mons.be/culture/creative-jam)
-- KISS
-- Ludum Dare
+- [KISS](https://www.digitalwallonia.be/fr/publications/kissyourteacher2019)
+- [Ludum Dare](https://ldjam.com/)
 - KISS vs Ludum Dare
+- [Brotaru: 7 octobre](https://www.facebook.com/bxl.otaru/)
