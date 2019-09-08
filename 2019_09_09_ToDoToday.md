@@ -51,7 +51,8 @@
 
 
 ## Rewired for specific controller 
-- https://www.youtube.com/watch?v=VkYVkRnjgjk
+[![Default Alt](https://img.youtube.com/vi/VkYVkRnjgjk/maxresdefault.jpg)](https://www.youtube.com/watch?v=VkYVkRnjgjk)  
+https://www.youtube.com/watch?v=VkYVkRnjgjk
 
 ## Idea
 ### Remote control
