@@ -78,3 +78,7 @@ https://www.youtube.com/watch?v=RwZCdfHIJs0
 [![Default Alt](https://img.youtube.com/vi/jqT1DtLRAPk/maxresdefault.jpg)](https://youtu.be/jqT1DtLRAPk)  
 - 360 Camera remote control https://youtu.be/jqT1DtLRAPk
 - Rover https://youtu.be/G5m42Idke3Q
+
+## Restream chat
+![Image](https://restream.io/updates/img/posts/2018-09-26-new-restream-chat.png)
+- [Holostream Channel 6](https://youtu.be/23xYylZFOlY)
