@@ -43,6 +43,9 @@
   - [ ] How to use bluetooth to communicated the Quest ?
   - [ ] Bluetooth to keyboard input ?
 
+# Good example of company requiring those skills
+![Vigo Universal VR Hackathon](https://youtu.be/6yAbSh1G4aE?t=4)
+
 ## Jam reminder
 - [Creative](http://www.mons.be/culture/creative-jam)
 - [KISS](https://www.digitalwallonia.be/fr/publications/kissyourteacher2019)
@@ -83,3 +86,5 @@ https://www.youtube.com/watch?v=RwZCdfHIJs0
 ![Image](https://restream.io/updates/img/posts/2018-09-26-new-restream-chat.png)
 - [Holostream Channel 6](https://github.com/EloiStree/Portfolio/issues/4)
 - [Moles Kingdom](https://github.com/EloiStree/Portfolio/issues/3)
+
+
