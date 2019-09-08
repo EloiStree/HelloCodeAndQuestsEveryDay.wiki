@@ -48,6 +48,9 @@
 - KISS vs Ludum Dare
 - [Brotaru: 7 octobre](https://www.facebook.com/bxl.otaru/)
 
+## Kinect One
+- Runtime https://www.microsoft.com/en-us/download/details.aspx?id=44559
+- Asset store https://assetstore.unity.com/packages/3d/characters/kinect-v2-examples-with-ms-sdk-and-nuitrack-sdk-18708
 
 
 ## Rewired for specific controller 
