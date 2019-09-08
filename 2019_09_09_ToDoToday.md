@@ -1,16 +1,18 @@
 # To Do today
 -[Workshop Question: Cool stuffs available for the hardware workshop?](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/386)
+
 ## Main Objective
 - [ ] Reminder of the technologies available
   - [ ] Bring by me
-    - [ ] Thetas
-    - [ ] Zed Mini
+    - [ ] Theta S ([Tutorial 360](https://github.com/EloiStree/2017_04_11_HowToUse360Camera/wiki))
+    - [ ] Zed Mini 
     - [ ] 2 Arduino + 1 Raspberry PI + 1 Leonardo
       - [ ] Lost of cables and resistances
       - [ ] Three type of infrared Light
       - [ ] Component: Relay, Button 
       - [ ] Sensor: Light, Magnet
       - [ ] HC-06 Bluetooth transmitter
+        - [Remote Firework example](https://github.com/EloiStree/HelloRemoteFirework/wiki)
     - [ ] Fly joystick for Rewired
     - [ ] Tap With Us
     - [ ] Flic Buttons
@@ -34,7 +36,7 @@
 - [ ] Teach the first step of the Arduino to those you want to explore this subject during the week.
   - [ ] How to light a led ?
   - [ ] Electricity ?
-    - V , I, Am, Ohm, W 
+    - V , I, Am, Ohm, W [Electricity Basic](https://github.com/EloiStree/HelloRemoteFirework/wiki/ElectricityBasic)
   - [ ] Install and use of the Arduino ?
   - [ ] Read a button from USB ?
   - [ ] Leonardo and Keyboard input ?
