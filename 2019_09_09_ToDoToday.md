@@ -52,3 +52,9 @@
 
 ## Rewired for specific controller 
 - https://www.youtube.com/watch?v=VkYVkRnjgjk
+
+## Idea
+### Remote control
+[![Default Alt](https://img.youtube.com/vi/jqT1DtLRAPk/maxresdefault.jpg)](https://youtu.be/jqT1DtLRAPk)  
+- 360 Camera remote control https://youtu.be/jqT1DtLRAPk
+- Rover https://youtu.be/G5m42Idke3Q
