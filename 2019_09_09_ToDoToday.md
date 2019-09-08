@@ -81,4 +81,5 @@ https://www.youtube.com/watch?v=RwZCdfHIJs0
 
 ## Restream chat
 ![Image](https://restream.io/updates/img/posts/2018-09-26-new-restream-chat.png)
-- [Holostream Channel 6](https://youtu.be/23xYylZFOlY)
+- [Holostream Channel 6](https://github.com/EloiStree/Portfolio/issues/4)
+- [Moles Kingdom](https://github.com/EloiStree/Portfolio/issues/3)
