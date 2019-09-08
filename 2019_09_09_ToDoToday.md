@@ -49,6 +49,7 @@
 - [Brotaru: 7 octobre](https://www.facebook.com/bxl.otaru/)
 
 ## Kinect One
+[![Default Alt](https://img.youtube.com/vi/VnLcTnvMDOk/maxresdefault.jpg)](https://www.youtube.com/watch?v=VnLcTnvMDOk)  
 - Runtime https://www.microsoft.com/en-us/download/details.aspx?id=44559
 - Asset store https://assetstore.unity.com/packages/3d/characters/kinect-v2-examples-with-ms-sdk-and-nuitrack-sdk-18708
 
@@ -57,7 +58,12 @@
 [![Default Alt](https://img.youtube.com/vi/VkYVkRnjgjk/maxresdefault.jpg)](https://www.youtube.com/watch?v=VkYVkRnjgjk)  
 - Custom control https://www.youtube.com/watch?v=VkYVkRnjgjk
 - How to C# https://guavaman.com/projects/rewired/docs/HowTos.html
-
+## Hack official bluetooth controller
+![Fruit](https://cdn.instructables.com/F4G/LA5W/J9YJH7RE/F4GLA5WJ9YJH7RE.LARGE.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds)
+![Image](https://images-na.ssl-images-amazon.com/images/I/61A8fx8p%2B4L._SL1024_.jpg)
+- [360 Mini Controller](https://www.amazon.fr/manette-Bluetooth-Controller-Joystick-william-lee/dp/B07MKR2DD6/ref=sr_1_fkmr2_1?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=controller+360+mini+bluetooth&qid=1567968763&s=gateway&sr=8-1-fkmr2)
+![Image](https://images-na.ssl-images-amazon.com/images/I/61%2BH%2BL74cxL._SL1000_.jpg)
+- [360 Mini for finger](https://www.amazon.fr/ACGAM-Gamepad-Bluetooth-T%C3%A9l%C3%A9commande-Joystick/dp/B01NBDM4AJ/ref=sr_1_fkmr2_2?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=controller+360+mini+bluetooth&qid=1567968763&s=gateway&sr=8-2-fkmr2)
 ## Idea
 ### Remote control
 [![Default Alt](https://img.youtube.com/vi/jqT1DtLRAPk/maxresdefault.jpg)](https://youtu.be/jqT1DtLRAPk)  
