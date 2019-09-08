@@ -41,7 +41,7 @@
   - [ ] Read a button from USB ?
   - [ ] Leonardo and Keyboard input ?
   - [ ] How to use bluetooth to communicated the Quest ?
-  - [ ] Bluettooth to keyboard input ?
+  - [ ] Bluetooth to keyboard input ?
 
 ## Jam reminder
 - [Creative](http://www.mons.be/culture/creative-jam)
