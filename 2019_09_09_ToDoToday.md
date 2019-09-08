@@ -1,5 +1,5 @@
 # To Do today
-
+-[Workshop Question: Cool stuffs available for the hardware workshop?](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/386)
 ## Main Objective
 - [ ] Reminder of the technologies available
   - [ ] Bring by me
