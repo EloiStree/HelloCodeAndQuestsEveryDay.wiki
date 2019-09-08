@@ -47,3 +47,8 @@
 - [Ludum Dare](https://ldjam.com/)
 - KISS vs Ludum Dare
 - [Brotaru: 7 octobre](https://www.facebook.com/bxl.otaru/)
+
+
+
+## Rewired for specific controller 
+- https://www.youtube.com/watch?v=VkYVkRnjgjk
