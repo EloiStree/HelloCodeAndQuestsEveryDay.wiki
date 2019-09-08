@@ -13,7 +13,7 @@
       - [ ] Sensor: Light, Magnet
       - [ ] HC-06 Bluetooth transmitter
         - [Remote Firework example](https://github.com/EloiStree/HelloRemoteFirework/wiki)
-    - [ ] Fly joystick for Rewired
+    - [ ] Wing Mang Attack 2 for Rewired
     - [ ] Tap With Us
     - [ ] Flic Buttons
     - [ ] Window Mixed Reality
