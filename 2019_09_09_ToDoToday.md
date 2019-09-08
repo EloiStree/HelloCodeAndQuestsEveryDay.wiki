@@ -5,7 +5,7 @@
   - [ ] Bring by me
     - [ ] Thetas
     - [ ] Zed Mini
-    - [ ] 2 Arduino + 2 Raspberry PI + 1 Leonardo
+    - [ ] 2 Arduino + 1 Raspberry PI + 1 Leonardo
       - [ ] Lost of cables and resistances
       - [ ] Three type of infrared Light
       - [ ] Component: Relay, Button 
