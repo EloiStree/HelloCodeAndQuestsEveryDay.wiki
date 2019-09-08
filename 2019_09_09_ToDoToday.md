@@ -1,5 +1,5 @@
 # To Do today
--[Workshop Question: Cool stuffs available for the hardware workshop?](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/386)
+- [Workshop Question: Cool stuffs available for the hardware workshop?](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/386)
 
 ## Main Objective
 - [ ] Reminder of the technologies available
@@ -24,12 +24,12 @@
     - [ ] 6 Kinects
     - [ ] 6 Leap Motion    - 
   - [ ] Big EON Technology
-    - [ ] Stereao Cinemara Camera
-    - [ ] Fixe and mobile stereao Cubic Camera
+    - [ ] Stereo Cinema Camera
+    - [ ] Fix and mobile stereo Cubic Camera
     - [ ] Infrared Tracking Camera
     - [ ] Screen that track pencil 
 - [ ] Gather group on hardware for VR or AR subject
-- PS: Bring you hardware if you want for the exercice
+- PS: Bring you hardware if you want for the exercise
 - PS: You can link AR and VR projects
 
 ## Secondary
