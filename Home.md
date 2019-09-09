@@ -1,4 +1,8 @@
+# Every day reminder for me !
+Feel free to correct me if I am not respecting this rule:   
+"A true master is someone that bring its follower above his level!".
 
+-----------------------------------
 # Let's go for a quest !
 _Find here steps that I think could help you join us in this adventure_
 
