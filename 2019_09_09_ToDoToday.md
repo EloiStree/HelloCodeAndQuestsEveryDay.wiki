@@ -8,25 +8,26 @@ Lot's of virtual reality clients are going to ask you to create a game or an app
 - [Workshop Question: Cool stuffs available for the hardware workshop?](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/386)
 - [ ] Reminder of the technologies available
   - [ ] Bring by me
-    - [ ] Theta S ([Tutorial 360](https://github.com/EloiStree/2017_04_11_HowToUse360Camera/wiki))
-    - [ ] Zed Mini 
-    - [ ] 2 Arduino + 1 Raspberry PI + 1 Leonardo
+    - [ ] [Theta S](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/386#issuecomment-525712862) ([Tutorial 360](https://github.com/EloiStree/2017_04_11_HowToUse360Camera/wiki))
+    - [ ] [Zed Mini](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/386#issuecomment-525712651) 
+    - [ ] 2 [Arduino](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/386#issuecomment-529235290) + 1 Raspberry PI + 1 Leonardo
       - [ ] Lost of cables and resistances
-      - [ ] Three type of infrared Light
+      - [ ] [Three type of infrared Light](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/386#issuecomment-529235925)
       - [ ] Component: Relay, Button 
       - [ ] Sensor: Light, Magnet
       - [ ] HC-06 Bluetooth transmitter
         - [Remote Firework example](https://github.com/EloiStree/HelloRemoteFirework/wiki)
-    - [ ] Wing Mang Attack 2 for Rewired
-    - [ ] Tap With Us
-    - [ ] Flic Buttons
-    - [ ] Window Mixed Reality
+    - [ ] [Wing Mang Attack 2 for Rewired](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/386#issuecomment-529236385)
+    - [ ] [Oculus DK1 & DK2 (legacy)](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/386#issuecomment-529240646)
+    - [ ] [Tap With Us](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/386#issuecomment-529235703)
+    - [ ] [Flic Buttons](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/386#issuecomment-529235712)
+    - [ ] [Window Mixed Reality](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/386#issuecomment-529235755)
     - [ ] ...
   - [ ] Small EON Technology
     - [ ] HTC Vive
     - [ ] 3D Scanner for small object
-    - [ ] 6 Kinects
-    - [ ] 6 Leap Motion    - 
+    - [ ] 6 [Kinects](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/386#issuecomment-525709543)
+    - [ ] 6 [Leap Motion](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/386#issuecomment-525711045)    
   - [ ] Big EON Technology
     - [ ] Stereo Cinema Camera
     - [ ] Fix and mobile stereo Cubic Camera
