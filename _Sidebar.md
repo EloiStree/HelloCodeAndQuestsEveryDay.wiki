@@ -31,6 +31,7 @@ _To Do Today_
 - [2019_08_30: Deathline](2019_08_30_ToDoToday)
 - Week 5
 - [2019_09_09: AR/VR Jam](2019_09_09_ToDoToday)
+- [Hardware game jam](HardwareGameJamGroup)
 # Workshop(s)
 [![Oculus Quest Newbie](https://user-images.githubusercontent.com/20149493/64279373-35978800-cf4f-11e9-8749-c409ad6be508.png)](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387)  
 [Newbie! Let's rock.](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387)
