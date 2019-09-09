@@ -1,7 +1,10 @@
 # To Do today
-- [Workshop Question: Cool stuffs available for the hardware workshop?](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/386)
+"The goal in this workshop of the week is to teach you how to use a manual and explore a technologies that you don't master in a short time!"   
+Lot's of virtual reality clients are going to ask you to create a game or an application based on a specific technologies. That is one of the most easier way to start in the industry of a young start-up or independent developer (compare to launch a game or an application on the store that will pay the end of the month.)
 
 ## Main Objective
+- [ ] Explain the objective of the workshop
+- [Workshop Question: Cool stuffs available for the hardware workshop?](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/386)
 - [ ] Reminder of the technologies available
   - [ ] Bring by me
     - [ ] Theta S ([Tutorial 360](https://github.com/EloiStree/2017_04_11_HowToUse360Camera/wiki))
@@ -29,6 +32,7 @@
     - [ ] Infrared Tracking Camera
     - [ ] Screen that track pencil 
 - [ ] Gather group on hardware for VR or AR subject
+- 12h30: Fix the teams and technologies to study
 - PS: Bring you hardware if you want for the exercise
 - PS: You can link AR and VR projects
 
