@@ -80,7 +80,7 @@ T0 | T1
 
 
 ## HC 06 Bluetooth connecteur
-[![Default Alt](https://img.youtube.com/vi/RwZCdfHIJs0/maxresdefault.jpg)](https://www.youtube.com/watch?v=RwZCdfHIJs0)  
+[![Default Alt](https://img.youtube.com/vi/RwZCdfHIJs0/mqdefault.jpg)](https://www.youtube.com/watch?v=RwZCdfHIJs0)  
 https://www.youtube.com/watch?v=RwZCdfHIJs0
 
 ## Idea
