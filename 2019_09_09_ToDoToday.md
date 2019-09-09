@@ -1,5 +1,6 @@
 # To Do today
-"The goal in this workshop of the week is to teach you how to use a manual and explore a technologies that you don't master in a short time!"   
+*"The goal in this workshop of the week is to teach you how to use a manual and explore a technologies that you don't master in a short time!"* 
+  
 Lot's of virtual reality clients are going to ask you to create a game or an application based on a specific technologies. That is one of the most easier way to start in the industry of a young start-up or independent developer (compare to launch a game or an application on the store that will pay the end of the month.)
 
 ## Main Objective
