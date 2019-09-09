@@ -1,6 +1,6 @@
 # Every day reminder for me !
 Feel free to correct me if I am not respecting this rule:   
-"A true master is someone that bring its follower above his level!".
+"A true master is someone that bring its followers above his level!".
 
 -----------------------------------
 # Let's go for a quest !
