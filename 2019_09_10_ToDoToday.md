@@ -1,0 +1,1 @@
+https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/388
