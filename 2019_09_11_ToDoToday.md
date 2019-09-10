@@ -1,6 +1,6 @@
 # To do today
 "Apply only to those how learn to use the Arduino"
--  MUltimeter
+-  Multimeter
   - [ ] Measure voltage 
     - [ ]  of a battery
   - [ ]  Measure intensity
