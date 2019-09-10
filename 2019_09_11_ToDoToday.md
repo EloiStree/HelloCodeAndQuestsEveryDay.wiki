@@ -1,6 +1,6 @@
 # To do today
 "Apply only to those how learn to use the Arduino"
--  Multimeter
+Multimeter
   - [ ] Measure voltage 
     - [ ]  of a battery
   - [ ]  Measure intensity
@@ -8,7 +8,7 @@
   - [ ]  Measure resistance of resistor
     - [ ]  of a light sensor
   - [ ]  Check if a cable is broken or not ?
-- Arduino 
+Arduino 
   - [ ] Light a led with a resistance
   - [ ] Use a button
   - [ ] Use a dynamiter resistance (light, move ore dimmer) 
