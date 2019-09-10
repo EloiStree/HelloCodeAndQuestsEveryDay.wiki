@@ -12,6 +12,9 @@ https://youtu.be/Iyd4gX0AR54?list=PLFAQMlaJo92K0k4YKAiYOLfknGS2fe_w-
 - [XMas Firework](https://photos.google.com/share/AF1QipNB0LWtPjp6X9IJ3oJTQ52dRa-JrSvJwhaFPM02sZgnj16u373Rvuo44LJko5N8uQ?key=WVhGWkhJd3BxMWNwSG1kdjA3Uy1GaHJSaFZBakN3)
 - [HC 06 January](https://photos.google.com/share/AF1QipND-TI6QWSyT1ms4u_m57-HECp4uUWKc3AKZaZZe7I4YQmz7jcSALD0W40rt8SMog?key=MXRCZ2dUa0VEdWU5bnRnd0UtZmdnOUNxeDF2dW1R)
 
+![]()
+https://youtu.be/Iyd4gX0AR54?list=PLFAQMlaJo92K0k4YKAiYOLfknGS2fe_w-&t=120
+
 --------------------
 
 ### How to use a multimeter
