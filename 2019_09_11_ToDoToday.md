@@ -55,4 +55,6 @@ https://youtu.be/jhvrfyjtOgU
 - After the workshop ? Does you have access to the online course ?
   - Yes ;)
 
+## Thanks for your patience
+![harderFasterBetterStronger](https://img-9gag-fun.9cache.com/photo/aqg5RyP_460svvp9.webm)
 
