@@ -56,5 +56,5 @@ https://youtu.be/jhvrfyjtOgU
   - Yes ;)
 
 ## Thanks for your patience
-![harderFasterBetterStronger](https://img-9gag-fun.9cache.com/photo/aqg5RyP_460svvp9.webm)
+![harderFasterBetterStronger](https://media2.giphy.com/media/3oz8xtBx06mcZWoNJm/source.gif)
 
