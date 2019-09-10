@@ -5,7 +5,7 @@ Arduino: [Free](https://assetstore.unity.com/packages/tools/input-management/sim
 
 
 # HC 06
-[![Default Alt](https://img.youtube.com/vi/Iyd4gX0AR54/_mqdefault.jpg)](https://youtu.be/Iyd4gX0AR54?list=PLFAQMlaJo92K0k4YKAiYOLfknGS2fe_w-)  
+[![Default Alt](https://img.youtube.com/vi/Iyd4gX0AR54/mqdefault.jpg)](https://youtu.be/Iyd4gX0AR54?list=PLFAQMlaJo92K0k4YKAiYOLfknGS2fe_w-)  
 https://youtu.be/Iyd4gX0AR54?list=PLFAQMlaJo92K0k4YKAiYOLfknGS2fe_w-
 
 [![Ressitance](https://lh3.googleusercontent.com/roHfSWfJNjhR9YXn40-ifPlvW2fNKKBv4fE1yzN81NKLrgyfLdCzlC_-w3OTPZpWUXzxE8dRW4v1JIZsJukFt4YVewoYmECo3IlIO3HvYRbmpYXlMrFtJU58CTHziNr5h6YK1Pktat5pvO65tDq9uETXZUKw2o7P6ndUXHDZ9bv2gtW6roeco3d4gmvW7o9HPaNeffPZQ7SoMlczEuaAMAe21FSPdCp6CUJuuJd4a7rQaZjNZf_QukF4pc8OpfogHB0EFSySAViJNlGuNKO14jmOpGSw_Fx7L2TdeHqrerrqQPEcj4c3nfSOdfF_0J73KLGMBTMHSKtxiHWFduuAArXj7hJen7T_o1OkAe52lBIWctcVCI5BGLkYan4ghNoXN276y0pwK1NvFoBtu0CYMF0gzhwdF1mjwEwexG6FcIO8JsttK9CZj_pjI-Pxv1S2JqJfeedhtCXb9KaJwbWSHCrJ_L5CKwQ3MjscxuGj6DagxJ24A8_iHZ1ja6Xnfib0vOLxj3_50VWy6sIBYUAM-t5aj6_y3cJqCzdPZi75x957XnOvT0gTBU5_RcDpay0iychr1t9m1ONepHrVSQjaKwSW7ECZ68p7V8HbUjD8plp697or_bgsgAqHHKP-RV2Tr4npusFssGxS0CyT1HwstudgWC_m8df8AQx3RGlgz5wtaGaUI_V5YkjpTZxwOQMYS4ihNpyWjFGODP9_-SMUn8SiwQEXVnrxUbO2hQ9JW-Mwo37J=w1081-h608-no)](https://photos.google.com/share/AF1QipNB0LWtPjp6X9IJ3oJTQ52dRa-JrSvJwhaFPM02sZgnj16u373Rvuo44LJko5N8uQ?key=WVhGWkhJd3BxMWNwSG1kdjA3Uy1GaHJSaFZBakN3)
