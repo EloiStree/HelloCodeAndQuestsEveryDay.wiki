@@ -30,5 +30,17 @@ W = P = Watts = Light/Heat created by voltage and power
 - I = V / R
 - P =V^2/R  
 
-## Where to watch 
-![Electroboom][https://youtu.be/GPHrSDnH6JI)
+## ElectromBOOM 
+[![Default Alt](https://img.youtube.com/vi/GPHrSDnH6JI/_mqdefault.jpg)](https://youtu.be/GPHrSDnH6JI)  
+
+[![Default Alt](https://img.youtube.com/vi/jhvrfyjtOgU/_maxresdefault.jpg)](https://youtu.be/jhvrfyjtOgU)  
+https://youtu.be/jhvrfyjtOgU
+- [AC vs DC](https://youtu.be/n2iPFZWe7uk) 
+- [Speed of Electron](https://youtu.be/IOb3-JZPY0Y)
+- [Taser](https://youtu.be/CkGVMWK10qU)
+
+[![Default Alt](https://img.youtube.com/vi/MMzU66IHe-k/_mqdefault.jpg)](https://youtu.be/MMzU66IHe-k)  
+- [Pain and frequency](https://youtu.be/MMzU66IHe-k)
+- [Kill from electricity](https://youtu.be/DQJ8JX17J58)
+
+
