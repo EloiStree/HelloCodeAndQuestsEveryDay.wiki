@@ -1,14 +1,21 @@
 # To do today
 "Apply only to those how learn to use the Arduino"
-- [] MUltimeter
-  - [] Measure voltage 
-    - []  of a battery
-  - []  Measure intensity
-    - []  of a circuit 
-  - []  Measure resistance of resistor
-    - []  of a light sensor
-  - []  Check if a cable is broken or not ?
-
+-  MUltimeter
+  - [ ] Measure voltage 
+    - [ ]  of a battery
+  - [ ]  Measure intensity
+    - [ ]  of a circuit 
+  - [ ]  Measure resistance of resistor
+    - [ ]  of a light sensor
+  - [ ]  Check if a cable is broken or not ?
+- Arduino 
+  - [ ] Light a led with a resistance
+  - [ ] Use a button
+  - [ ] Use a dynamiter resistance (light, move ore dimmer) 
+  - [ ] Install the IDE
+    - [ ] Make blink a led from the Arduino
+    - [ ] Read a signal from digital pin
+    - [ ] Read a signal from analog pin
 ## Electric basic reminder
 https://github.com/EloiStree/HelloRemoteFirework/wiki/ElectricityBasic
 
@@ -31,16 +38,21 @@ W = P = Watts = Light/Heat created by voltage and power
 - P =V^2/R  
 
 ## ElectromBOOM 
-[![Default Alt](https://img.youtube.com/vi/GPHrSDnH6JI/_mqdefault.jpg)](https://youtu.be/GPHrSDnH6JI)  
+[![Default Alt](https://img.youtube.com/vi/GPHrSDnH6JI/mqdefault.jpg)](https://youtu.be/GPHrSDnH6JI)  
 
-[![Default Alt](https://img.youtube.com/vi/jhvrfyjtOgU/_maxresdefault.jpg)](https://youtu.be/jhvrfyjtOgU)  
+[![Default Alt](https://img.youtube.com/vi/jhvrfyjtOgU/maxresdefault.jpg)](https://youtu.be/jhvrfyjtOgU)  
 https://youtu.be/jhvrfyjtOgU
 - [AC vs DC](https://youtu.be/n2iPFZWe7uk) 
 - [Speed of Electron](https://youtu.be/IOb3-JZPY0Y)
 - [Taser](https://youtu.be/CkGVMWK10qU)
 
-[![Default Alt](https://img.youtube.com/vi/MMzU66IHe-k/_mqdefault.jpg)](https://youtu.be/MMzU66IHe-k)  
+[![Default Alt](https://img.youtube.com/vi/MMzU66IHe-k/mqdefault.jpg)](https://youtu.be/MMzU66IHe-k)  
 - [Pain and frequency](https://youtu.be/MMzU66IHe-k)
 - [Kill from electricity](https://youtu.be/DQJ8JX17J58)
+
+
+## Questions
+- After the workshop ? Does you have access to the online course ?
+  - Yes ;)
 
 
