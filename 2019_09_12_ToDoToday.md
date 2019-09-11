@@ -170,5 +170,5 @@ public class BasicDemo : MonoBehaviour {
 _Death =60% Weak 80%_
 
 -----------------------------------
-(ReminderDon't use versioning control, Git or alternative, is a professional fault.  
+(Reminder: Don't use versioning control, Git or alternative, is a professional fault.  
 And you need to be crazy or stupid to not use it... With all my respect ;) )
