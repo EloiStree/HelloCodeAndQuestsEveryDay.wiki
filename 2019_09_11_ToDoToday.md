@@ -2,6 +2,7 @@
 "Apply only to those how learn to use the Arduino"
 
 
+
 Multimeter
   - [ ] Measure voltage 
     - [ ]  of a battery
@@ -19,8 +20,8 @@ Arduino
     - [ ] Read a signal from digital pin
     - [ ] Read a signal from analog pin
 ## Electric basic reminder
-https://github.com/EloiStree/HelloRemoteFirework/wiki/ElectricityBasic
-
+[![Diode](https://github.com/EloiStree/HelloRemoteFirework/wiki/Image/fy649svz9p46tyl24k0l28y3xlv5k52s.PNG)](https://github.com/EloiStree/HelloRemoteFirework/wiki/ElectricityBasic)
+[Electricity reminder](https://github.com/EloiStree/HelloRemoteFirework/wiki/ElectricityBasic)
 # Formula
 _6.240000.000000.000000 e-_
 A = Amp = I = Intensity =  6.24 e- * 10^18 / second  
