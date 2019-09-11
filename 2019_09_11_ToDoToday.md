@@ -22,6 +22,7 @@ Arduino
 https://github.com/EloiStree/HelloRemoteFirework/wiki/ElectricityBasic
 
 # Formula
+_6.240000.000000.000000 e-_
 A = Amp = I = Intensity =  6.24 e- * 10^18 / second  
 V = Volt   Generate Force to move e-   
 J = Joules = Energy measure  
