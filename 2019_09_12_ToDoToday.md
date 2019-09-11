@@ -91,16 +91,14 @@ void loop() {
 // [How to set the resistance ? Y>](https://youtu.be/Iyd4gX0AR54?list=PLFAQMlaJo92K0k4YKAiYOLfknGS2fe_w-&t=120)  
 
 
+## Easy plug-in for Unity
+[![Plugin](https://assetstorev1-prd-cdn.unity3d.com/key-image/bd47cae5-1492-4c93-a23c-11e3132ac9f0.jpg)](https://assetstore.unity.com/packages/tools/input-management/android-microcontrollers-bluetooth-16467)
+https://assetstore.unity.com/packages/tools/input-management/android-microcontrollers-bluetooth-16467
+
+
 
 --------------------
-
-### How to use a multimeter
-[![Default Alt](https://img.youtube.com/vi/TdUK6RPdIrA/maxresdefault.jpg)](https://youtu.be/TdUK6RPdIrA)  
-### Check batteries state
-
-[![Default Alt](https://img.youtube.com/vi/HcikzMG7mMU/maxresdefault.jpg)](https://youtu.be/HcikzMG7mMU?t=217)   
-[Theory](https://batteryuniversity.com/learn/article/how_to_measure_internal_resistance)
-
+## Forgot
 [Info](https://www.devonbuy.com/checking-battery-voltage-levels/) | Good | Middle | Bad
 :- | :-: | :-: | -:
  AA/AAA |  1.35+ |  1.2-1.3 |  1-1.2
