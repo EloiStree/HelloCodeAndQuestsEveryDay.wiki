@@ -26,6 +26,9 @@ Reminder: [Add your 4 words here](https://docs.google.com/spreadsheets/d/1dVBeHZ
 - Define you 4 words and one sentence. Try to make me want to hire you.
 
 ## Pecha Kucha
+- [What is a pecha kucha ?](https://www.pechakucha.com/)
+  - [Where ?](https://www.pechakucha.com/nearest)
+- How ? [Google Slide](https://www.google.com/intl/fr_BE/slides/about/)
 ### Challenge: Junior
 - Define the story you want to share with the group (based on your research)
 ### Challenge: Expert
