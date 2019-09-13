@@ -1,10 +1,5 @@
 # To Do Today
 
-- Speak about yesterday news about Liège new center
-  - Q&A about what it means
-  - Try the MSI Backpack
-  - Check what is the other backpack
-  - Q&A about the backpack
 - Train to meet and speek for the 3 November and the 6 December
   - [Reminder](https://github.com/EloiStree/CodeAndQuestsEveryday/wiki/2019_08_19_ToDoToday)
     - 4 Words Pitch   …   |   …   |   …   |   …  
@@ -16,6 +11,11 @@
   - 20 images  x 20 seconds
     - what you want to share to the group
     - what did you learn if a client ask you to work on this new field
+- Speak about yesterday news about Liège new center
+  - Q&A about what it means
+  - Try the MSI Backpack
+  - Check what is the other backpack
+  - Q&A about the backpack
 
 ## Pitch
 ### Challenge: Junior
