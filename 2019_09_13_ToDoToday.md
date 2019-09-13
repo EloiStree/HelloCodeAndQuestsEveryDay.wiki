@@ -9,6 +9,7 @@
   - [Reminder](https://github.com/EloiStree/CodeAndQuestsEveryday/wiki/2019_08_19_ToDoToday)
     - 4 Words Pitch   …   |   …   |   …   |   …  
     - One Sentence Pitch: "My startup <name> is working on <offering> to help, <target customer> to solve their <pain-point> by your <secret sauce>"
+  - Add your words here: [Let's others be your ambassadors](https://docs.google.com/spreadsheets/d/1dVBeHZT1lLIf4nOrAwqomUegW0mJCogNsYP7t9HVmtE/edit?usp=sharing) 
   - Role play exercise 1 vs 1
   - Role play exercise 1 vs random
 - Post-research: Pecha Kucha
@@ -19,6 +20,7 @@
 ## Pitch
 ### Challenge: Junior
 Tool : ["Pocket Coach"](https://docs.google.com/document/d/10xk_kAYaAWpAKv89NOMqkw_6iy01OTS6CFEKBFbyCMc/edit?usp=sharing)
+Reminder: [Add your 4 words here](https://docs.google.com/spreadsheets/d/1dVBeHZT1lLIf4nOrAwqomUegW0mJCogNsYP7t9HVmtE/edit?usp=sharing)
 - Define your 4 words pitch and try yourself on the group or me 
 ### Challenge: Expert
 - Define you 4 words and one sentence. Try to make me want to hire you.
