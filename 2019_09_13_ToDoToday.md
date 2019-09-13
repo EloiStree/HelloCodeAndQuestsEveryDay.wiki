@@ -28,5 +28,5 @@ Tool : ["Pocket Coach"](https://docs.google.com/document/d/10xk_kAYaAWpAKv89NOMq
 - Define the story you want to share with the group (based on your research)
 ### Challenge: Expert
 Tool: ["Ready to be invested"](https://docs.google.com/spreadsheets/d/1fbLTgk2ejgTJqreBfxvGk5eF-UVjvmew7lMtAyiX2D4/edit?usp=sharing) - ["Pocket Coach"](https://docs.google.com/document/d/10xk_kAYaAWpAKv89NOMqkw_6iy01OTS6CFEKBFbyCMc/edit?usp=sharing)
-- Define the story you want to share but with the aim to ask require something to the audience to go forward.
+- Define the story you want to share but with the aim to ask/require something to the audience, or me, to go forward.
 
