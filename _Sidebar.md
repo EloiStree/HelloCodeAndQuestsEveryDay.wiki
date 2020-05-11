@@ -23,7 +23,7 @@ Week 1: Dev
 [15: Hello VR & Unity package](2020_06_15_ToDoToday)  
 [17: VR Toolbox Creation](2020_06_17_ToDoToday)  
 [18: Basic optimisation tech](2020_06_18_ToDoToday)  
-[19: Advance exploration](2020_06_19_ToDoToday)  
+[19: Dev Advance exploration](2020_06_19_ToDoToday)  
 
 
 # Workshop(s)
