@@ -29,8 +29,8 @@ _To Do Today_
 - [TechnoBel 2018: Specialization VR](https://github.com/EloiStree/HelloVirtualReality/wiki/ToDoToday_SetDec2018_Technobel)
 - [TechnoBel 2017: Quick Introduction to VR](https://github.com/EloiStree/2017_11_22_TechnoBel/wiki/ToDoToday)
 - [Technifutur 2018: Unity Developer](https://github.com/EloiStree/2018_01_28_GameDeveloperTechnifutur/wiki/AllToDoTodayInOne)
-- [Technifuture 2018: Basic of Unity For Artists](https://github.com/EloiStree/2018_02_11_HelloUnityForArtists/wiki/ToDoToday)
- 
+- [Technifutur 2018: Basic of Unity For Artists](https://github.com/EloiStree/2018_02_11_HelloUnityForArtists/wiki/ToDoToday)
+- [Technifutur 2019: Virtual Reality Introduciton](https://github.com/EloiStree/CodeAndQuestsEveryDay/wiki/TechnifuturAugust2019)
 
 # Code & Quests Every Day
 _What am I working on ?_   
