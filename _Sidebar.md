@@ -10,20 +10,20 @@ _Step in VR by praticing_
 - [Skills cool to learn](LetsGoForSomeQuestsInVirtualReality_Skills)
 
 _To Do Today_  
-_WIP_
-- Week 1 & 2: Art
-[2020_06_02: VR QA & Unity package](2020_06_02_ToDoToday)
-[2020_06_03: Android & Quest VR Art](2020_06_03_ToDoToday)
-[2020_06_04: Art Basic optimisation tech](2020_06_04_ToDoToday)
-[2020_06_05: Art Advance exploration](2020_06_05_ToDoToday)
-[2020_06_09: Dimension rooms 1](2020_06_09_ToDoToday)
-[2020_06_10: Dimension rooms 2](2020_06_10_ToDoToday)
-[2020_06_12: Dimension rooms 3](2020_06_12_ToDoToday)
-Week 1: Dev
-[2020_06_15: VR QA & Unity package](2020_06_15_ToDoToday)
-[2020_06_17: VR Toolbox Creation](2020_06_17_ToDoToday)
-[2020_06_18: Basic optimisation tech](2020_06_18_ToDoToday)
-[2020_06_19: Advance exploration](2020_06_19_ToDoToday)
+_WIP_  
+Week 1 & 2: Art  
+[2020_06_02: VR QA & Unity package](2020_06_02_ToDoToday)  
+[2020_06_03: Android & Quest VR Art](2020_06_03_ToDoToday)  
+[2020_06_04: Art Basic optimisation tech](2020_06_04_ToDoToday)  
+[2020_06_05: Art Advance exploration](2020_06_05_ToDoToday)  
+[2020_06_09: Dimension rooms 1](2020_06_09_ToDoToday)  
+[2020_06_10: Dimension rooms 2](2020_06_10_ToDoToday)  
+[2020_06_12: Dimension rooms 3](2020_06_12_ToDoToday)  
+Week 1: Dev  
+[2020_06_15: VR QA & Unity package](2020_06_15_ToDoToday)  
+[2020_06_17: VR Toolbox Creation](2020_06_17_ToDoToday)  
+[2020_06_18: Basic optimisation tech](2020_06_18_ToDoToday)  
+[2020_06_19: Advance exploration](2020_06_19_ToDoToday)  
 
 
 # Workshop(s)
