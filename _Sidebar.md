@@ -12,15 +12,15 @@ _Step in VR by praticing_
 _To Do Today_  
 _WIP_  
 Week 1 & 2: Art  
-[02: VR QA & Unity package](2020_06_02_ToDoToday)  
-[03: Android & Quest VR Art](2020_06_03_ToDoToday)  
+[02: Hello VR & Unity package](2020_06_02_ToDoToday)  
+[03: Package & Quest VR Art](2020_06_03_ToDoToday)  
 [04: Art Basic optimisation tech](2020_06_04_ToDoToday)  
 [05: Art Advance exploration](2020_06_05_ToDoToday)  
 [09: Dimension rooms 1](2020_06_09_ToDoToday)  
 [10: Dimension rooms 2](2020_06_10_ToDoToday)  
 [12: Dimension rooms 3](2020_06_12_ToDoToday)  
 Week 1: Dev  
-[15: VR QA & Unity package](2020_06_15_ToDoToday)  
+[15: Hello VR & Unity package](2020_06_15_ToDoToday)  
 [17: VR Toolbox Creation](2020_06_17_ToDoToday)  
 [18: Basic optimisation tech](2020_06_18_ToDoToday)  
 [19: Advance exploration](2020_06_19_ToDoToday)  
