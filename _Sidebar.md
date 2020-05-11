@@ -10,13 +10,21 @@ _Step in VR by praticing_
 - [Skills cool to learn](LetsGoForSomeQuestsInVirtualReality_Skills)
 
 _To Do Today_  
-[All in one](https://github.com/EloiStree/CodeAndQuestsEveryDay/wiki/TechnifuturAugust2019)
-- [Students](StudentsTechnifuturAugust2019) 
-- Week 1
-- [2019_08_06: Let's jam](2019_08_06_ToDoToday)
-- [2019_08_07: Draft Game](2019_08_07_ToDoToday)
-- [2019_08_08: Finish line](2019_08_08_ToDoToday)
-- [2019_08_09: Play VR](2019_08_09_ToDoToday)
+_WIP_
+- Week 1 & 2: Art
+- [2020_06_02: VR QA & Unity package](2020_06_02)
+- [2020_06_03: Android & Quest VR Art](2020_06_03)
+- [2020_06_04: Art Basic optimisation tech](2020_06_04)
+- [2020_06_05: Art Advance exploration](2020_06_05)
+- [2020_06_09: Dimension rooms 1](2020_06_09)
+- [2020_06_10: Dimension rooms 2](2020_06_10)
+- [2020_06_12: Dimension rooms 3](2020_06_12)
+- Week 1: Dev
+- [2020_06_15: VR QA & Unity package](2020_06_15)
+- [2020_06_17: VR Toolbox Creation](2020_06_17)
+- [2020_06_18: Basic optimisation tech](2020_06_18)
+- [2020_06_19: Advance exploration](2020_06_19)
+
 
 # Workshop(s)
 [![Oculus Quest Newbie](https://user-images.githubusercontent.com/20149493/64279373-35978800-cf4f-11e9-8749-c409ad6be508.png)](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387)  
