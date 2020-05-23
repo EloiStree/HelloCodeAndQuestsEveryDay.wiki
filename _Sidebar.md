@@ -9,22 +9,6 @@ _Step in VR by praticing_
 - [Workshop structure](LetsGoForSomeQuestsInVirtualReality)
 - [Skills cool to learn](LetsGoForSomeQuestsInVirtualReality_Skills)
 
-_To Do Today_  
-_WIP_  
-Week 1 & 2: Art  
-[02: Hello VR & Unity package](2020_06_02_ToDoToday)  
-[03: Package & Quest VR Art](2020_06_03_ToDoToday)  
-[04: Art Basic optimisation tech](2020_06_04_ToDoToday)  
-[05: Art Advance exploration](2020_06_05_ToDoToday)  
-[09: Dimension rooms 1](2020_06_09_ToDoToday)  
-[10: Dimension rooms 2](2020_06_10_ToDoToday)  
-[12: Dimension rooms 3](2020_06_12_ToDoToday)  
-Week 1: Dev  
-[15: Hello VR & Unity package](2020_06_15_ToDoToday)  
-[17: VR Toolbox Creation](2020_06_17_ToDoToday)  
-[18: Basic optimisation tech](2020_06_18_ToDoToday)  
-[19: Dev Advance exploration](2020_06_19_ToDoToday)  
-
 
 # Workshop(s)
 [![Oculus Quest Newbie](https://user-images.githubusercontent.com/20149493/64279373-35978800-cf4f-11e9-8749-c409ad6be508.png)](https://github.com/EloiStree/CodeAndQuestsEveryDay/issues/387)  
