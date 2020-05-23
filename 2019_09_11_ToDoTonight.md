@@ -1,5 +1,4 @@
-⚠️ The website is in English but this workshop will be in French ⚠️   
-⚠️ Le site web est en anglais mais cet atelier sera en français ⚠️  
+![](https://github.com/EloiStree/CodeAndQuestsEveryDay/raw/master/WebRef/WorkInProgress.png?raw=true)
 
 # Hello Oculus Quest (2 hours)
 _Welcome to this workshop. The goal here is to answer your questions about the Oculus Quest (working under Android). And so to build your first Unity game/application_
